@@ -1,0 +1,55 @@
+Stage 1 checks started Sat Oct 31 00:25:07 CDT 2026 on fc009
+
+=== [1] combined_referenceV2 vs _clean: names, order, lengths ===
+contigs: original 9869, clean 9869
+PASS: identical names (after '=' -> '_'), order and lengths. The reheader is valid.
+
+=== [2] What the Dataset 1 QUAL filter does to invariant sites ===
+scaffold: Scaffold_40135_HRSCAF_40458   source: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/checkpoints/Scaffold_40135_HRSCAF_40458.allsites.vcf.gz
+invariant  QUAL>=30  DP<500   1573766  16.66%
+invariant  QUAL<30   DP>=500  3141006  33.25%
+invariant  QUAL>=30  DP>=500  4639264  49.11%
+invariant  QUAL<30   DP<500   88631    0.94%
+invariant  QUAL=.    DP<500   4392     0.05%
+type       qual      depth    sites    pct_of_type
+variant    QUAL>=30  DP<500   29228    4.63%
+variant    QUAL<30   DP>=500  34833    5.52%
+variant    QUAL>=30  DP>=500  557269   88.30%
+variant    QUAL<30   DP<500   9758     1.55%
+invariant-site QUAL quantiles:
+  n=9442667  p01=17.1694  p05=19.2488  p25=22.1969  median=10139.6  p75=42250  p95=46842
+Read: of invariant sites with DP >= 500, how many does QUAL < 30 remove?
+
+=== [3] Dataset 2: depth tail and heterozygosity ===
+Dataset 2 sites: 11835520   INFO/DP  p50=2714  p90=3175  p99=4198  p99.9=9294
+panel samples in membership file: 166 (expect 166)
+-- het fraction by depth class (166 panel) --
+depth_class  sites    mean_het_fraction_166  sites_het_gt_0.75
+1_le_p50     5927948  0.2576                 3233
+2_p50-p90    4728892  0.2604                 2021
+3_p90-p99    1060344  0.2652                 7187
+4_p99-p99.9  106501   0.4328                 15539
+5_gt_p99.9   11835    0.4679                 3203
+-- Ho / FIS with the depth tail removed --
+group   sites_all  Ho_all  FIS_all  sites_le_p99  Ho_le_p99  FIS_le_p99  sites_le_p999  Ho_le_p999  FIS_le_p999
+ALL166  11835520   0.2612  0.1734   11717184      0.2594     0.1787      11823685       0.2610      0.1740
+BB      11835520   0.2749  0.0071   11717184      0.2730     0.0123      11823685       0.2747      0.0077
+BR      11810137   0.1698  0.0041   11691956      0.1678     0.0116      11798330       0.1696      0.0049
+FP      11835520   0.2898  -0.0205  11717184      0.2882     -0.0159     11823685       0.2896      -0.0199
+KL      11835520   0.2714  0.0167   11717184      0.2698     0.0212      11823685       0.2712      0.0173
+KW      11835520   0.2557  0.0180   11717184      0.2540     0.0231      11823685       0.2554      0.0187
+PI      11835516   0.2836  -0.0702  11717180      0.2817     -0.0653     11823681       0.2834      -0.0696
+TB      11835519   0.3009  -0.1332  11717183      0.2991     -0.1288     11823684       0.3007      -0.1327
+TB2     11823497   0.2637  -0.0201  11705170      0.2618     -0.0154     11811663       0.2635      -0.0195
+TB3     11834887   0.3124  -0.2730  11716551      0.3107     -0.2694     11823052       0.3123      -0.2726
+Check: the 'all' columns should reproduce het_by_group_sameSites_fixed.tsv exactly.
+
+=== [4] PCR duplicate estimate (samtools markdup, 5 Mb slice) ===
+region: Scaffold_168_HRSCAF_201:1-5000000
+sample  reads   duplicates  dup_pct
+BB1_01  299381  32673       10.91
+BR1_05  547393  49847       9.11
+TB3_18  833684  73729       8.84
+KL1_08  17072   1512        8.86
+
+Done Sat Oct 31 01:38:03 CDT 2026. Outputs in /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/stage1/checks

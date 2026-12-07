@@ -1,0 +1,8 @@
+==== TB | minInd 10 | maxDepth 630 ====
+BAMs: 21
+Step 1: doSaf
+Step 2: realSFS -fold 1
+=== TB SFS ===
+bins: 44
+first 5: 292155165.328069 1584105.458168 1043514.113262 763950.001962 612350.488215 
+=== done TB ===

@@ -1,0 +1,20 @@
+[2026-10-31 17:31:20] BB: N=24, SFS bins=49 (2N+1), provenance present
+[2026-10-31 17:31:20] PI: N=16, SFS bins=33 (2N+1), provenance present
+[2026-10-31 17:31:21] Archived old BB/PI blueprints, runs and final summaries to /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/superseded_166
+[2026-10-31 17:31:21]   remaining blueprints: 15 (expect 15 = FP KL KW TB BR x 3)
+[2026-10-31 17:31:21] BB: nseq=48 L=289697913 SFS bins used=24 nrand='12 23 34 46'
+[2026-10-31 17:31:21] PI: nseq=32 L=291754739 SFS bins used=16 nrand='8 15 22 30'
+[2026-10-31 17:31:28] built BB_mu1e9 (1607 commands)
+[2026-10-31 17:31:29] built BB_mu4e9 (1607 commands)
+[2026-10-31 17:31:31] built BB_mu1e8 (1607 commands)
+[2026-10-31 17:31:32] built PI_mu1e9 (1607 commands)
+[2026-10-31 17:31:34] built PI_mu4e9 (1607 commands)
+[2026-10-31 17:31:35] built PI_mu1e8 (1607 commands)
+[2026-10-31 17:31:35] Spot-check PI_mu4e9:
+#input setting
+popid: PI_mu4e9
+nseq: 32
+L: 291754739
+whether_folded: true
+SFS: 619930 521630 512611 400830 406063 387481 353953 326669 290873 289785 271411 255136 266379 261225 244992 134999
+[2026-10-31 17:31:35] Ready for 07c (6-task Stairway array)

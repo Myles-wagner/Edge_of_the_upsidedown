@@ -1,0 +1,9 @@
+==== FP | minInd 12 | maxDepth 641 (p99.9) ====
+BAMs: 24
+Step 1: doSaf
+SAF callable sites: 3651800
+Step 2: realSFS -fold 1
+=== FP SFS ===
+bins: 49
+first 6: 278498392.832669 381768.660702 435365.362644 427453.215367 448716.148471 416974.660338 
+==== done FP ====

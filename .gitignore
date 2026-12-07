@@ -1,0 +1,35 @@
+# Large data stays out of the repository (archived on SRA / Zenodo)
+*.fastq
+*.fastq.gz
+*.fq.gz
+*.bam
+*.bai
+*.cram
+*.vcf
+*.vcf.gz
+*.bcf
+*.csi
+*.tbi
+*.saf.*
+*.bed
+*.bim
+*.fam
+*.P
+*.ibs.gz
+*.mafs.gz
+*.tar.gz
+*.zip
+
+# Local data folder and generated outputs (rebuilt by the R scripts)
+2026_Final/
+MasterTables_v3/
+Figures_v3/
+
+# R / OS clutter
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.DS_Store
+Thumbs.db
+desktop.ini

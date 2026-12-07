@@ -1,0 +1,9 @@
+==== BB | minInd 12 | maxDepth 793 (p99.9) ====
+BAMs: 26
+Step 1: doSaf
+SAF callable sites: 3725796
+Step 2: realSFS -fold 1
+=== BB SFS ===
+bins: 53
+first 6: 287646236.287835 370528.826087 405185.542351 424416.150772 453784.538771 380980.059620 
+==== done BB ====

@@ -1,0 +1,112 @@
+[2026-09-05 15:01:26] === TB_combined (pattern ^TB, -x yes) ===
+[2026-09-05 15:01:26]   21 samples
+[2026-09-05 15:13:51]   59936 SNPs after filter/thin
+[2026-09-05 15:13:52]   3.63M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:13:52]   10M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:13:52]   20M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:13:52]   done TB_combined
+[2026-09-05 15:13:52] === BR_combined (pattern ^BR, -x yes) ===
+[2026-09-05 15:13:52]   26 samples
+[2026-09-05 15:26:18]   54617 SNPs after filter/thin
+[2026-09-05 15:26:18]   3.63M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:26:18]   10M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:26:18]   20M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:26:18]   done BR_combined
+[2026-09-05 15:26:18] === FP_combined (pattern ^FP, -x yes) ===
+[2026-09-05 15:26:18]   24 samples
+[2026-09-05 15:38:50]   59196 SNPs after filter/thin
+[2026-09-05 15:38:51]   3.63M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:38:51]   10M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:38:51]   20M (-x)
+/var/spool/slurmd/job3149200/slurm_script: line 94: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:38:51]   done FP_combined
+[2026-09-05 15:38:51] === TB_main (pattern ^TB3_|^TB_F|^TB_M, -x no) ===
+[2026-09-05 15:38:51]   16 samples
+[2026-09-05 15:51:10]   59460 SNPs after filter/thin
+[2026-09-05 15:51:10]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:51:10]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:51:10]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 15:51:10]   done TB_main
+[2026-09-05 15:51:10] === BR1_BR3 (pattern ^BR1_|^BR3_, -x no) ===
+[2026-09-05 15:51:11]   17 samples
+[2026-09-05 16:03:30]   54600 SNPs after filter/thin
+[2026-09-05 16:03:31]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:03:31]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:03:31]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:03:31]   done BR1_BR3
+[2026-09-05 16:03:31] === BR2 (pattern ^BR2_, -x no) ===
+[2026-09-05 16:03:31]   9 samples
+[2026-09-05 16:03:31]   WARNING: <10 samples, wide CI
+[2026-09-05 16:15:51]   53815 SNPs after filter/thin
+[2026-09-05 16:15:51]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:15:51]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:15:51]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:15:51]   done BR2
+[2026-09-05 16:15:51] === FP1 (pattern ^FP1_, -x no) ===
+[2026-09-05 16:15:51]   13 samples
+[2026-09-05 16:28:13]   59421 SNPs after filter/thin
+[2026-09-05 16:28:13]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:28:13]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:28:13]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:28:13]   done FP1
+[2026-09-05 16:28:13] === BB (pattern ^BB1_, -x no) ===
+[2026-09-05 16:28:13]   26 samples
+[2026-09-05 16:40:38]   59225 SNPs after filter/thin
+[2026-09-05 16:40:39]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:40:39]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:40:39]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:40:39]   done BB
+[2026-09-05 16:40:39] === KL (pattern ^KL1_, -x no) ===
+[2026-09-05 16:40:39]   26 samples
+[2026-09-05 16:53:06]   57654 SNPs after filter/thin
+[2026-09-05 16:53:07]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:53:07]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:53:07]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 16:53:07]   done KL
+[2026-09-05 16:53:07] === KW (pattern ^KW1_, -x no) ===
+[2026-09-05 16:53:07]   26 samples
+[2026-09-05 17:05:33]   58788 SNPs after filter/thin
+[2026-09-05 17:05:34]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 17:05:34]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 17:05:34]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 17:05:34]   done KW
+[2026-09-05 17:05:34] === PI (pattern ^PI1_, -x no) ===
+[2026-09-05 17:05:34]   17 samples
+[2026-09-05 17:18:15]   59268 SNPs after filter/thin
+[2026-09-05 17:18:16]   3.63M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 17:18:16]   10M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 17:18:16]   20M
+/var/spool/slurmd/job3149200/slurm_script: line 98: /scratch/user/myles_wagner/myles_wagner/CassWGS/software/currentNe2/currentne2: No such file or directory
+[2026-09-05 17:18:16]   done PI
+[2026-09-05 17:18:16] All currentNe2 runs complete. Outputs under /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/<run>/

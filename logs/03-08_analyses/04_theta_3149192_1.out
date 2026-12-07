@@ -1,0 +1,12 @@
+[2026-09-05 14:59:45] [BR] bamlist /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/04_theta/bamlists/BR_bamlist.txt (26 samples)
+[2026-09-05 14:59:47] [BR] minInd 13
+[2026-09-05 14:59:47] [BR] Step 1: doSaf
+[2026-09-05 22:56:40] [BR] SAF callable sites: 3501101
+[2026-09-05 22:56:40] [BR] Step 2: realSFS -fold 1
+[2026-09-05 23:16:08] [BR] SFS bins 53 (expect 53)
+[2026-09-05 23:16:08] [BR] Step 3: saf2theta
+[2026-09-05 23:28:01] [BR] Step 4a: global thetaStat
+[2026-09-05 23:28:35] [BR] Step 4b: 50kb/10kb windowed thetaStat
+[2026-09-05 23:29:15] [BR] summary:
+BR	26	20	54.6283	15497.3	20792	0
+[2026-09-05 23:29:15] [BR] done BR

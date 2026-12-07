@@ -1,0 +1,6 @@
+==== TB (21 samples) ====
+--- TB depth distribution (sites with depth>=1) ---
+  sites>=1: 343322576
+  median=273  p90=383  p95=403  p99=447  p99.9=762  max=10566
+  >>> suggested -setMaxDepth for TB : 447 (99th pct)
+==== done TB ====

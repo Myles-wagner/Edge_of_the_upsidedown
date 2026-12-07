@@ -1,0 +1,108 @@
+[2026-09-05 14:57:37] Diversity on: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/population_lists/Non-Clones_Final.txt (166 samples)
+[2026-09-05 14:57:37]   BB: 26 samples
+[2026-09-05 14:57:37]   BR: 26 samples
+[2026-09-05 14:57:37]   FP: 24 samples
+[2026-09-05 14:57:37]   TB: 21 samples
+[2026-09-05 14:57:37]   KL: 26 samples
+[2026-09-05 14:57:37]   KW: 26 samples
+[2026-09-05 14:57:37]   PI: 17 samples
+[2026-09-05 14:57:37] === BB ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3783.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 389.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 398.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 318.00 seconds
+[2026-09-05 16:19:08] === BR ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3757.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 389.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 395.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 314.00 seconds
+[2026-09-05 17:40:05] === FP ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3783.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 390.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 399.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 316.00 seconds
+[2026-09-05 19:01:34] === TB ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3804.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 390.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 396.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 314.00 seconds
+[2026-09-05 20:23:19] === KL ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3811.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 393.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 400.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 324.00 seconds
+[2026-09-05 21:45:27] === KW ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3784.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 390.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 404.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 316.00 seconds
+[2026-09-05 23:07:03] === PI ===
+Outputting Per-Site Nucleotide Diversity Statistics...
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3772.00 seconds
+Outputting Individual Heterozygosity
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 389.00 seconds
+Outputting Frequency Statistics...
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 397.00 seconds
+Outputting Individual Missingness
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 314.00 seconds
+Pop	N	mean_site_pi	mean_Ho	mean_F
+BB	26	-nan	0.3138	0.0051
+BR	26	-nan	0.3151	0.0065
+FP	24	-nan	0.3233	-0.0223
+TB	21	-nan	0.3762	-0.1352
+KL	26	-nan	0.3003	0.0268
+KW	26	-nan	0.3013	0.0157
+PI	17	-nan	0.3480	-0.0730
+[2026-09-06 00:37:08] Done. Summary: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/01_diversity/diversity_summary.txt

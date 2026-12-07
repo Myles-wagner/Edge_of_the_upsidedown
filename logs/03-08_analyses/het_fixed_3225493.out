@@ -1,0 +1,30 @@
+[2026-10-30 19:33:19] Per-site Ho/He on Dataset 2 (all samples dumped in VCF order)
+  group BB: 26 samples
+  group TB2: 5 samples
+  group TB3: 16 samples
+  group BR: 26 samples
+  group KW: 26 samples
+  group TB: 21 samples
+  group FP: 24 samples
+  group KL: 26 samples
+  group PI: 17 samples
+  TB2 member: TB2_21_S190_L005_R1_001
+  TB2 member: TB2_22_S191_L005_R1_001
+  TB2 member: TB2_23_S192_L005_R1_001
+  TB2 member: TB2_24_S165_L005_R1_001
+  TB2 member: TB2_26_S166_L005_R1_001
+
+=== Ho / He / FIS, same sites for every group (fixed) ===
+BB     11835520  0.2749   0.2768   0.0071
+BR     11810137  0.1698   0.1705   0.0041
+FP     11835520  0.2898   0.2840   -0.0205
+group  n_sites   mean_Ho  mean_He  FIS
+KL     11835520  0.2714   0.2760   0.0167
+KW     11835520  0.2557   0.2603   0.0180
+PI     11835516  0.2836   0.2650   -0.0702
+TB     11835519  0.3009   0.2655   -0.1332
+TB2    11823497  0.2637   0.2585   -0.0201
+TB3    11834887  0.3124   0.2454   -0.2730
+
+CHECK pooled TB Ho = 0.3009 ; weighted TB3/TB2 = 0.3008
+[2026-10-30 20:21:31] Done: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/08_TB_subsites/pixy_het/het_by_group_sameSites_fixed.tsv

@@ -1,0 +1,8 @@
+==== BB | minInd 12 | maxDepth 720 ====
+BAMs: 24
+Step 1: doSaf
+Step 2: realSFS -fold 1
+=== BB SFS ===
+bins: 50
+first 5: 282307879.011991 1216413.150735 975517.426425 928734.097908 876832.855158 
+=== done BB ===

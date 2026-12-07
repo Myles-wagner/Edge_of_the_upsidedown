@@ -1,0 +1,5 @@
+==== KW | minInd 13 | maxDepth 780 ====
+BAMs: 26
+Step 1: doSaf
+Step 2: realSFS -fold 1
+ERROR: realSFS failed

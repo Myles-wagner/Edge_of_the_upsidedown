@@ -1,0 +1,49 @@
+[2026-10-31 14:42:27] Dataset 1 v2 refilter on fc147, bcftools 1.18
+[2026-10-31 14:42:30] All 20 checkpoint VCFs present
+[2026-10-31 14:42:30] Filtering 20 scaffolds (10 at a time)
+scaffold                     old_total  new_total  old_variant  new_variant  invariant_QUALlt30_DPge500
+Scaffold_117_HRSCAF_135      11080261   18008087   1247565      1247565      6927826
+Scaffold_11_HRSCAF_12        12298065   20404010   1210033      1210033      8105945
+Scaffold_168_HRSCAF_201      13213345   22102502   1427091      1427091      8889157
+Scaffold_2593_HRSCAF_2754    8378831    13246890   849109       849109       4868059
+Scaffold_40109_HRSCAF_40345  6263588    9752937    773298       773298       3489349
+Scaffold_40114_HRSCAF_40359  11905527   20135851   1271084      1271084      8230324
+Scaffold_40122_HRSCAF_40411  10055040   16312889   1066853      1066853      6257849
+Scaffold_40135_HRSCAF_40458  5196533    8337539    557269       557269       3141006
+Scaffold_40138_HRSCAF_40465  13044102   21586179   1389849      1389849      8542077
+Scaffold_40140_HRSCAF_40479  8595927    14218611   992064       992064       5622684
+Scaffold_40141_HRSCAF_40491  6397773    10121778   747073       747073       3724005
+Scaffold_40152_HRSCAF_40518  8678140    14385564   891833       891833       5707424
+Scaffold_40161_HRSCAF_40537  7313378    12054462   742280       742280       4741084
+Scaffold_40164_HRSCAF_40545  7586445    12554819   800802       800802       4968374
+Scaffold_40168_HRSCAF_40561  8647401    14510392   926211       926211       5862991
+Scaffold_40170_HRSCAF_40571  8265436    13769992   957039       957039       5504556
+Scaffold_40196_HRSCAF_40652  7043154    9949374    923807       923807       2906220
+Scaffold_40197_HRSCAF_40653  7061262    11583729   737591       737591       4522467
+Scaffold_73_HRSCAF_87        6436180    10806931   773391       773391       4370751
+Scaffold_743_HRSCAF_861      12319323   19326987   1416932      1416932      7007664
+[2026-10-31 17:56:18] Check 1, variant records identical to original: 20/20 scaffolds
+[2026-10-31 17:56:18] Check 2, added records == invariant QUAL<30 DP>=500: 20/20 scaffolds
+Checking the headers and starting positions of 20 files
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_168_HRSCAF_201.vcf.gz	1103.964384 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_11_HRSCAF_12.vcf.gz	904.519387 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_743_HRSCAF_861.vcf.gz	801.806937 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40138_HRSCAF_40465.vcf.gz	1065.597189 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40114_HRSCAF_40359.vcf.gz	905.628082 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_117_HRSCAF_135.vcf.gz	971.124986 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40122_HRSCAF_40411.vcf.gz	459.684457 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40152_HRSCAF_40518.vcf.gz	457.191367 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_2593_HRSCAF_2754.vcf.gz	332.917700 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40168_HRSCAF_40561.vcf.gz	447.306018 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40140_HRSCAF_40479.vcf.gz	433.122369 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40170_HRSCAF_40571.vcf.gz	434.394565 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40196_HRSCAF_40652.vcf.gz	211.744591 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40164_HRSCAF_40545.vcf.gz	298.740997 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40161_HRSCAF_40537.vcf.gz	294.909131 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40109_HRSCAF_40345.vcf.gz	236.670613 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40197_HRSCAF_40653.vcf.gz	282.484957 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40141_HRSCAF_40491.vcf.gz	228.277257 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_73_HRSCAF_87.vcf.gz	245.592328 seconds
+Concatenating /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold/Scaffold_40135_HRSCAF_40458.vcf.gz	345.021848 seconds
+Totals, top 20: original 179779711 -> v2 293169523 (+113389812 invariant sites, +63.1%)
+[2026-10-31 21:49:37] Done: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/all_sites_filtered_v2_top20.vcf.gz (293169523 records). Per-scaffold table: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/refilter_ds1/per_scaffold_counts.tsv

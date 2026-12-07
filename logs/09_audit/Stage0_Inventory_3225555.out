@@ -1,0 +1,198 @@
+WARNING: bcftools not on PATH - VCF section will be skipped
+Stage 0 started Fri Oct 30 21:10:49 CDT 2026 on fc025
+FINAL = /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final
+[1] manifest
+  files: 26443
+[2] md5
+  md5: 1215
+[3] bundle
+[4] VCFs
+vcf  n_samples  n_records  n_contigs  index
+[5] PLINK
+results/05_pca_admixture/admixture_all/all_fixed	samples=166	snps=318939
+results/05_pca_admixture/admixture_florida/florida_fixed	samples=140	snps=318939
+results/05_pca_admixture/struct_all	samples=166	snps=318939
+results/05_pca_admixture/struct_florida	samples=140	snps=318939
+[6] sample lists
+list                                                          n    BB  BR  FP  KL  KW  PI  TB  other  md5_sorted_ids
+inputs/population_lists/drop_siblings.txt                     3    2   0   0   0   0   1   0   0      c2b4aab8440e
+inputs/population_lists/Non-Clones_Final.txt                  166  26  26  24  26  26  17  21  0      2dfeddab584a
+inputs/population_lists/Non-Siblings_Final.txt                163  24  26  24  26  26  16  21  0      09c8d55ea289
+results/01_diversity/pop_lists/BB_samples.txt                 26   26  0   0   0   0   0   0   0      ec289a130252
+results/01_diversity/pop_lists/BR_samples.txt                 26   0   26  0   0   0   0   0   0      75d4c5753776
+results/01_diversity/pop_lists/FP_samples.txt                 24   0   0   24  0   0   0   0   0      c241142bbcde
+results/01_diversity/pop_lists/KL_samples.txt                 26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/01_diversity/pop_lists/KW_samples.txt                 26   0   0   0   0   26  0   0   0      5d9396641249
+results/01_diversity/pop_lists/PI_samples.txt                 17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/01_diversity/pop_lists/TB_samples.txt                 21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/02_fst/pop_lists/BB_samples.txt                       26   26  0   0   0   0   0   0   0      ec289a130252
+results/02_fst/pop_lists/BR_samples.txt                       26   0   26  0   0   0   0   0   0      75d4c5753776
+results/02_fst/pop_lists/FP_samples.txt                       24   0   0   24  0   0   0   0   0      c241142bbcde
+results/02_fst/pop_lists/KL_samples.txt                       26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/02_fst/pop_lists/KW_samples.txt                       26   0   0   0   0   26  0   0   0      5d9396641249
+results/02_fst/pop_lists/PI_samples.txt                       17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/02_fst/pop_lists/TB_samples.txt                       21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/03_pixy/pixy_populations.txt                          166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/03_pixy/vcf_samples.txt                               192  26  26  26  26  26  26  26  10     1050ce62c39b
+results/04_theta/bamlists/BB_bamlist.txt                      26   26  0   0   0   0   0   0   0      ec289a130252
+results/04_theta/bamlists/BR_bamlist.txt                      26   0   26  0   0   0   0   0   0      75d4c5753776
+results/04_theta/bamlists/FP_bamlist.txt                      24   0   0   24  0   0   0   0   0      c241142bbcde
+results/04_theta/bamlists/KL_bamlist.txt                      26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/04_theta/bamlists/KW_bamlist.txt                      26   0   0   0   0   26  0   0   0      5d9396641249
+results/04_theta/bamlists/PI_bamlist.txt                      17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/04_theta/bamlists/TB_bamlist.txt                      21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/05_pca_admixture/admixture_all/all_fixed.fam          166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/05_pca_admixture/admixture_florida/florida_fixed.fam  140  26  0   24  26  26  17  21  0      ba5c28e8f39f
+results/05_pca_admixture/keep_all.txt                         166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/05_pca_admixture/keep_florida.txt                     140  26  0   24  26  26  17  21  0      ba5c28e8f39f
+results/05_pca_admixture/struct_all.fam                       166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/05_pca_admixture/struct_florida.fam                   140  26  0   24  26  26  17  21  0      ba5c28e8f39f
+results/06_currentNe2/BB/BB_samples.txt                       26   26  0   0   0   0   0   0   0      ec289a130252
+results/06_currentNe2/BR1_BR3/BR1_BR3_samples.txt             17   0   17  0   0   0   0   0   0      3682f2e6720f
+results/06_currentNe2/BR2/BR2_samples.txt                     9    0   9   0   0   0   0   0   0      beb0d910b3d7
+results/06_currentNe2/BR_all/BR_all_samples.txt               26   0   26  0   0   0   0   0   0      75d4c5753776
+results/06_currentNe2/BR_combined/BR_combined_samples.txt     26   0   26  0   0   0   0   0   0      75d4c5753776
+results/06_currentNe2/FP1/FP1_samples.txt                     13   0   0   13  0   0   0   0   0      4da86404fb80
+results/06_currentNe2/FP_all/FP_all_samples.txt               24   0   0   24  0   0   0   0   0      c241142bbcde
+results/06_currentNe2/FP_combined/FP_combined_samples.txt     24   0   0   24  0   0   0   0   0      c241142bbcde
+results/06_currentNe2/KL/KL_samples.txt                       26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/06_currentNe2/KW/KW_samples.txt                       26   0   0   0   0   26  0   0   0      5d9396641249
+results/06_currentNe2/PI/PI_samples.txt                       17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/06_currentNe2/TB_all/TB_all_samples.txt               21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/06_currentNe2/TB_combined/TB_combined_samples.txt     21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/06_currentNe2/TB_main/TB_main_samples.txt             16   0   0   0   0   0   0   16  0      c7402a6670ee
+results/07_stairway/bamlists/BB_bamlist.txt                   26   26  0   0   0   0   0   0   0      ec289a130252
+results/07_stairway/bamlists/BR_bamlist.txt                   26   0   26  0   0   0   0   0   0      75d4c5753776
+results/07_stairway/bamlists/FP_bamlist.txt                   24   0   0   24  0   0   0   0   0      c241142bbcde
+results/07_stairway/bamlists/KL_bamlist.txt                   26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/07_stairway/bamlists/KW_bamlist.txt                   26   0   0   0   0   26  0   0   0      5d9396641249
+results/07_stairway/bamlists/PI_bamlist.txt                   17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/07_stairway/bamlists/TB_bamlist.txt                   21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/07_stairway/depth/BB_bamlist.txt                      26   26  0   0   0   0   0   0   0      ec289a130252
+results/07_stairway/depth/BR_bamlist.txt                      26   0   26  0   0   0   0   0   0      75d4c5753776
+results/07_stairway/depth/FP_bamlist.txt                      24   0   0   24  0   0   0   0   0      c241142bbcde
+results/07_stairway/depth/KL_bamlist.txt                      26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/07_stairway/depth/KW_bamlist.txt                      26   0   0   0   0   26  0   0   0      5d9396641249
+results/07_stairway/depth/PI_bamlist.txt                      17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/07_stairway/depth/TB_bamlist.txt                      21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/08_TB_subsites/lists/BB.txt                           26   26  0   0   0   0   0   0   0      ec289a130252
+results/08_TB_subsites/lists/BR.txt                           26   0   26  0   0   0   0   0   0      75d4c5753776
+results/08_TB_subsites/lists/FP.txt                           24   0   0   24  0   0   0   0   0      c241142bbcde
+results/08_TB_subsites/lists/KL.txt                           26   0   0   0   26  0   0   0   0      3ae0a3f57d53
+results/08_TB_subsites/lists/KW.txt                           26   0   0   0   0   26  0   0   0      5d9396641249
+results/08_TB_subsites/lists/PI.txt                           17   0   0   0   0   0   17  0   0      7327e4ea2a62
+results/08_TB_subsites/lists/TB2_only.txt                     5    0   0   0   0   0   0   5   0      9fb9954d2258
+results/08_TB_subsites/lists/TB3_only.txt                     16   0   0   0   0   0   0   16  0      c7402a6670ee
+results/08_TB_subsites/lists/TB_pooled.txt                    21   0   0   0   0   0   0   21  0      d846db92c2b1
+results/08_TB_subsites/pixy_het/het_samples.txt               166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/08_TB_subsites/pixy_het/popfile_TBsplit.txt           166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/08_TB_subsites/theta_TB3/TB3_bamlist.txt              16   0   0   0   0   0   0   16  0      c7402a6670ee
+results/09_phylogeny/nuclear/sample_order_frondosa.txt        164  24  26  24  26  26  16  21  1      79b1a3a243e7
+results/09_phylogeny/nuclear/sample_order.txt                 163  24  26  24  26  26  16  21  0      09c8d55ea289
+results/09_phylogeny/nuclear/samples_used_frondosa.txt        164  24  26  24  26  26  16  21  1      79b1a3a243e7
+results/09_phylogeny/nuclear/samples_used.txt                 163  24  26  24  26  26  16  21  0      09c8d55ea289
+results/09_phylogeny/nuclear/vcf_sample_names.txt             192  26  26  26  26  26  26  26  10     1050ce62c39b
+results/10_divMigrate/population_map.txt                      166  26  26  24  26  26  17  21  0      2dfeddab584a
+results/10_divMigrate/sample_names.txt                        166  26  26  24  26  26  17  21  0      2dfeddab584a
+NonClones_vs_01diversity_poplists	A=166	B=166	shared=166	only_A=	only_B=
+NonClones_vs_02fst_poplists	A=166	B=166	shared=166	only_A=	only_B=
+NonClones_vs_pixy_populations	A=166	B=166	shared=166	only_A=	only_B=
+NonClones_vs_04theta_bamlists	A=166	B=166	shared=166	only_A=	only_B=
+NonSibs_vs_04theta_bamlists	A=163	B=166	shared=163	only_A=	only_B=BB1_10,BB1_19,PI1_09,
+NonClones_vs_PCA_keep_all	A=166	B=166	shared=166	only_A=	only_B=
+NonClones_vs_admix_all_fam	A=166	B=166	shared=166	only_A=	only_B=
+NonClones_vs_eigenvec	A=166	B=166	shared=166	only_A=	only_B=
+NonSibs_vs_07stairway_bamlists	A=163	B=166	shared=163	only_A=	only_B=BB1_10,BB1_19,PI1_09,
+NonClones_vs_07stairway_bamlists	A=166	B=166	shared=166	only_A=	only_B=
+Stairway_bamlists_vs_depth_bamlists	A=166	B=166	shared=166	only_A=	only_B=
+NonSibs_vs_nuclear_samples_used	A=163	B=163	shared=163	only_A=	only_B=
+NonClones_vs_divMigrate_samples	A=166	B=166	shared=166	only_A=	only_B=
+TB_main_vs_TB3_only	A=16	B=16	shared=16	only_A=	only_B=
+TB_all_vs_TB_pooled	A=21	B=21	shared=21	only_A=	only_B=
+TB3_theta_bamlist_vs_TB3_only	A=16	B=16	shared=16	only_A=	only_B=
+BR_all_vs_NonClones_BR	A=26	B=26	shared=26	only_A=	only_B=
+FP_all_vs_NonClones_FP	A=24	B=24	shared=24	only_A=	only_B=
+het_samples_vs_NonClones	A=166	B=166	shared=166	only_A=	only_B=
+== results/08_TB_subsites/pixy_het/het_column_order_fixed.txt
+BB1_01_S1_L005_R1_001
+BB1_02_S2_L005_R1_001
+BB1_04_S3_L005_R1_001
+BB1_05_S4_L005_R1_001
+BB1_06_S5_L005_R1_001
+== results/08_TB_subsites/pixy_het/het_column_order.txt
+BB1_01_S1_L005_R1_001
+BB1_02_S2_L005_R1_001
+BB1_04_S3_L005_R1_001
+BB1_05_S4_L005_R1_001
+BB1_06_S5_L005_R1_001
+== results/08_TB_subsites/pixy_het/het_membership_fixed.txt
+BB1_01_S1_L005_R1_001	BB
+BB1_02_S2_L005_R1_001	BB
+BB1_04_S3_L005_R1_001	BB
+BB1_05_S4_L005_R1_001	BB
+BB1_06_S5_L005_R1_001	BB
+== results/08_TB_subsites/pixy_het/het_membership.txt
+BB1_01_S1_L005_R1_001	BB
+BB1_02_S2_L005_R1_001	BB
+BB1_04_S3_L005_R1_001	BB
+BB1_05_S4_L005_R1_001	BB
+BB1_06_S5_L005_R1_001	BB
+[7] sacct
+  job IDs found: 41
+             JobID                                  JobName              Submit               Start                 End    Elapsed          State ExitCode                                                                                                        WorkDir 
+------------------ ---------------------------------------- ------------------- ------------------- ------------------- ---------- -------------- -------- -------------------------------------------------------------------------------------------------------------- 
+           3149186                          build_nonclones 2026-09-05T14:41:56 2026-09-05T14:42:02 2026-09-05T14:42:10   00:00:08      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+           3149189                             01_diversity 2026-09-05T14:57:16 2026-09-05T14:57:16 2026-09-06T00:37:08   09:39:52      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+           3149190                                   02_fst 2026-09-05T14:57:58 2026-09-05T14:58:03 2026-09-05T17:47:59   02:49:56      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+           3149191                                  03_pixy 2026-09-05T14:58:33 2026-09-05T14:58:43 2026-09-05T16:30:27   01:31:44      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_0                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-06T00:29:46   09:30:33      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_1                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-05T23:29:15   08:30:02      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_2                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-05T22:02:12   07:02:59      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_3                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-05T22:15:03   07:15:50      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_4                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-05T23:48:12   08:48:59      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_5                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-05T21:08:39   06:09:26      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149192_6                                 04_theta 2026-09-05T14:59:12 2026-09-05T14:59:13 2026-09-05T22:30:59   07:31:46      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+           3149199                             05_pca_admix 2026-09-05T15:00:28 2026-09-05T15:00:28 2026-09-05T19:00:30   04:00:02      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+           3149200                            06_currentNe2 2026-09-05T15:01:21 2026-09-05T15:01:22 2026-09-05T17:18:16   02:16:54      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+           3149401                            06_currentNe2 2026-09-05T23:34:03 2026-09-05T23:34:03 2026-09-06T02:16:01   02:41:58      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_0                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:35   00:00:23         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_1                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:21   00:00:09         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_2                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:22   00:00:10         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_3                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:22   00:00:10         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_4                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:20   00:00:08         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_5                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:21   00:00:09         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149555_6                            angsd_saf_sfs 2026-09-06T16:38:11 2026-09-06T16:38:12 2026-09-06T16:38:22   00:00:10         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_0                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:01 2026-09-06T16:48:27   00:00:26         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_1                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:02 2026-09-06T16:48:35   00:00:33         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_2                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:02 2026-09-06T16:48:10   00:00:08         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_3                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:02 2026-09-06T16:48:09   00:00:07         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_4                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:02 2026-09-06T16:48:08   00:00:06         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_5                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:02 2026-09-06T16:48:09   00:00:07         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149562_6                            angsd_saf_sfs 2026-09-06T16:48:01 2026-09-06T16:48:02 2026-09-06T16:48:11   00:00:09         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_0                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:57 2026-09-06T16:50:20   00:00:23         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_1                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:58 2026-09-06T16:50:25   00:00:27         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_2                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:58 2026-09-06T16:50:01   00:00:03         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_3                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:58 2026-09-06T16:50:01   00:00:03         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_4                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:58 2026-09-06T16:50:01   00:00:03         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_5                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:58 2026-09-06T16:50:01   00:00:03         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149569_6                            angsd_saf_sfs 2026-09-06T16:49:57 2026-09-06T16:49:58 2026-09-06T16:50:01   00:00:03         FAILED      1:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149576_0                            angsd_saf_sfs 2026-09-06T17:06:00 2026-09-06T17:06:00 2026-09-06T18:52:57   01:46:57      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149576_1                            angsd_saf_sfs 2026-09-06T17:06:00 2026-09-06T17:06:01 2026-09-06T18:18:51   01:12:50      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+         3149576_2                            angsd_saf_sfs 2026-09-06T17:06:00 2026-09-06T17:06:01 2026-09-06T18:39:48   01:33:47      COMPLETED      0:0               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/scripts 
+[8] silent failures
+  files under 100 bytes: 10
+  logs with flag words: 102
+[9] upstream search under /scratch/user/myles_wagner/myles_wagner/CassWGS (scripts only, outside 2026_Final)
+  candidate upstream scripts: 0
+== combined_relatedness.tsv
+2026-04-02 15:15	452919	/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/network_analysis/combined_relatedness.tsv
+== mito_reference_distances.tsv
+2026-10-07 18:58	24917	/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/mitochondrial/mito_reference_distances.tsv
+== pairwise_water_distances_km.csv
+== master_EZfate_connectivity_by_PLD.csv
+== mito_clade_assignments_all192.csv
+[pack]
+
+Done Fri Oct 30 21:20:27 CDT 2026
+Bundle: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/stage0/stage0_bundle.tar.gz  (512)
+Tar warnings: 0 (see tar_warnings.txt)

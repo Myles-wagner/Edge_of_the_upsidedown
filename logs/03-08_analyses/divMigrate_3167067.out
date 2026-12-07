@@ -1,0 +1,11 @@
+============================================
+Running divMigrate (2026_Final)
+============================================
+Working directory: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/10_divMigrate
+
+Fatal error: cannot open file 'divMigrate_analysis.R': No such file or directory
+
+============================================
+divMigrate job complete!
+Results in: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/10_divMigrate/divmigrate_results/
+============================================

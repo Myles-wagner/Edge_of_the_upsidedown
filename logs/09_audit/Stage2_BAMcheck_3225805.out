@@ -1,0 +1,24 @@
+Stage 2 BAM check started Sat Oct 31 00:28:31 CDT 2026 on fc100
+BAMs: 192 (expect 192)
+quickcheck failures: 0 (expect 0)
+BAMs with a read error or non-zero exit: 0 (expect 0)
+records per BAM (min / median / max):
+  1175822 / 35633028 / 57237818
+
+IBS files copied:
+total 12
+drwxrwxr-x 2 myles_wagner myles_wagner   4096 Oct 31 00:47 .
+drwxrwxr-x 3 myles_wagner myles_wagner   4096 Oct 31 00:47 ..
+-rw-rw-r-- 1 myles_wagner myles_wagner   2947 Oct 31 00:47 bermuda_bams.txt
+-rw-rw-r-- 1 myles_wagner myles_wagner  10343 Oct 31 00:47 bermuda_ibs.arg
+-rw-rw-r-- 1 myles_wagner myles_wagner   7208 Oct 31 00:47 bermuda_ibs.covMat
+-rw-rw-r-- 1 myles_wagner myles_wagner   6588 Oct 31 00:47 bermuda_ibs.ibsMat
+-rw-rw-r-- 1 myles_wagner myles_wagner  17629 Oct 31 00:47 florida_bams.txt
+-rw-rw-r-- 1 myles_wagner myles_wagner  10350 Oct 31 00:47 florida_ibs.arg
+-rw-rw-r-- 1 myles_wagner myles_wagner 252584 Oct 31 00:47 florida_ibs.covMat
+-rw-rw-r-- 1 myles_wagner myles_wagner 233450 Oct 31 00:47 florida_ibs.ibsMat
+  florida: matrix 161 rows x 161 cols; bams.txt 161 lines
+  bermuda: matrix 27 rows x 27 cols; bams.txt 27 lines
+
+Bundle: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/stage2/stage2_bundle.tar.gz (168K)
+Done Sat Oct 31 00:47:49 CDT 2026

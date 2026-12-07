@@ -1,0 +1,9 @@
+==== PI | minInd 8 | maxDepth 628 (p99.9) ====
+BAMs: 17
+Step 1: doSaf
+SAF callable sites: 3750745
+Step 2: realSFS -fold 1
+=== PI SFS ===
+bins: 35
+first 6: 289208778.050312 616229.346336 507445.344132 497250.570782 386670.226439 377861.371006 
+==== done PI ====

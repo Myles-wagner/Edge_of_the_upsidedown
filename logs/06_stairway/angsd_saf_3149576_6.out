@@ -1,0 +1,8 @@
+==== BR | minInd 13 | maxDepth 780 ====
+BAMs: 26
+Step 1: doSaf
+Step 2: realSFS -fold 1
+=== BR SFS ===
+bins: 54
+first 5: 274892800.765322 964814.375773 605649.360965 479770.097215 449761.049530 
+=== done BR ===

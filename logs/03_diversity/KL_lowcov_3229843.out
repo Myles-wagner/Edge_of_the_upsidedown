@@ -1,0 +1,139 @@
+[2026-11-02 01:31:52] Low-coverage KL samples dropped from KL23:
+KL1_06_S81_L005_R1_001
+KL1_08_S82_L005_R1_001
+KL1_14_S86_L005_R1_001
+[2026-11-02 01:31:53] Per-site Ho/He on Dataset 2
+  group BB: 26 samples
+  group BR: 26 samples
+  group KW: 26 samples
+  group TB: 21 samples
+  group KL23: 23 samples
+  group FP: 24 samples
+  group KL: 26 samples
+  group PI: 17 samples
+
+=== Ho / He / FIS (KL23 = KL without the three low-coverage samples) ===
+BB     11835520  0.2749   0.2768   0.0071
+BR     11810137  0.1698   0.1705   0.0041
+FP     11835520  0.2898   0.2840   -0.0205
+group  n_sites   mean_Ho  mean_He  FIS
+KL     11835520  0.2714   0.2760   0.0167
+KL23   11835520  0.2764   0.2796   0.0113
+KW     11835520  0.2557   0.2603   0.0180
+PI     11835516  0.2836   0.2650   -0.0702
+TB     11835519  0.3009   0.2655   -0.1332
+
+=== check against 08d ===
+BR    Ho 0.1698 vs 08d 0.1698 | FIS 0.0041 vs 08d 0.0041  match
+FP    Ho 0.2898 vs 08d 0.2898 | FIS -0.0205 vs 08d -0.0205  match
+group Ho mean_Ho vs 08d mean_Ho | FIS FIS vs 08d FIS  match
+KL    Ho 0.2714 vs 08d 0.2714 | FIS 0.0167 vs 08d 0.0167  match
+KW    Ho 0.2557 vs 08d 0.2557 | FIS 0.0180 vs 08d 0.0180  match
+PI    Ho 0.2836 vs 08d 0.2836 | FIS -0.0702 vs 08d -0.0702  match
+TB    Ho 0.3009 vs 08d 0.3009 | FIS -0.1332 vs 08d -0.1332  match
+[2026-11-02 02:11:10] currentNe2 KL23: 23 samples
+[2026-11-02 02:23:38]   59331 SNPs after filter/thin (KL with 26 samples had 57,654)
+[2026-11-02 02:23:38]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf took 0.29 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23_3.63M_OUTPUT.txt generated
+[2026-11-02 02:24:21]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf took 0.17 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23_10M_OUTPUT.txt generated
+[2026-11-02 02:25:04]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf took 0.17 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23_20M_OUTPUT.txt generated
+
+=== currentNe2 KL23, 10 M output ===
+# (currentNe v 2.0)
+# Command: /scratch/user/myles_wagner/myles_wagner/software/currentNe2/currentne2 -t 8 -o /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23_10M_OUTPUT.txt /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov/currentNe2_KL23/KL23.vcf 10
+# Running time:42.7666sec
+#
+# PREPROCESSING INFORMATION:
+# A single population model is assumed with the possibility of considering the existence of full-sibs.
+# The total genome size is given in the command line. The assignments of markers to chromosomes 
+#   are known. The locations within the chromosomes are unknown or ignored. Chromosome sizes are 
+#   assumed to be proportional to the number of markers they have. The genetic distances between
+#   loci pairs are unknown. Distances are assumed to folow a triangular distribution.
+# Ne will be inferred using the distribution of recombination rates calculated from the distribution
+#   of distances, and the correlation of the alleles pooled across all pairs of loci.
+#
+# INPUT PARAMETERS:
+# Number of chromosomes in the .map file:
+20
+# Genome size in Morgans:
+10.00
+# Total number of individuals in the input file:
+23
+# Effective Number of individuals included in the analysis (excluding missing genotypes):
+22.75
+# Number of SNPs in the input file:
+59331
+# Number of SNPs included in the analysis (only polymorphic and with less than 20% missing data):
+59331
+# Number of SNP pairs included in the analysis:
+1760054115
+# Proportion of missing data:
+0.01084885
+# Number of full siblings that a random individual in the population has:
+Not given
+# Number of full siblings that a random individuals in the sample has:
+Not given
+#
+# OUTPUT PARAMETERS:
+# Observed d^2 of the entire sample (weighted correlation of loci pairs):
+0.04570623
+# Observed d^2 of the sample (only between different chromosomes):
+0.04400918
+# Observed d^2 of the sample (within chromosomes):
+0.07503398
+# Expected heterozygosity of the individuals in the sample under H-W eq.:
+0.34165346
+# Observed heterozygosity of the individuals in the sample:
+0.34976075
+# Observed F value in the sample (excess of homozygotes):
+-0.02310040
+#
+# Ne estimation by integration over the whole genome.
+# Based on 1760054115 pairs of SNPs.
+# Ne point estimate:
+223.78
+# Lower limit of 50% CI:
+193.53
+# Upper bound of 50% CI:
+258.74
+# Lower limit of 90% CI:
+157.04
+# Upper limit of 90% CI:
+318.86
+# Estimated Number of full siblings that a random individuals has in the population:
+0.00
+#
+#
+# Ne estimation based only on LD between chromosomes:
+# Based on 1664808380 pairs of SNPs between chromosomes.
+# Ne point estimate:
+2217.20
+# Lower limit of 50% CI:
+1254.25
+# Upper limit of 50% CI:
+3919.46
+# Lower limit of 90% CI:
+552.56
+# Upper limit of 90% CI:
+8896.67
+# Estimated Number of full siblings that a random individuals has in the population (c=0.5):
+0.00
+#
+[2026-11-02 02:25:46] Done: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/14_KL_lowcov

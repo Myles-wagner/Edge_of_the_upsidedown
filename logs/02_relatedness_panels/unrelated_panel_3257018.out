@@ -1,0 +1,32 @@
+Non-clonal panel: 166 samples
+First-degree pairs (0.354 <= rab < 0.9, TB3 pooled-run pairs skipped): 32
+TB3-only run: 120 non-clonal pairs checked
+TB3-only run: no first-degree pairs among non-clonal samples
+Group BB1_01, BB1_15, BB1_19: 3 pairs, minimum removal 2, 3 option(s)
+    drop BB1_01, BB1_19 (summed depth 21.18)  <- used
+    drop BB1_01, BB1_15 (summed depth 23.72)
+    drop BB1_15, BB1_19 (summed depth 28.47)
+Group BB1_05, BB1_10, BB1_18: 2 pairs, minimum removal 1, 1 option(s)
+    drop BB1_05 (summed depth 14.44)  <- used
+Group BB1_06, BB1_27, BB1_33: 3 pairs, minimum removal 2, 3 option(s)
+    drop BB1_27, BB1_33 (summed depth 23.61)  <- used
+    drop BB1_06, BB1_27 (summed depth 24.03)
+    drop BB1_06, BB1_33 (summed depth 25.24)
+Group FP1_19, FP1_20, FP1_21, FP1_32: 3 pairs, minimum removal 1, 1 option(s)
+    drop FP1_32 (summed depth 10.03)  <- used
+Group FP1_24, FP1_27, FP1_34: 3 pairs, minimum removal 2, 3 option(s)
+    drop FP1_27, FP1_34 (summed depth 21.80)  <- used
+    drop FP1_24, FP1_27 (summed depth 26.20)
+    drop FP1_24, FP1_34 (summed depth 28.98)
+Group PI1_01, PI1_02, PI1_08, PI1_09, PI1_10, PI1_16, PI1_20, PI1_24, PI1_27, PI1_29: 15 pairs, minimum removal 4, 2 option(s)
+    drop PI1_09, PI1_16, PI1_20, PI1_29 (summed depth 61.40)  <- used
+    drop PI1_02, PI1_09, PI1_20, PI1_29 (summed depth 62.86)
+Group TB2_22, TB2_23, TB2_26: 3 pairs, minimum removal 2, 3 option(s)
+    drop TB2_22, TB2_26 (summed depth 31.19)  <- used
+    drop TB2_23, TB2_26 (summed depth 33.25)
+    drop TB2_22, TB2_23 (summed depth 33.94)
+
+Dropped 14: BB1_01, BB1_05, BB1_19, BB1_27, BB1_33, FP1_27, FP1_32, FP1_34, PI1_09, PI1_16, PI1_20, PI1_29, TB2_22, TB2_26
+Unrelated panel: 152 samples -> /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/population_lists/Unrelated_152.txt
+Per prefix: BB1 21, BR1 13, BR2 9, BR3 4, FP1 10, FP2 5, FP3 6, KL1 26, KW1 26, PI1 13, TB 9, TB2 3, TB3 7
+md5 8abe17758b35bf01499ea406f5ba5a28  /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/population_lists/Unrelated_152.txt

@@ -1,0 +1,11 @@
+[2026-10-31 00:44:22] raw fastq files found: 386 (expect 386 = 193 R1 + 193 R2)
+[2026-10-31 00:44:22] running md5sum with 8 workers
+[2026-10-31 00:47:26] md5 lines: 386
+[2026-10-31 00:47:28] R1: 193   R2: 193   unlabeled: 0
+[2026-10-31 00:47:28] unpaired files (should be none):
+[2026-10-31 00:47:28] sample IDs with more than one R1:
+[2026-10-31 00:47:28] R1 IDs with no BAM (192 BAM IDs):
+  Undetermined
+[2026-10-31 00:47:28] BAM IDs with no R1:
+[2026-10-31 00:47:28] total raw size: 559.2 GB
+[2026-10-31 00:47:28] Send me: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/sra/fastq_inventory.tsv and this .out

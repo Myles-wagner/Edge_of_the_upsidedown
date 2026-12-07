@@ -1,0 +1,6 @@
+==== BR (26 samples) ====
+--- BR depth distribution (sites with depth>=1) ---
+  sites>=1: 321058261
+  median=320  p90=429  p95=451  p99=501  p99.9=947  max=12000
+  >>> suggested -setMaxDepth for BR : 501 (99th pct)
+==== done BR ====

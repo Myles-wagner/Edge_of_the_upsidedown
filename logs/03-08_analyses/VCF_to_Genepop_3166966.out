@@ -1,0 +1,69 @@
+============================================
+Converting VCF to Genepop format (2026_Final)
+============================================
+
+Input VCF:      /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/variants_ldpruned_top20.vcf.gz
+Non-clone list: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/population_lists/Non-Clones_Final.txt
+Output dir:     /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/10_divMigrate
+
+Step 1: Filtering to non-clonal samples...
+Input VCF has 318939 SNPs
+After non-clone filter: 318939 SNPs
+
+Step 2: Converting VCF version 4.3 to 4.2 for VCFtools...
+VCF version converted
+
+Step 2: Thinning SNPs for divMigrate...
+
+VCFtools - 0.1.16
+(C) Adam Auton and Anthony Marcketta 2009
+
+Parameters as interpreted:
+	--gzvcf temp_nonclones_v42.vcf.gz
+	--recode-INFO-all
+	--thin 10000
+	--out thinned_for_divmigrate
+	--recode
+
+Using zlib version: 1.2.13
+Warning: Expected at least 2 parts in INFO entry: ID=PR,Number=0,Type=Flag,Description="Provisional reference allele, may not be based on real reference genome">
+After filtering, kept 166 out of 166 Individuals
+Outputting VCF file...
+After filtering, kept 29346 out of a possible 318939 Sites
+Run Time = 2.00 seconds
+After thinning (10kb spacing): 29346 SNPs
+
+Step 3: Creating population map...
+Population counts:
+     26 BB
+     26 BR
+     24 FP
+     26 KL
+     26 KW
+     17 PI
+     21 TB
+
+Step 4: Converting to Genepop format...
+Number of loci: 29346
+  Processing population: BB
+  Processing population: BR
+  Processing population: FP
+  Processing population: TB
+  Processing population: PI
+  Processing population: KL
+  Processing population: KW
+
+============================================
+Conversion complete!
+============================================
+
+Output files in /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/10_divMigrate:
+  - cassiopea_divmigrate.gen (Genepop format for divMigrate)
+  - thinned_for_divmigrate.vcf.gz (thinned VCF)
+  - population_map.txt (sample to population mapping)
+  - locus_names.txt (locus IDs)
+
+File size:
+-rw-rw-r-- 1 myles_wagner myles_wagner 29M Sep 19 23:08 cassiopea_divmigrate.gen
+
+Next: verify the population counts sum to 166, then run the divMigrate R script.

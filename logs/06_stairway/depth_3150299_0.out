@@ -1,0 +1,6 @@
+==== BB (26 samples) ====
+--- BB depth distribution (sites with depth>=1) ---
+  sites>=1: 348624249
+  median=286  p90=406  p95=428  p99=477  p99.9=793  max=12000
+  >>> suggested -setMaxDepth for BB : 477 (99th pct)
+==== done BB ====

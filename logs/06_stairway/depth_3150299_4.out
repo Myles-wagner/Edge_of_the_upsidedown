@@ -1,0 +1,6 @@
+==== PI (17 samples) ====
+--- PI depth distribution (sites with depth>=1) ---
+  sites>=1: 342472962
+  median=222  p90=313  p95=330  p99=368  p99.9=628  max=9651
+  >>> suggested -setMaxDepth for PI : 368 (99th pct)
+==== done PI ====

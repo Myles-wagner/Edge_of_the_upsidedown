@@ -1,0 +1,8 @@
+==== FP | minInd 12 | maxDepth 720 ====
+BAMs: 24
+Step 1: doSaf
+Step 2: realSFS -fold 1
+=== FP SFS ===
+bins: 50
+first 5: 277272178.090323 1213169.276605 995238.038583 879489.986627 900981.770366 
+=== done FP ===

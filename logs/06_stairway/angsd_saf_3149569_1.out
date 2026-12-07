@@ -1,0 +1,5 @@
+==== FP | minInd 12 | maxDepth 720 ====
+BAMs: 24
+Step 1: doSaf
+Step 2: realSFS -fold 1
+ERROR: realSFS failed

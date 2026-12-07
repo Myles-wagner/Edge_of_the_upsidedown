@@ -1,0 +1,6 @@
+==== KW (26 samples) ====
+--- KW depth distribution (sites with depth>=1) ---
+  sites>=1: 353635671
+  median=324  p90=450  p95=472  p99=521  p99.9=893  max=12000
+  >>> suggested -setMaxDepth for KW : 521 (99th pct)
+==== done KW ====

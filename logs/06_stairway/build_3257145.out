@@ -1,0 +1,23 @@
+[2026-11-11 01:08:54] BB: N=21, SFS bins=43 (2N+1), provenance present
+[2026-11-11 01:08:54] FP: N=21, SFS bins=43 (2N+1), provenance present
+[2026-11-11 01:08:54] PI: N=13, SFS bins=27 (2N+1), provenance present
+[2026-11-11 01:08:54] BB: nseq=42 L=292526073 SFS bins used=21 nrand='10 20 30 40'
+[2026-11-11 01:08:54] FP: nseq=42 L=287760705 SFS bins used=21 nrand='10 20 30 40'
+[2026-11-11 01:08:54] PI: nseq=26 L=297173594 SFS bins used=13 nrand='6 12 18 24'
+[2026-11-11 01:09:04] built BB_mu1e9 (800 step-1 commands)
+[2026-11-11 01:09:05] built BB_mu4e9 (800 step-1 commands)
+[2026-11-11 01:09:07] built BB_mu1e8 (800 step-1 commands)
+[2026-11-11 01:09:09] built FP_mu1e9 (800 step-1 commands)
+[2026-11-11 01:09:11] built FP_mu4e9 (800 step-1 commands)
+[2026-11-11 01:09:12] built FP_mu1e8 (800 step-1 commands)
+[2026-11-11 01:09:14] built PI_mu1e9 (800 step-1 commands)
+[2026-11-11 01:09:15] built PI_mu4e9 (800 step-1 commands)
+[2026-11-11 01:09:17] built PI_mu1e8 (800 step-1 commands)
+[2026-11-11 01:09:17] Spot-check PI_mu4e9:
+#input setting
+popid: PI_mu4e9
+nseq: 26
+L: 297173594
+whether_folded: true
+SFS: 682731 606996 577443 518269 476606 449431 367310 363314 354675 327031 329463 325885 161926
+[2026-11-11 01:09:17] Ready for 18d (9-task Stairway array)

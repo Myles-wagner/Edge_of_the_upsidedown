@@ -1,0 +1,35 @@
+[2026-11-03 00:23:01] Trim Galore reports: 386 (expect 384 = 192 x R1/R2)
+[2026-11-03 00:23:34] Bowtie2 logs: 192 (expect 192)
+[2026-11-03 00:23:50] BBSplit refstats files: 181
+[2026-11-03 00:24:13] short (< 20 kb) sequences in each Cassiopea reference, with headers containing 'mito':
+  99412 cass_and
+    109 cass_xam
+[2026-11-03 00:26:30] row counts:
+   1078 /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/mapping_efficiency/bbsplit_refstats_all.tsv
+ 101533 /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/mapping_efficiency/bbsplit_sequences.tsv
+    182 /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/mapping_efficiency/bbsplit_unambiguous_by_reference.tsv
+    193 /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/mapping_efficiency/bowtie2_logs.tsv
+    387 /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/mapping_efficiency/trimgalore_reports.tsv
+ 103373 total
+[2026-11-03 00:26:30] first rows:
+--- bbsplit_refstats_all.tsv
+library	#name	%unambiguousReads	unambiguousMB	%ambiguousReads	ambiguousMB	unambiguousReads	ambiguousReads	assignedReads	assignedBases
+BB1_01_S1_L005_R1_001	cass_and	32.11253	1069.317197	39.09370	1300.265774	7190388	8753558	15934732	2368267547
+BB1_01_S1_L005_R1_001	cass_xam	27.48683	915.455188	39.08196	1299.893371	6154638	8750928	6154638	915455188
+--- bbsplit_sequences.tsv
+cass_xam	Scaffold_11_HRSCAF=12	25564569
+cass_xam	Scaffold_47_HRSCAF=55	50041
+cass_xam	Scaffold_73_HRSCAF=87	12311769
+--- bbsplit_unambiguous_by_reference.tsv
+library	xam_unamb_all	and_unamb_all	xam_unamb_ge20kb	and_unamb_ge20kb	xam_amb_all	and_amb_all
+BB1_01_S1_L005_R1_001	7076219	8233295	7052029	7453927	6722285	7191452
+BB1_02_S2_L005_R1_001	12839823	16626552	12802271	15082543	13166348	14041045
+--- bowtie2_logs.tsv
+library	read_pairs	conc_0	conc_1	conc_gt1	overall_alignment_rate_pct
+BB1_01_S1_L005_R1_001	11195611	801445	6122773	4271393	92.84
+BB1_02_S2_L005_R1_001	21936185	1484519	11647560	8804106	93.23
+--- trimgalore_reports.tsv
+report	total_reads_processed	reads_written	total_bp_processed	quality_trimmed_bp	bp_written	pairs_removed_length
+BB1_01_S1_L005_R1_001.fastq.gz_trimming_report.txt	11282639	11282639	1703678489	4200447	1673443524	NA
+BB1_01_S1_L005_R2_001.fastq.gz_trimming_report.txt	11282639	11282639	1703678489	9714150	1667022629	87028
+[2026-11-03 00:26:30] download: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/mapping_efficiency.tar.gz

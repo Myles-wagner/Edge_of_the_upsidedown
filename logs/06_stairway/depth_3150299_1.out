@@ -1,0 +1,6 @@
+==== FP (24 samples) ====
+--- FP depth distribution (sites with depth>=1) ---
+  sites>=1: 348330871
+  median=229  p90=336  p95=358  p99=402  p99.9=641  max=10072
+  >>> suggested -setMaxDepth for FP : 402 (99th pct)
+==== done FP ====

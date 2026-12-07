@@ -1,0 +1,5 @@
+==== PI | minInd 8 | maxDepth 480 ====
+BAMs: 16
+Step 1: doSaf
+Step 2: realSFS -fold 1
+ERROR: realSFS failed

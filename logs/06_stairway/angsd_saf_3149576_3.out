@@ -1,0 +1,8 @@
+==== KW | minInd 13 | maxDepth 780 ====
+BAMs: 26
+Step 1: doSaf
+Step 2: realSFS -fold 1
+=== KW SFS ===
+bins: 54
+first 5: 291995688.275240 1207286.513106 759056.355194 758127.916972 708160.139824 
+=== done KW ===

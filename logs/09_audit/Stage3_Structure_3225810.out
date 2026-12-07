@@ -1,0 +1,51 @@
+[2026-10-31 00:42:59] Stage 3 structure checks on fc009
+[2026-10-31 00:42:59] [1] relationship matrix for the 166-sample PCA
+[2026-10-31 00:43:03]   samples: 166; trace (= total variance): 186.391233
+[2026-10-31 00:43:03]   first 5 PCs (pct of total variance is what goes on the axes):
+PC   eigenvalue  pct_of_top20  pct_of_total  cum_pct_of_total
+PC1  26.4332     31.97         14.18         14.18
+PC2  11.2184     13.57         6.02          20.20
+PC3  8.1333      9.84          4.36          24.56
+PC4  5.4309      6.57          2.91          27.48
+PC5  4.4016      5.32          2.36          29.84
+[2026-10-31 00:43:03] [2] 163-sample PCA and ADMIXTURE
+[2026-10-31 00:43:03]   keep lists: 163 all (expect 163), 137 Florida (expect 137)
+[2026-10-31 00:43:07]   beds: 163 x 318939;  Florida 137 x 318939
+[2026-10-31 00:43:08]   163 PCA first 3 PCs:
+PC   eigenvalue  pct_of_total
+PC1  26.2344     14.32
+PC2  11.0888     6.05
+PC3  8.0551      4.40
+[2026-10-31 00:54:25]   struct163 K=7: CV error (K=7): 0.52906
+[2026-10-31 01:00:51]   struct163_fl K=6: CV error (K=6): 0.56268
+[2026-10-31 01:00:51] [3] bundling large text outputs (gzipped)
+[2026-10-31 01:01:00]   TB-split pixy files present:
+    338	het_by_group_sameSites_fixed.tsv
+    338	het_by_group_sameSites.tsv
+    4.5K	het_column_order_fixed.txt
+    3.8K	het_column_order.txt
+    4.4K	het_membership_fixed.txt
+    4.4K	het_membership.txt
+    3.8K	het_samples.txt
+    4.3K	popfile_TBsplit.txt
+    538	TBsplit_dxy_summary.tsv
+    20M	TBsplit_dxy.txt
+    512	TBsplit_fst_summary.tsv
+    15M	TBsplit_fst.txt
+    116	TBsplit_pi_summary.tsv
+    5.3M	TBsplit_pi.txt
+  2.0M	BB.thetas.windowed.pestPG.gz
+  2.0M	BR.thetas.windowed.pestPG.gz
+  2.0M	FP.thetas.windowed.pestPG.gz
+  2.0M	KL.thetas.windowed.pestPG.gz
+  2.0M	KW.thetas.windowed.pestPG.gz
+  2.0M	PI.thetas.windowed.pestPG.gz
+  4.0M	pixy_2026_final_dxy.txt.gz
+  2.2M	pixy_2026_final_fst.txt.gz
+  1.4M	pixy_2026_final_pi.txt.gz
+  5.2M	TBsplit_dxy.txt.gz
+  2.8M	TBsplit_fst.txt.gz
+  1.6M	TBsplit_pi.txt.gz
+  2.0M	TB.thetas.windowed.pestPG.gz
+[2026-10-31 01:01:02] Bundle: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/audit/stage3/stage3_bundle.tar.gz (30M)
+[2026-10-31 01:01:02] Done

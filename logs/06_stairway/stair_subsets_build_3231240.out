@@ -1,0 +1,18 @@
+[2026-11-03 13:07:40] TB3: N=16, SFS bins=33 (2N+1), provenance present
+[2026-11-03 13:07:40] PI12: N=12, SFS bins=25 (2N+1), provenance present
+[2026-11-03 13:07:40] TB3: nseq=32 L=300305356 SFS bins used=16 nrand='8 15 22 30'
+[2026-11-03 13:07:40] PI12: nseq=24 L=292425421 SFS bins used=12 nrand='6 11 16 22'
+[2026-11-03 13:07:54] built TB3_mu1e9 (1607 commands)
+[2026-11-03 13:08:00] built TB3_mu4e9 (1607 commands)
+[2026-11-03 13:08:07] built TB3_mu1e8 (1607 commands)
+[2026-11-03 13:08:12] built PI12_mu1e9 (1607 commands)
+[2026-11-03 13:08:18] built PI12_mu4e9 (1607 commands)
+[2026-11-03 13:08:25] built PI12_mu1e8 (1607 commands)
+[2026-11-03 13:08:25] Spot-check PI12_mu4e9:
+#input setting
+popid: PI12_mu4e9
+nseq: 24
+L: 292425421
+whether_folded: true
+SFS: 562007 498538 437260 430177 439989 438539 371998 385672 320251 318306 321620 172440
+[2026-11-03 13:08:25] Ready for 17c (6-task Stairway array)

@@ -1,0 +1,296 @@
+[2026-01-24 13:48:11] ============================================
+[2026-01-24 13:48:11] Starting BCFtools Variant Calling Pipeline
+[2026-01-24 13:48:11] (All-Sites Version)
+[2026-01-24 13:48:11] ============================================
+[2026-01-24 13:48:11] Creating BAM file list...
+[2026-01-24 13:48:11] Found 192 BAM files for processing
+[2026-01-24 13:48:11] Extracting all Cassiopea scaffolds from reference...
+[2026-01-24 13:48:11] Found 181 scaffolds to process
+[2026-01-24 13:48:12] Top 20 scaffolds (chromosomes) saved to: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/top20_scaffolds.txt
+[2026-01-24 13:48:12] Beginning scaffold-by-scaffold variant calling...
+[2026-01-24 13:48:12] Scaffold Scaffold_11_HRSCAF_12 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_47_HRSCAF_55 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_73_HRSCAF_87 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_88_HRSCAF_102 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_112_HRSCAF_129 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_117_HRSCAF_135 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_123_HRSCAF_144 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_134_HRSCAF_157 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_168_HRSCAF_201 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_170_HRSCAF_204 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_173_HRSCAF_208 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_188_HRSCAF_230 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_189_HRSCAF_231 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_203_HRSCAF_246 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_214_HRSCAF_261 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_230_HRSCAF_284 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_233_HRSCAF_287 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_234_HRSCAF_288 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_235_HRSCAF_291 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_237_HRSCAF_294 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_238_HRSCAF_296 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_239_HRSCAF_298 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_240_HRSCAF_299 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_242_HRSCAF_302 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_246_HRSCAF_308 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_248_HRSCAF_310 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_252_HRSCAF_314 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_253_HRSCAF_315 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_256_HRSCAF_319 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_257_HRSCAF_320 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_258_HRSCAF_322 already processed, skipping
+[2026-01-24 13:48:12] Scaffold Scaffold_260_HRSCAF_324 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_264_HRSCAF_329 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_265_HRSCAF_331 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_272_HRSCAF_340 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_273_HRSCAF_341 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_282_HRSCAF_351 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_284_HRSCAF_353 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_288_HRSCAF_358 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_290_HRSCAF_360 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_291_HRSCAF_361 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_293_HRSCAF_364 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_297_HRSCAF_370 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_298_HRSCAF_371 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_302_HRSCAF_377 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_303_HRSCAF_378 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_304_HRSCAF_379 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_305_HRSCAF_380 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_307_HRSCAF_382 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_308_HRSCAF_384 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_309_HRSCAF_385 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_311_HRSCAF_387 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_312_HRSCAF_388 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_314_HRSCAF_390 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_315_HRSCAF_391 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_318_HRSCAF_394 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_319_HRSCAF_395 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_320_HRSCAF_396 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_321_HRSCAF_397 already processed, skipping
+[2026-01-24 13:48:13] Scaffold Scaffold_322_HRSCAF_398 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_325_HRSCAF_401 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_326_HRSCAF_402 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_327_HRSCAF_403 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_328_HRSCAF_404 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_329_HRSCAF_405 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_330_HRSCAF_406 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_334_HRSCAF_411 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_335_HRSCAF_412 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_336_HRSCAF_413 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_337_HRSCAF_414 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_338_HRSCAF_415 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_339_HRSCAF_416 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_342_HRSCAF_420 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_344_HRSCAF_422 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_345_HRSCAF_423 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_347_HRSCAF_426 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_348_HRSCAF_427 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_349_HRSCAF_428 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_351_HRSCAF_430 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_352_HRSCAF_431 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_354_HRSCAF_433 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_355_HRSCAF_434 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_356_HRSCAF_435 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_357_HRSCAF_437 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_359_HRSCAF_439 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_360_HRSCAF_440 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_361_HRSCAF_441 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_362_HRSCAF_442 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_365_HRSCAF_446 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_366_HRSCAF_447 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_368_HRSCAF_449 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_369_HRSCAF_450 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_370_HRSCAF_451 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_371_HRSCAF_452 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_372_HRSCAF_454 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_514_HRSCAF_615 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_566_HRSCAF_671 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_681_HRSCAF_796 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_743_HRSCAF_861 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_1215_HRSCAF_1347 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_1242_HRSCAF_1375 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_1446_HRSCAF_1581 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_2032_HRSCAF_2179 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_2593_HRSCAF_2754 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_2716_HRSCAF_2879 already processed, skipping
+[2026-01-24 13:48:14] Scaffold Scaffold_2979_HRSCAF_3147 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40093_HRSCAF_40266 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40095_HRSCAF_40278 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40096_HRSCAF_40279 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40097_HRSCAF_40281 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40098_HRSCAF_40286 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40101_HRSCAF_40312 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40102_HRSCAF_40314 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40105_HRSCAF_40324 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40106_HRSCAF_40325 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40107_HRSCAF_40326 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40109_HRSCAF_40345 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40110_HRSCAF_40347 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40111_HRSCAF_40348 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40112_HRSCAF_40350 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40113_HRSCAF_40355 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40114_HRSCAF_40359 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40115_HRSCAF_40360 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40116_HRSCAF_40368 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40117_HRSCAF_40389 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40121_HRSCAF_40408 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40122_HRSCAF_40411 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40123_HRSCAF_40412 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40125_HRSCAF_40423 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40126_HRSCAF_40432 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40127_HRSCAF_40433 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40128_HRSCAF_40436 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40129_HRSCAF_40437 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40130_HRSCAF_40438 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40132_HRSCAF_40440 already processed, skipping
+[2026-01-24 13:48:15] Scaffold Scaffold_40133_HRSCAF_40442 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40134_HRSCAF_40443 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40135_HRSCAF_40458 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40136_HRSCAF_40459 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40138_HRSCAF_40465 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40139_HRSCAF_40469 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40140_HRSCAF_40479 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40141_HRSCAF_40491 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40143_HRSCAF_40498 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40144_HRSCAF_40500 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40146_HRSCAF_40504 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40147_HRSCAF_40507 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40148_HRSCAF_40509 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40151_HRSCAF_40517 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40152_HRSCAF_40518 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40153_HRSCAF_40519 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40154_HRSCAF_40522 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40155_HRSCAF_40523 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40156_HRSCAF_40525 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40158_HRSCAF_40528 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40159_HRSCAF_40534 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40161_HRSCAF_40537 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40162_HRSCAF_40538 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40163_HRSCAF_40542 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40164_HRSCAF_40545 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40165_HRSCAF_40549 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40166_HRSCAF_40550 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40168_HRSCAF_40561 already processed, skipping
+[2026-01-24 13:48:16] Scaffold Scaffold_40170_HRSCAF_40571 already processed, skipping
+[2026-01-24 13:48:16] Processing scaffold: Scaffold_40171_HRSCAF_40572
+[2026-01-24 13:48:16]   Running mpileup for Scaffold_40171_HRSCAF_40572...
+[2026-01-24 13:49:46]   Calling genotypes (all sites) for Scaffold_40171_HRSCAF_40572...
+[2026-01-24 13:49:58]   Scaffold Scaffold_40171_HRSCAF_40572: 71147 total sites, 2832 variants
+[2026-01-24 13:49:58] Processing scaffold: Scaffold_40172_HRSCAF_40573
+[2026-01-24 13:49:58]   Running mpileup for Scaffold_40172_HRSCAF_40573...
+[2026-01-24 13:50:08]   Calling genotypes (all sites) for Scaffold_40172_HRSCAF_40573...
+[2026-01-24 13:50:12]   Scaffold Scaffold_40172_HRSCAF_40573: 20212 total sites, 1588 variants
+[2026-01-24 13:50:12] Processing scaffold: Scaffold_40173_HRSCAF_40574
+[2026-01-24 13:50:12]   Running mpileup for Scaffold_40173_HRSCAF_40574...
+[2026-01-24 13:50:20]   Calling genotypes (all sites) for Scaffold_40173_HRSCAF_40574...
+[2026-01-24 13:50:22]   Scaffold Scaffold_40173_HRSCAF_40574: 14066 total sites, 360 variants
+[2026-01-24 13:50:22] Processing scaffold: Scaffold_40174_HRSCAF_40575
+[2026-01-24 13:50:22]   Running mpileup for Scaffold_40174_HRSCAF_40575...
+[2026-01-24 13:50:29]   Calling genotypes (all sites) for Scaffold_40174_HRSCAF_40575...
+[2026-01-24 13:50:32]   Scaffold Scaffold_40174_HRSCAF_40575: 22338 total sites, 324 variants
+[2026-01-24 13:50:32] Processing scaffold: Scaffold_40175_HRSCAF_40576
+[2026-01-24 13:50:32]   Running mpileup for Scaffold_40175_HRSCAF_40576...
+[2026-01-24 13:50:38]   Calling genotypes (all sites) for Scaffold_40175_HRSCAF_40576...
+[2026-01-24 13:50:39]   Scaffold Scaffold_40175_HRSCAF_40576: 5426 total sites, 328 variants
+[2026-01-24 13:50:39] Processing scaffold: Scaffold_40176_HRSCAF_40583
+[2026-01-24 13:50:39]   Running mpileup for Scaffold_40176_HRSCAF_40583...
+[2026-01-24 13:50:54]   Calling genotypes (all sites) for Scaffold_40176_HRSCAF_40583...
+[2026-01-24 13:50:58]   Scaffold Scaffold_40176_HRSCAF_40583: 25062 total sites, 1522 variants
+[2026-01-24 13:50:58] Processing scaffold: Scaffold_40182_HRSCAF_40606
+[2026-01-24 13:50:58]   Running mpileup for Scaffold_40182_HRSCAF_40606...
+[2026-01-24 13:51:07]   Calling genotypes (all sites) for Scaffold_40182_HRSCAF_40606...
+[2026-01-24 13:51:12]   Scaffold Scaffold_40182_HRSCAF_40606: 33502 total sites, 480 variants
+[2026-01-24 13:51:12] Processing scaffold: Scaffold_40184_HRSCAF_40618
+[2026-01-24 13:51:12]   Running mpileup for Scaffold_40184_HRSCAF_40618...
+[2026-01-24 13:51:20]   Calling genotypes (all sites) for Scaffold_40184_HRSCAF_40618...
+[2026-01-24 13:51:25]   Scaffold Scaffold_40184_HRSCAF_40618: 31995 total sites, 599 variants
+[2026-01-24 13:51:25] Processing scaffold: Scaffold_40187_HRSCAF_40631
+[2026-01-24 13:51:25]   Running mpileup for Scaffold_40187_HRSCAF_40631...
+[2026-01-24 13:51:32]   Calling genotypes (all sites) for Scaffold_40187_HRSCAF_40631...
+[2026-01-24 13:51:34]   Scaffold Scaffold_40187_HRSCAF_40631: 10917 total sites, 667 variants
+[2026-01-24 13:51:34] Processing scaffold: Scaffold_40188_HRSCAF_40634
+[2026-01-24 13:51:34]   Running mpileup for Scaffold_40188_HRSCAF_40634...
+[2026-01-24 13:51:45]   Calling genotypes (all sites) for Scaffold_40188_HRSCAF_40634...
+[2026-01-24 13:51:48]   Scaffold Scaffold_40188_HRSCAF_40634: 15147 total sites, 513 variants
+[2026-01-24 13:51:48] Progress: 10 scaffolds processed
+[2026-01-24 13:51:48] Processing scaffold: Scaffold_40191_HRSCAF_40640
+[2026-01-24 13:51:48]   Running mpileup for Scaffold_40191_HRSCAF_40640...
+[2026-01-24 13:51:58]   Calling genotypes (all sites) for Scaffold_40191_HRSCAF_40640...
+[2026-01-24 13:52:01]   Scaffold Scaffold_40191_HRSCAF_40640: 18074 total sites, 445 variants
+[2026-01-24 13:52:01] Processing scaffold: Scaffold_40192_HRSCAF_40646
+[2026-01-24 13:52:01]   Running mpileup for Scaffold_40192_HRSCAF_40646...
+[2026-01-24 13:52:15]   Calling genotypes (all sites) for Scaffold_40192_HRSCAF_40646...
+[2026-01-24 13:52:24]   Scaffold Scaffold_40192_HRSCAF_40646: 60078 total sites, 1268 variants
+[2026-01-24 13:52:24] Processing scaffold: Scaffold_40193_HRSCAF_40649
+[2026-01-24 13:52:24]   Running mpileup for Scaffold_40193_HRSCAF_40649...
+[2026-01-24 13:52:43]   Calling genotypes (all sites) for Scaffold_40193_HRSCAF_40649...
+[2026-01-24 13:52:55]   Scaffold Scaffold_40193_HRSCAF_40649: 78005 total sites, 2315 variants
+[2026-01-24 13:52:55] Processing scaffold: Scaffold_40194_HRSCAF_40650
+[2026-01-24 13:52:55]   Running mpileup for Scaffold_40194_HRSCAF_40650...
+[2026-01-24 13:53:02]   Calling genotypes (all sites) for Scaffold_40194_HRSCAF_40650...
+[2026-01-24 13:53:06]   Scaffold Scaffold_40194_HRSCAF_40650: 26316 total sites, 551 variants
+[2026-01-24 13:53:06] Processing scaffold: Scaffold_40195_HRSCAF_40651
+[2026-01-24 13:53:06]   Running mpileup for Scaffold_40195_HRSCAF_40651...
+[2026-01-24 13:53:21]   Calling genotypes (all sites) for Scaffold_40195_HRSCAF_40651...
+[2026-01-24 13:53:29]   Scaffold Scaffold_40195_HRSCAF_40651: 54422 total sites, 887 variants
+[2026-01-24 13:53:29] Processing scaffold: Scaffold_40196_HRSCAF_40652
+[2026-01-24 13:53:29]   Running mpileup for Scaffold_40196_HRSCAF_40652...
+[2026-01-24 17:00:36]   Calling genotypes (all sites) for Scaffold_40196_HRSCAF_40652...
+[2026-01-24 17:54:31]   Scaffold Scaffold_40196_HRSCAF_40652: 16169251 total sites, 1160975 variants
+[2026-01-24 17:54:31] Processing scaffold: Scaffold_40197_HRSCAF_40653
+[2026-01-24 17:54:31]   Running mpileup for Scaffold_40197_HRSCAF_40653...
+[2026-01-24 22:08:31]   Calling genotypes (all sites) for Scaffold_40197_HRSCAF_40653...
+[2026-01-24 23:00:57]   Scaffold Scaffold_40197_HRSCAF_40653: 13879588 total sites, 800538 variants
+[2026-01-24 23:00:57] ============================================
+[2026-01-24 23:00:57] Scaffold processing complete
+[2026-01-24 23:00:57] ============================================
+[2026-01-24 23:00:57] Merging all scaffold VCFs...
+[2026-01-24 23:00:57] Found 181 VCF files to merge
+Checking the headers and starting positions of 181 files
+[2026-01-25 22:59:49] Merged VCF: 360584982 total sites, 21745923 variant sites
+[2026-01-25 22:59:49] Extracting variant-only VCF for convenience...
+[2026-01-26 04:36:48] Variant-only VCF created: 21745923 SNPs
+[2026-01-26 04:36:48] Generating QC metrics...
+[2026-01-26 04:47:21] Extracting depth distribution...
+[2026-01-26 04:57:49] Extracting QUAL distribution...
+[2026-01-26 05:07:47] 
+[2026-01-26 05:07:47] === Depth Distribution Summary ===
+  Min DP: 1
+  Max DP: 48562
+  Mean DP: 2285.57
+  Total sites: 21745923
+[2026-01-26 05:07:59] 
+[2026-01-26 05:07:59] === Sites by Depth Range ===
+  0-499: 1582967
+  1000-1499: 1507952
+  1500-1999: 1713898
+  2000-2999: 10766147
+  3000-4999: 4227350
+  5000+: 111806
+  500-999: 1835803
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] ============================================
+[2026-01-26 05:08:11] Pipeline complete!
+[2026-01-26 05:08:11] ============================================
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] OUTPUT FILES:
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] 1. ALL-SITES VCF (for pi, theta, Tajima's D, SFS, PSMC, etc.):
+[2026-01-26 05:08:11]    /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/all_sites_unfiltered.vcf.gz
+[2026-01-26 05:08:11]    Total sites: 360584982
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] 2. VARIANT-ONLY VCF (for PCA, ADMIXTURE, FST, BayeScan, etc.):
+[2026-01-26 05:08:11]    /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/all_variants_unfiltered.vcf.gz
+[2026-01-26 05:08:11]    Total SNPs: 21745923
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] 3. QC FILES (download for R visualization):
+[2026-01-26 05:08:11]    /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/unfiltered_depth_distribution.txt
+[2026-01-26 05:08:11]    /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/unfiltered_qual_distribution.txt
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] 4. PER-SCAFFOLD FILES:
+[2026-01-26 05:08:11]    /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/variant_calling/checkpoints/*.allsites.vcf.gz
+[2026-01-26 05:08:11] 
+[2026-01-26 05:08:11] NEXT STEPS:
+[2026-01-26 05:08:11] 1. Download depth/QUAL distributions and visualize in R
+[2026-01-26 05:08:11] 2. Decide on filtering thresholds based on distributions
+[2026-01-26 05:08:11] 3. Run filtering script with chosen parameters

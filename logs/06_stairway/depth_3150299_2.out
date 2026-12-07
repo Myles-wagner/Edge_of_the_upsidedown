@@ -1,0 +1,6 @@
+==== KL (26 samples) ====
+--- KL depth distribution (sites with depth>=1) ---
+  sites>=1: 353792114
+  median=249  p90=347  p95=366  p99=406  p99.9=701  max=12000
+  >>> suggested -setMaxDepth for KL : 406 (99th pct)
+==== done KL ====

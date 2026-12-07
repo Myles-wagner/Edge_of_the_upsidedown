@@ -1,0 +1,277 @@
+[2026-09-05 23:34:09] === TB_combined (pattern ^TB, -x yes) ===
+[2026-09-05 23:34:09]   21 samples
+[2026-09-05 23:47:03]   59936 SNPs after filter/thin
+[2026-09-05 23:47:03]   3.63M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf took 0.17 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/TB_combined_3.63M_mix_OUTPUT.txt generated
+[2026-09-05 23:47:43]   10M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf took 0.17 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/TB_combined_10M_mix_OUTPUT.txt generated
+[2026-09-05 23:48:27]   20M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/input_files/TB_combined.vcf took 0.18 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_combined/TB_combined_20M_mix_OUTPUT.txt generated
+[2026-09-05 23:49:15]   done TB_combined
+[2026-09-05 23:49:15] === BR_combined (pattern ^BR, -x yes) ===
+[2026-09-05 23:49:15]   26 samples
+[2026-09-06 00:02:06]   54617 SNPs after filter/thin
+[2026-09-06 00:02:06]   3.63M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf took 0.17 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/BR_combined_3.63M_mix_OUTPUT.txt generated
+[2026-09-06 00:02:50]   10M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf took 0.18 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/BR_combined_10M_mix_OUTPUT.txt generated
+[2026-09-06 00:03:36]   20M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/input_files/BR_combined.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR_combined/BR_combined_20M_mix_OUTPUT.txt generated
+[2026-09-06 00:04:39]   done BR_combined
+[2026-09-06 00:04:39] === FP_combined (pattern ^FP, -x yes) ===
+[2026-09-06 00:04:39]   24 samples
+[2026-09-06 00:17:35]   59196 SNPs after filter/thin
+[2026-09-06 00:17:35]   3.63M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf took 0.18 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/FP_combined_3.63M_mix_OUTPUT.txt generated
+[2026-09-06 00:18:18]   10M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf took 0.18 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/FP_combined_10M_mix_OUTPUT.txt generated
+[2026-09-06 00:19:02]   20M (-x)
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/input_files/FP_combined.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP_combined/FP_combined_20M_mix_OUTPUT.txt generated
+[2026-09-06 00:19:54]   done FP_combined
+[2026-09-06 00:19:54] === TB_main (pattern ^TB3_|^TB_F|^TB_M, -x no) ===
+[2026-09-06 00:19:54]   16 samples
+[2026-09-06 00:32:36]   59460 SNPs after filter/thin
+[2026-09-06 00:32:36]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf took 0.13 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/TB_main_3.63M_OUTPUT.txt generated
+[2026-09-06 00:33:10]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf took 0.14 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/TB_main_10M_OUTPUT.txt generated
+[2026-09-06 00:33:44]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/input_files/TB_main.vcf took 0.14 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/TB_main/TB_main_20M_OUTPUT.txt generated
+[2026-09-06 00:34:19]   done TB_main
+[2026-09-06 00:34:19] === BR1_BR3 (pattern ^BR1_|^BR3_, -x no) ===
+[2026-09-06 00:34:19]   17 samples
+[2026-09-06 00:47:06]   54600 SNPs after filter/thin
+[2026-09-06 00:47:06]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf took 0.13 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/BR1_BR3_3.63M_OUTPUT.txt generated
+[2026-09-06 00:47:32]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf took 0.13 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/BR1_BR3_10M_OUTPUT.txt generated
+[2026-09-06 00:47:57]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/input_files/BR1_BR3.vcf took 0.14 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR1_BR3/BR1_BR3_20M_OUTPUT.txt generated
+[2026-09-06 00:48:22]   done BR1_BR3
+[2026-09-06 00:48:22] === BR2 (pattern ^BR2_, -x no) ===
+[2026-09-06 00:48:22]   9 samples
+[2026-09-06 00:48:22]   WARNING: <10 samples, wide CI
+[2026-09-06 01:01:01]   53815 SNPs after filter/thin
+[2026-09-06 01:01:03]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf took 0.09 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/BR2_3.63M_OUTPUT.txt generated
+[2026-09-06 01:01:17]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf took 0.09 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/BR2_10M_OUTPUT.txt generated
+[2026-09-06 01:01:30]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/input_files/BR2.vcf took 0.09 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BR2/BR2_20M_OUTPUT.txt generated
+[2026-09-06 01:01:46]   done BR2
+[2026-09-06 01:01:46] === FP1 (pattern ^FP1_, -x no) ===
+[2026-09-06 01:01:46]   13 samples
+[2026-09-06 01:14:28]   59421 SNPs after filter/thin
+[2026-09-06 01:14:28]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf took 0.11 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/FP1_3.63M_OUTPUT.txt generated
+[2026-09-06 01:14:51]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf took 0.12 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/FP1_10M_OUTPUT.txt generated
+[2026-09-06 01:15:14]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/input_files/FP1.vcf took 0.12 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/FP1/FP1_20M_OUTPUT.txt generated
+[2026-09-06 01:15:36]   done FP1
+[2026-09-06 01:15:36] === BB (pattern ^BB1_, -x no) ===
+[2026-09-06 01:15:36]   26 samples
+[2026-09-06 01:28:29]   59225 SNPs after filter/thin
+[2026-09-06 01:28:30]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/BB_3.63M_OUTPUT.txt generated
+[2026-09-06 01:29:18]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/BB_10M_OUTPUT.txt generated
+[2026-09-06 01:30:07]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/input_files/BB.vcf took 0.40 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/BB/BB_20M_OUTPUT.txt generated
+[2026-09-06 01:30:56]   done BB
+[2026-09-06 01:30:56] === KL (pattern ^KL1_, -x no) ===
+[2026-09-06 01:30:56]   26 samples
+[2026-09-06 01:43:48]   57654 SNPs after filter/thin
+[2026-09-06 01:43:49]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/KL_3.63M_OUTPUT.txt generated
+[2026-09-06 01:44:40]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf took 0.18 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/KL_10M_OUTPUT.txt generated
+[2026-09-06 01:45:31]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/input_files/KL.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KL/KL_20M_OUTPUT.txt generated
+[2026-09-06 01:46:22]   done KL
+[2026-09-06 01:46:22] === KW (pattern ^KW1_, -x no) ===
+[2026-09-06 01:46:22]   26 samples
+[2026-09-06 01:59:13]   58788 SNPs after filter/thin
+[2026-09-06 01:59:14]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf took 0.20 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/KW_3.63M_OUTPUT.txt generated
+[2026-09-06 02:00:07]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf took 0.20 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/KW_10M_OUTPUT.txt generated
+[2026-09-06 02:00:59]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/input_files/KW.vcf took 0.19 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/KW/KW_20M_OUTPUT.txt generated
+[2026-09-06 02:01:53]   done KW
+[2026-09-06 02:01:53] === PI (pattern ^PI1_, -x no) ===
+[2026-09-06 02:01:53]   17 samples
+[2026-09-06 02:14:32]   59268 SNPs after filter/thin
+[2026-09-06 02:14:33]   3.63M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf took 0.14 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/PI_3.63M_OUTPUT.txt generated
+[2026-09-06 02:15:03]   10M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf took 0.14 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/PI_10M_OUTPUT.txt generated
+[2026-09-06 02:15:31]   20M
+ A progress report is stored at /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf_currentNe2_progress.tmp
+ Check it using 'cat /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf_currentNe2_progress.tmp'
+ Reading file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf
+ Reading /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/input_files/PI.vcf took 0.22 sec
+ Processing file
+ End of process. Output file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/PI/PI_20M_OUTPUT.txt generated
+[2026-09-06 02:16:01]   done PI
+[2026-09-06 02:16:01] All currentNe2 runs complete. Outputs under /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/06_currentNe2/<run>/

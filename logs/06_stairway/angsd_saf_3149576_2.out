@@ -1,0 +1,8 @@
+==== KL | minInd 13 | maxDepth 780 ====
+BAMs: 26
+Step 1: doSaf
+Step 2: realSFS -fold 1
+=== KL SFS ===
+bins: 54
+first 5: 291873354.534687 1090846.671307 842147.535258 771657.208857 768077.687695 
+=== done KL ===

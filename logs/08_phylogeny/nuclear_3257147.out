@@ -1,0 +1,583 @@
+Changed lines vs 09b:
+45c45
+< NON_SIBS="${FINAL}/inputs/population_lists/Non-Siblings_Final.txt"
+---
+> NON_SIBS="${FINAL}/inputs/population_lists/Unrelated_152.txt"
+47c47
+< OUT_DIR="${FINAL}/results/09_phylogeny/nuclear"
+---
+> OUT_DIR="${FINAL}/results/09_phylogeny/sensitivity_152/nuclear"
+56c56
+< THREADS=16
+---
+> THREADS=64
+[2026-11-10 23:50:37] Starting nuclear SNP phylogeny
+[2026-11-10 23:50:37] Non-sibling panel: 152 samples
+[2026-11-10 23:50:37] No samples dropped
+[2026-11-10 23:50:48] bcftools: bcftools 1.18
+[2026-11-10 23:50:48] Sites in LD-pruned VCF: 318939
+[2026-11-10 23:50:48] Subsetting and re-filtering
+[2026-11-10 23:51:00] After subsetting: 152 samples, 316476 sites
+[2026-11-10 23:51:00] Encoding genotypes
+Sites in subset VCF:      316476
+Constant columns dropped: 24
+Sites in alignment:       316452
+Samples:                  152
+
+Highest per-sample missingness:
+  KL1_08_S82_L005_R1_001         0.7022
+  KL1_06_S81_L005_R1_001         0.3630
+  KL1_14_S86_L005_R1_001         0.2762
+  FP2_30_S71_L005_R1_001         0.1075
+  BR1_10_S34_L005_R1_001         0.0892
+[2026-11-10 23:51:25] Alignment written: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_snps.fasta
+[2026-11-10 23:51:25] Running IQ-TREE
+IQ-TREE multicore version 2.3.5 for Linux x86 64-bit built Nov  1 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor, Heiko Schmidt,
+Dominik Schrempf, Michael Woodhams, Ly Trong Nhan, Thomas Wong
+
+Host:    fc126 (AVX512, FMA3, 250 GB RAM)
+Command: iqtree2 -s /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_snps.fasta -st MORPH -m MK+ASC+R5 -B 1000 -T 64 --prefix /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny
+Seed:    936092 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Nov 10 23:51:38 2026
+Kernel:  AVX+FMA - 64 threads (64 CPU cores detected)
+
+Reading alignment file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_snps.fasta ... Fasta format detected
+Reading fasta file: done in 0.728488 secs using 87.41% CPU
+Alignment most likely contains 3-state morphological data
+Alignment has 152 sequences with 316452 columns, 313029 distinct patterns
+316238 parsimony-informative, 214 singleton sites, 0 constant sites
+                         Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.0190849 secs using 4824% CPU
+   1  BB1_02_S2_L005_R1_001      1.18%    failed      0.00%
+   2  BB1_04_S3_L005_R1_001      1.67%    failed      0.00%
+   3  BB1_06_S5_L005_R1_001      1.23%    failed      0.00%
+   4  BB1_07_S6_L005_R1_001      1.65%    failed      0.00%
+   5  BB1_08_S7_L005_R1_001      1.33%    failed      0.00%
+   6  BB1_09_S8_L005_R1_001      1.04%    failed      0.00%
+   7  BB1_10_S9_L005_R1_001      1.40%    failed      0.00%
+   8  BB1_11_S10_L005_R1_001     1.15%    failed      0.00%
+   9  BB1_14_S11_L005_R1_001     1.26%    failed      0.00%
+  10  BB1_15_S12_L005_R1_001     1.27%    failed      0.00%
+  11  BB1_16_S13_L005_R1_001     1.11%    failed      0.00%
+  12  BB1_17_S14_L005_R1_001     1.02%    failed      0.00%
+  13  BB1_18_S15_L005_R1_001     1.21%    failed      0.00%
+  14  BB1_21_S17_L005_R1_001     1.72%    failed      0.00%
+  15  BB1_22_S18_L005_R1_001     1.62%    failed      0.00%
+  16  BB1_23_S19_L005_R1_001     2.05%    failed      0.00%
+  17  BB1_26_S20_L005_R1_001     1.22%    failed      0.00%
+  18  BB1_28_S22_L005_R1_001     1.50%    failed      0.00%
+  19  BB1_31_S23_L005_R1_001     1.52%    failed      0.00%
+  20  BB1_34_S25_L005_R1_001     1.25%    failed      0.00%
+  21  BB1_35_S26_L005_R1_001     1.38%    failed      0.00%
+  22  BR1_01_S27_L005_R1_001     2.56%    failed      0.00%
+  23  BR1_02_S28_L005_R1_001     2.32%    failed      0.00%
+  24  BR1_05_S29_L005_R1_001     2.40%    failed      0.00%
+  25  BR1_06_S30_L005_R1_001     2.13%    failed      0.00%
+  26  BR1_07_S31_L005_R1_001     2.25%    failed      0.00%
+  27  BR1_08_S32_L005_R1_001     2.72%    failed      0.00%
+  28  BR1_09_S33_L005_R1_001     2.35%    failed      0.00%
+  29  BR1_10_S34_L005_R1_001     8.92%    failed      0.00%
+  30  BR1_21_S35_L005_R1_001     8.24%    failed      0.00%
+  31  BR1_22_S36_L005_R1_001     2.20%    failed      0.00%
+  32  BR1_23_S37_L005_R1_001     2.56%    failed      0.00%
+  33  BR1_24_S38_L005_R1_001     2.30%    failed      0.00%
+  34  BR1_25_S39_L005_R1_001     2.59%    failed      0.00%
+  35  BR2_01_S40_L005_R1_001     2.28%    failed      0.00%
+  36  BR2_02_S41_L005_R1_001     1.92%    failed      0.00%
+  37  BR2_03_S42_L005_R1_001     2.29%    failed      0.00%
+  38  BR2_04_S43_L005_R1_001     2.13%    failed      0.00%
+  39  BR2_05_S44_L005_R1_001     2.38%    failed      0.00%
+  40  BR2_07_S45_L005_R1_001     2.18%    failed      0.00%
+  41  BR2_08_S46_L005_R1_001     2.34%    failed      0.00%
+  42  BR2_09_S47_L005_R1_001     1.83%    failed      0.00%
+  43  BR2_10_S48_L005_R1_001     2.26%    failed      0.00%
+  44  BR3_02_S49_L005_R1_001     2.79%    failed      0.00%
+  45  BR3_03_S50_L005_R1_001     2.61%    failed      0.00%
+  46  BR3_04_S51_L005_R1_001     2.68%    failed      0.00%
+  47  BR3_05_S52_L005_R1_001     2.29%    failed      0.00%
+  48  FP1_15_S53_L005_R1_001     2.30%    failed      0.00%
+  49  FP1_16_S54_L005_R1_001     1.30%    failed      0.00%
+  50  FP1_18_S55_L005_R1_001     1.57%    failed      0.00%
+  51  FP1_19_S56_L005_R1_001     1.56%    failed      0.00%
+  52  FP1_20_S57_L005_R1_001     1.50%    failed      0.00%
+  53  FP1_21_S58_L005_R1_001     1.47%    failed      0.00%
+  54  FP1_22_S59_L005_R1_001     1.49%    failed      0.00%
+  55  FP1_24_S60_L005_R1_001     1.42%    failed      0.00%
+  56  FP1_29_S62_L005_R1_001     1.57%    failed      0.00%
+  57  FP1_33_S64_L005_R1_001     1.48%    failed      0.00%
+  58  FP2_25_S67_L005_R1_001     1.45%    failed      0.00%
+  59  FP2_26_S68_L005_R1_001     1.50%    failed      0.00%
+  60  FP2_28_S69_L005_R1_001     1.34%    failed      0.00%
+  61  FP2_29_S70_L005_R1_001     1.83%    failed      0.00%
+  62  FP2_30_S71_L005_R1_001    10.75%    failed      0.00%
+  63  FP3_02_S73_L005_R1_001     1.44%    failed      0.00%
+  64  FP3_04_S74_L005_R1_001     1.48%    failed      0.00%
+  65  FP3_06_S75_L005_R1_001     1.48%    failed      0.00%
+  66  FP3_07_S76_L005_R1_001     1.38%    failed      0.00%
+  67  FP3_08_S77_L005_R1_001     2.10%    failed      0.00%
+  68  FP3_09_S78_L005_R1_001     2.17%    failed      0.00%
+  69  KL1_02_S79_L005_R1_001     1.19%    failed      0.00%
+  70  KL1_03_S80_L005_R1_001     1.00%    failed      0.00%
+  71  KL1_06_S81_L005_R1_001    36.30%    failed      0.00%
+  72  KL1_08_S82_L005_R1_001    70.22%    failed      0.00%
+  73  KL1_09_S83_L005_R1_001     1.25%    failed      0.00%
+  74  KL1_12_S84_L005_R1_001     1.18%    failed      0.00%
+  75  KL1_13_S85_L005_R1_001     1.35%    failed      0.00%
+  76  KL1_14_S86_L005_R1_001    27.62%    failed      0.00%
+  77  KL1_15_S87_L005_R1_001     1.54%    failed      0.00%
+  78  KL1_16_S88_L005_R1_001     1.13%    failed      0.00%
+  79  KL1_17_S89_L005_R1_001     1.11%    failed      0.00%
+  80  KL1_18_S90_L005_R1_001     2.61%    failed      0.00%
+  81  KL1_22_S91_L005_R1_001     1.06%    failed      0.00%
+  82  KL1_23_S92_L005_R1_001     1.15%    failed      0.00%
+  83  KL1_24_S93_L005_R1_001     1.69%    failed      0.00%
+  84  KL1_25_S94_L005_R1_001     1.22%    failed      0.00%
+  85  KL1_26_S95_L005_R1_001     1.21%    failed      0.00%
+  86  KL1_27_S96_L005_R1_001     1.23%    failed      0.00%
+  87  KL1_28_S97_L005_R1_001     1.24%    failed      0.00%
+  88  KL1_29_S98_L005_R1_001     0.84%    failed      0.00%
+  89  KL1_30_S99_L005_R1_001     0.85%    failed      0.00%
+  90  KL1_32_S100_L005_R1_001    1.20%    failed      0.00%
+  91  KL1_33_S101_L005_R1_001    1.37%    failed      0.00%
+  92  KL1_34_S102_L005_R1_001    1.44%    failed      0.00%
+  93  KL1_35_S103_L005_R1_001    0.84%    failed      0.00%
+  94  KL1_36_S104_L005_R1_001    1.16%    failed      0.00%
+  95  KW1_01_S105_L005_R1_001    1.07%    failed      0.00%
+  96  KW1_02_S106_L005_R1_001    1.41%    failed      0.00%
+  97  KW1_03_S107_L005_R1_001    1.32%    failed      0.00%
+  98  KW1_04_S108_L005_R1_001    1.30%    failed      0.00%
+  99  KW1_05_S109_L005_R1_001    1.29%    failed      0.00%
+ 100  KW1_07_S110_L005_R1_001    1.15%    failed      0.00%
+ 101  KW1_12_S111_L005_R1_001    1.23%    failed      0.00%
+ 102  KW1_13_S112_L005_R1_001    1.41%    failed      0.00%
+ 103  KW1_14_S113_L005_R1_001    1.19%    failed      0.00%
+ 104  KW1_15_S114_L005_R1_001    1.12%    failed      0.00%
+ 105  KW1_16_S115_L005_R1_001    1.29%    failed      0.00%
+ 106  KW1_17_S116_L005_R1_001    1.16%    failed      0.00%
+ 107  KW1_18_S117_L005_R1_001    1.27%    failed      0.00%
+ 108  KW1_19_S118_L005_R1_001    1.48%    failed      0.00%
+ 109  KW1_20_S119_L005_R1_001    1.10%    failed      0.00%
+ 110  KW1_21_S120_L005_R1_001    1.07%    failed      0.00%
+ 111  KW1_22_S121_L005_R1_001    1.87%    failed      0.00%
+ 112  KW1_24_S122_L005_R1_001    1.22%    failed      0.00%
+ 113  KW1_25_S123_L005_R1_001    1.28%    failed      0.00%
+ 114  KW1_26_S124_L005_R1_001    1.26%    failed      0.00%
+ 115  KW1_27_S125_L005_R1_001    1.13%    failed      0.00%
+ 116  KW1_28_S126_L005_R1_001    1.25%    failed      0.00%
+ 117  KW1_29_S127_L005_R1_001    1.19%    failed      0.00%
+ 118  KW1_31_S128_L005_R1_001    1.09%    failed      0.00%
+ 119  KW1_34_S129_L005_R1_001    1.23%    failed      0.00%
+ 120  KW1_35_S130_L005_R1_001    1.26%    failed      0.00%
+ 121  PI1_01_S131_L005_R1_001    1.61%    failed      0.00%
+ 122  PI1_02_S132_L005_R1_001    1.29%    failed      0.00%
+ 123  PI1_04_S134_L005_R1_001    1.13%    failed      0.00%
+ 124  PI1_05_S135_L005_R1_001    1.36%    failed      0.00%
+ 125  PI1_08_S138_L005_R1_001    1.43%    failed      0.00%
+ 126  PI1_10_S140_L005_R1_001    1.41%    failed      0.00%
+ 127  PI1_11_S141_L005_R1_001    1.21%    failed      0.00%
+ 128  PI1_18_S145_L005_R1_001    1.13%    failed      0.00%
+ 129  PI1_19_S146_L005_R1_001    1.44%    failed      0.00%
+ 130  PI1_24_S186_L005_R1_001    1.11%    failed      0.00%
+ 131  PI1_26_S188_L005_R1_001    0.93%    failed      0.00%
+ 132  PI1_27_S149_L005_R1_001    1.16%    failed      0.00%
+ 133  PI1_30_S152_L005_R1_001    0.83%    failed      0.00%
+ 134  TB2_21_S190_L005_R1_001    1.25%    failed      0.00%
+ 135  TB2_23_S192_L005_R1_001    1.50%    failed      0.00%
+ 136  TB2_24_S165_L005_R1_001    1.50%    failed      0.00%
+ 137  TB3_18_S167_L005_R1_001    0.55%    failed      0.00%
+ 138  TB3_25_S169_L005_R1_001    1.12%    failed      0.00%
+ 139  TB3_26_S170_L005_R1_001    1.08%    failed      0.00%
+ 140  TB3_27_S171_L005_R1_001    0.83%    failed      0.00%
+ 141  TB3_28_S172_L005_R1_001    0.91%    failed      0.00%
+ 142  TB3_29_S173_L005_R1_001    1.10%    failed      0.00%
+ 143  TB3_31_S174_L005_R1_001    0.77%    failed      0.00%
+ 144  TB_F2_S154_L005_R1_001     0.85%    failed      0.00%
+ 145  TB_F3_S155_L005_R1_001     0.74%    failed      0.00%
+ 146  TB_F5_S157_L005_R1_001     0.87%    failed      0.00%
+ 147  TB_F6_S158_L005_R1_001     1.08%    failed      0.00%
+ 148  TB_M1_S159_L005_R1_001     0.69%    failed      0.00%
+ 149  TB_M3_S161_L005_R1_001     1.27%    failed      0.00%
+ 150  TB_M4_S162_L005_R1_001     0.71%    failed      0.00%
+ 151  TB_M5_S163_L005_R1_001     0.89%    failed      0.00%
+ 152  TB_M6_S164_L005_R1_001     0.91%    failed      0.00%
+WARNING: 1 sequences contain more than 50% gaps/ambiguity
+****  TOTAL                      2.47%  152 sequences failed composition chi2 test (p-value<5%; df=2)
+NOTE: minimal branch length is reduced to 0.000000316004 for long alignment
+Creating fast initial parsimony tree by random order stepwise addition...
+3.312 seconds, parsimony score: 12911573 (based on 316452 sites)
+Generating 1000 samples for ultrafast bootstrap (seed: 936092)...
+
+NOTE: 7093 MB RAM (6 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -39875441.644
+2. Current log-likelihood: -39370757.015
+3. Current log-likelihood: -39359063.631
+4. Current log-likelihood: -39358197.496
+5. Current log-likelihood: -39357491.556
+6. Current log-likelihood: -39356525.681
+7. Current log-likelihood: -39355765.414
+8. Current log-likelihood: -39355082.379
+9. Current log-likelihood: -39354436.803
+10. Current log-likelihood: -39353860.057
+11. Current log-likelihood: -39353391.814
+12. Current log-likelihood: -39353038.813
+13. Current log-likelihood: -39352631.120
+14. Current log-likelihood: -39352474.071
+15. Current log-likelihood: -39352391.409
+16. Current log-likelihood: -39352333.833
+17. Current log-likelihood: -39352283.826
+18. Current log-likelihood: -39352246.092
+19. Current log-likelihood: -39352207.739
+20. Current log-likelihood: -39352177.045
+21. Current log-likelihood: -39352155.573
+22. Current log-likelihood: -39352142.862
+23. Current log-likelihood: -39352121.133
+24. Current log-likelihood: -39352108.597
+25. Current log-likelihood: -39352096.297
+26. Current log-likelihood: -39352083.219
+27. Current log-likelihood: -39352073.515
+28. Current log-likelihood: -39352067.358
+29. Current log-likelihood: -39352061.382
+30. Current log-likelihood: -39352051.111
+31. Current log-likelihood: -39352043.214
+32. Current log-likelihood: -39352025.995
+33. Current log-likelihood: -39352022.876
+34. Current log-likelihood: -39352019.773
+35. Current log-likelihood: -39352017.364
+36. Current log-likelihood: -39352015.005
+37. Current log-likelihood: -39352012.511
+38. Current log-likelihood: -39352010.734
+39. Current log-likelihood: -39352006.959
+40. Current log-likelihood: -39352001.100
+41. Current log-likelihood: -39351998.795
+42. Current log-likelihood: -39351995.694
+43. Current log-likelihood: -39351990.677
+44. Current log-likelihood: -39351988.971
+45. Current log-likelihood: -39351987.445
+46. Current log-likelihood: -39351986.135
+47. Current log-likelihood: -39351984.813
+48. Current log-likelihood: -39351983.501
+49. Current log-likelihood: -39351981.309
+50. Current log-likelihood: -39351979.787
+51. Current log-likelihood: -39351978.198
+52. Current log-likelihood: -39351976.524
+53. Current log-likelihood: -39351975.515
+54. Current log-likelihood: -39351974.215
+55. Current log-likelihood: -39351973.120
+56. Current log-likelihood: -39351970.910
+57. Current log-likelihood: -39351965.597
+58. Current log-likelihood: -39351964.053
+59. Current log-likelihood: -39351962.321
+60. Current log-likelihood: -39351961.279
+61. Current log-likelihood: -39351960.137
+62. Current log-likelihood: -39351959.095
+63. Current log-likelihood: -39351957.065
+64. Current log-likelihood: -39351955.165
+65. Current log-likelihood: -39351953.556
+66. Current log-likelihood: -39351951.820
+67. Current log-likelihood: -39351950.287
+68. Current log-likelihood: -39351948.628
+69. Current log-likelihood: -39351941.902
+70. Current log-likelihood: -39351939.916
+71. Current log-likelihood: -39351938.830
+72. Current log-likelihood: -39351937.482
+73. Current log-likelihood: -39351936.016
+74. Current log-likelihood: -39351935.033
+75. Current log-likelihood: -39351933.991
+76. Current log-likelihood: -39351932.939
+77. Current log-likelihood: -39351931.659
+78. Current log-likelihood: -39351930.519
+79. Current log-likelihood: -39351928.490
+80. Current log-likelihood: -39351926.427
+81. Current log-likelihood: -39351924.610
+82. Current log-likelihood: -39351922.823
+83. Current log-likelihood: -39351921.705
+84. Current log-likelihood: -39351919.589
+85. Current log-likelihood: -39351917.683
+86. Current log-likelihood: -39351916.714
+87. Current log-likelihood: -39351915.498
+88. Current log-likelihood: -39351914.409
+89. Current log-likelihood: -39351912.882
+90. Current log-likelihood: -39351911.438
+91. Current log-likelihood: -39351910.459
+92. Current log-likelihood: -39351903.251
+93. Current log-likelihood: -39351901.231
+94. Current log-likelihood: -39351900.192
+95. Current log-likelihood: -39351898.888
+96. Current log-likelihood: -39351897.724
+97. Current log-likelihood: -39351895.893
+98. Current log-likelihood: -39351894.077
+99. Current log-likelihood: -39351892.105
+Optimal log-likelihood: -39351892.105
+Site proportion and rates:  (0.167,0.230) (0.104,0.448) (0.246,0.948) (0.450,1.353) (0.033,2.225)
+Parameters optimization took 99 rounds (321.579 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.346838 secs using 3906% CPU
+Computing ML distances took 0.407768 sec (of wall-clock time) 15.731086 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.00547843 secs using 406.7% CPU
+Computing RapidNJ tree took 1.377047 sec (of wall-clock time) 0.716258 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -39387479.748
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 15.118 second
+Computing log-likelihood of 98 initial trees ... 98.366 seconds
+Current best score: -39351892.105
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -39324182.576
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -39323522.862
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 7: -39321403.208
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 8: -39312964.159
+Iteration 10 / LogL: -39319710.003 / Time: 0h:34m:48s
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 17: -39312275.507
+Iteration 20 / LogL: -39316782.350 / Time: 0h:44m:44s
+Finish initializing candidate tree set (20)
+Current best tree score: -39312275.507 / CPU time: 2342.462
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -39314840.399 / Time: 0h:48m:7s (2h:24m:11s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 39: -39311279.968
+Iteration 40 / LogL: -39319779.099 / Time: 0h:51m:44s (2h:11m:11s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 43: -39310364.003
+Iteration 50 / LogL: -39311647.769 / Time: 0h:55m:40s (1h:45m:32s left)
+Log-likelihood cutoff on original alignment: -39311373.521
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 59: -39309615.143
+Iteration 60 / LogL: -39315401.540 / Time: 0h:59m:56s (1h:40m:28s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 63: -39308809.400
+Iteration 70 / LogL: -39309980.411 / Time: 1h:3m:48s (1h:25m:55s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 76: -39308682.702
+Iteration 80 / LogL: -39309619.241 / Time: 1h:7m:30s (1h:21m:58s left)
+Iteration 90 / LogL: -39310768.606 / Time: 1h:10m:54s (1h:8m:27s left)
+Iteration 100 / LogL: -39310580.909 / Time: 1h:14m:4s (0h:56m:49s left)
+Log-likelihood cutoff on original alignment: -39309625.746
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.692
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 104: -39308119.990
+Iteration 110 / LogL: -39312983.238 / Time: 1h:17m:34s (1h:6m:50s left)
+Iteration 120 / LogL: -39318117.840 / Time: 1h:20m:44s (0h:56m:57s left)
+Iteration 130 / LogL: -39308347.961 / Time: 1h:24m:1s (0h:48m:10s left)
+Iteration 140 / LogL: -39311102.574 / Time: 1h:26m:59s (0h:40m:1s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 147: -39308058.808
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 148: -39307627.605
+Iteration 150 / LogL: -39311015.825 / Time: 1h:30m:45s (0h:59m:39s left)
+Log-likelihood cutoff on original alignment: -39308565.220
+Iteration 160 / LogL: -39309003.602 / Time: 1h:33m:59s (0h:51m:59s left)
+Iteration 170 / LogL: -39308510.132 / Time: 1h:37m:16s (0h:44m:51s left)
+Iteration 180 / LogL: -39308849.981 / Time: 1h:40m:25s (0h:38m:7s left)
+Iteration 190 / LogL: -39309424.536 / Time: 1h:43m:35s (0h:31m:46s left)
+Iteration 200 / LogL: -39309576.051 / Time: 1h:46m:39s (0h:25m:42s left)
+Log-likelihood cutoff on original alignment: -39308565.220
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.835
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 210 / LogL: -39314856.168 / Time: 1h:49m:41s (0h:47m:12s left)
+Iteration 220 / LogL: -39310205.039 / Time: 1h:52m:51s (0h:41m:12s left)
+Iteration 230 / LogL: -39310613.353 / Time: 1h:55m:50s (0h:35m:23s left)
+Iteration 240 / LogL: -39311281.877 / Time: 1h:58m:50s (0h:29m:49s left)
+Iteration 250 / LogL: -39316143.151 / Time: 2h:1m:53s (0h:24m:27s left)
+Log-likelihood cutoff on original alignment: -39308565.220
+Iteration 260 / LogL: -39308601.208 / Time: 2h:5m:12s (0h:19m:19s left)
+Iteration 270 / LogL: -39308076.723 / Time: 2h:8m:13s (0h:14m:17s left)
+Iteration 280 / LogL: -39311794.631 / Time: 2h:11m:29s (0h:9m:25s left)
+Iteration 290 / LogL: -39310448.825 / Time: 2h:14m:34s (0h:4m:39s left)
+Iteration 300 / LogL: -39313403.654 / Time: 2h:17m:43s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -39308565.220
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.979
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 310 / LogL: -39308396.208 / Time: 2h:20m:41s (0h:40m:57s left)
+Iteration 320 / LogL: -39308686.384 / Time: 2h:23m:51s (0h:36m:3s left)
+Iteration 330 / LogL: -39308953.856 / Time: 2h:27m:3s (0h:31m:16s left)
+Iteration 340 / LogL: -39311603.114 / Time: 2h:30m:20s (0h:26m:35s left)
+Iteration 350 / LogL: -39308547.653 / Time: 2h:33m:37s (0h:22m:0s left)
+Log-likelihood cutoff on original alignment: -39308565.220
+Iteration 360 / LogL: -39307952.289 / Time: 2h:36m:58s (0h:17m:28s left)
+Iteration 370 / LogL: -39307654.162 / Time: 2h:40m:6s (0h:13m:0s left)
+Iteration 380 / LogL: -39314126.731 / Time: 2h:43m:9s (0h:8m:36s left)
+Iteration 390 / LogL: -39308796.368 / Time: 2h:46m:20s (0h:4m:16s left)
+Iteration 400 / LogL: -39309201.784 / Time: 2h:49m:37s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -39308565.220
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.966
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 410 / LogL: -39308974.692 / Time: 2h:52m:48s (0h:38m:0s left)
+Iteration 420 / LogL: -39308584.247 / Time: 2h:56m:7s (0h:33m:37s left)
+Iteration 430 / LogL: -39310336.247 / Time: 2h:59m:35s (0h:29m:17s left)
+Iteration 440 / LogL: -39309113.109 / Time: 3h:3m:6s (0h:25m:1s left)
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 443: -39307535.445
+Iteration 450 / LogL: -39309829.395 / Time: 3h:7m:7s (0h:38m:44s left)
+Log-likelihood cutoff on original alignment: -39308510.132
+Iteration 460 / LogL: -39309531.754 / Time: 3h:10m:39s (0h:34m:27s left)
+Iteration 470 / LogL: -39310353.163 / Time: 3h:14m:15s (0h:30m:13s left)
+Iteration 480 / LogL: -39312739.426 / Time: 3h:17m:29s (0h:25m:58s left)
+Iteration 490 / LogL: -39310182.904 / Time: 3h:20m:53s (0h:21m:45s left)
+Iteration 500 / LogL: -39307931.714 / Time: 3h:24m:7s (0h:17m:35s left)
+Log-likelihood cutoff on original alignment: -39308510.132
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.912
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 510 / LogL: -39311554.221 / Time: 3h:27m:14s (0h:36m:37s left)
+Iteration 520 / LogL: -39310805.665 / Time: 3h:30m:21s (0h:32m:24s left)
+Iteration 530 / LogL: -39316852.197 / Time: 3h:33m:24s (0h:28m:13s left)
+Iteration 540 / LogL: -39310222.248 / Time: 3h:36m:49s (0h:24m:7s left)
+Iteration 550 / LogL: -39311978.792 / Time: 3h:40m:16s (0h:20m:3s left)
+Log-likelihood cutoff on original alignment: -39308510.132
+Iteration 560 / LogL: -39310148.436 / Time: 3h:43m:28s (0h:15m:59s left)
+Iteration 570 / LogL: -39311142.351 / Time: 3h:46m:34s (0h:11m:56s left)
+Iteration 580 / LogL: -39307823.220 / Time: 3h:49m:40s (0h:7m:55s left)
+Iteration 590 / LogL: -39314272.310 / Time: 3h:52m:58s (0h:3m:57s left)
+Iteration 600 / LogL: -39310057.778 / Time: 3h:56m:3s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -39308510.132
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.924
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 609: -39307369.082
+Iteration 610 / LogL: -39308957.846 / Time: 3h:59m:21s (0h:38m:54s left)
+Iteration 620 / LogL: -39309387.472 / Time: 4h:2m:35s (0h:34m:52s left)
+Iteration 630 / LogL: -39310901.339 / Time: 4h:5m:44s (0h:30m:51s left)
+Iteration 640 / LogL: -39308433.099 / Time: 4h:9m:5s (0h:26m:53s left)
+Iteration 650 / LogL: -39310220.682 / Time: 4h:12m:21s (0h:22m:56s left)
+Log-likelihood cutoff on original alignment: -39308479.033
+Iteration 660 / LogL: -39310451.191 / Time: 4h:15m:45s (0h:19m:0s left)
+Iteration 670 / LogL: -39312156.906 / Time: 4h:19m:13s (0h:15m:6s left)
+Iteration 680 / LogL: -39310840.757 / Time: 4h:22m:39s (0h:11m:12s left)
+Iteration 690 / LogL: -39310740.782 / Time: 4h:25m:59s (0h:7m:20s left)
+Iteration 700 / LogL: -39310471.401 / Time: 4h:29m:14s (0h:3m:27s left)
+Log-likelihood cutoff on original alignment: -39308479.033
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.959
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 707: -39307112.523
+Iteration 710 / LogL: -39308890.440 / Time: 4h:32m:49s (0h:37m:19s left)
+Iteration 720 / LogL: -39312430.221 / Time: 4h:36m:6s (0h:33m:24s left)
+Iteration 730 / LogL: -39309648.012 / Time: 4h:39m:38s (0h:29m:31s left)
+Iteration 740 / LogL: -39307213.632 / Time: 4h:42m:54s (0h:25m:38s left)
+Iteration 750 / LogL: -39310069.169 / Time: 4h:45m:54s (0h:21m:45s left)
+Log-likelihood cutoff on original alignment: -39308347.028
+Iteration 760 / LogL: -39309158.007 / Time: 4h:49m:20s (0h:17m:54s left)
+Iteration 770 / LogL: -39310879.334 / Time: 4h:52m:30s (0h:14m:4s left)
+Iteration 780 / LogL: -39310063.236 / Time: 4h:55m:38s (0h:10m:14s left)
+Iteration 790 / LogL: -39312936.791 / Time: 4h:59m:0s (0h:6m:26s left)
+Iteration 800 / LogL: -39308891.109 / Time: 5h:2m:9s (0h:2m:38s left)
+Log-likelihood cutoff on original alignment: -39308347.028
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.941
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 810 / LogL: -39307397.171 / Time: 5h:5m:35s (0h:33m:59s left)
+Iteration 820 / LogL: -39312736.093 / Time: 5h:8m:51s (0h:30m:9s left)
+Iteration 830 / LogL: -39309307.406 / Time: 5h:12m:0s (0h:26m:20s left)
+Iteration 840 / LogL: -39312373.897 / Time: 5h:15m:13s (0h:22m:32s left)
+Iteration 850 / LogL: -39310991.115 / Time: 5h:18m:13s (0h:18m:44s left)
+Log-likelihood cutoff on original alignment: -39308347.028
+Iteration 860 / LogL: -39310198.516 / Time: 5h:21m:23s (0h:14m:57s left)
+Iteration 870 / LogL: -39309689.465 / Time: 5h:24m:24s (0h:11m:11s left)
+Iteration 880 / LogL: -39308385.537 / Time: 5h:27m:32s (0h:7m:27s left)
+Iteration 890 / LogL: -39309315.156 / Time: 5h:30m:31s (0h:3m:43s left)
+Iteration 900 / LogL: -39309277.863 / Time: 5h:33m:54s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -39308341.952
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.885
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+Iteration 910 / LogL: -39308857.963 / Time: 5h:37m:2s (0h:33m:21s left)
+Iteration 920 / LogL: -39310999.852 / Time: 5h:40m:26s (0h:29m:37s left)
+Iteration 930 / LogL: -39308939.505 / Time: 5h:43m:44s (0h:25m:53s left)
+Iteration 940 / LogL: -39308824.823 / Time: 5h:46m:54s (0h:22m:9s left)
+Iteration 950 / LogL: -39309177.635 / Time: 5h:50m:13s (0h:18m:26s left)
+Log-likelihood cutoff on original alignment: -39308341.952
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 960: -39307020.995
+Iteration 960 / LogL: -39307020.995 / Time: 5h:53m:40s (0h:36m:52s left)
+Iteration 970 / LogL: -39308844.582 / Time: 5h:57m:2s (0h:33m:9s left)
+Iteration 980 / LogL: -39310129.297 / Time: 6h:0m:26s (0h:29m:26s left)
+Iteration 990 / LogL: -39311498.999 / Time: 6h:3m:47s (0h:25m:44s left)
+Iteration 1000 / LogL: -39310629.594 / Time: 6h:7m:8s (0h:22m:2s left)
+Log-likelihood cutoff on original alignment: -39308182.170
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.891
+NOTE: UFBoot does not converge, continue at least 100 more iterations
+WARNING: bootstrap analysis did not converge. You should rerun with higher number of iterations (-nm option)
+TREE SEARCH COMPLETED AFTER 1001 ITERATIONS / Time: 6h:7m:27s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -39307020.995
+2. Current log-likelihood: -39307020.888
+3. Current log-likelihood: -39307020.839
+4. Current log-likelihood: -39307020.816
+5. Current log-likelihood: -39307020.791
+6. Current log-likelihood: -39307020.768
+7. Current log-likelihood: -39307020.756
+8. Current log-likelihood: -39307020.740
+Optimal log-likelihood: -39307020.730
+Site proportion and rates:  (0.048,0.159) (0.168,0.292) (0.085,0.587) (0.437,1.101) (0.262,1.571)
+Parameters optimization took 8 rounds (19.607 sec)
+BEST SCORE FOUND : -39307020.730
+Creating bootstrap support values...
+Split supports printed to NEXUS file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.splits.nex
+Total tree length: 68.268
+
+Total number of iterations: 1001
+CPU time used for tree search: 1376631.851 sec (382h:23m:51s)
+Wall-clock time used for tree search: 21704.870 sec (6h:1m:44s)
+Total CPU time used: 1398762.661 sec (388h:32m:42s)
+Total wall-clock time used: 22068.251 sec (6h:7m:48s)
+
+Computing bootstrap consensus tree...
+Reading input file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.splits.nex...
+152 taxa and 410 splits.
+Consensus tree written to /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.contree
+Reading input trees file /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.contree
+Log-likelihood of consensus tree: -39307287.404
+
+Analysis results written to: 
+  IQ-TREE report:                /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.iqtree
+  Maximum-likelihood tree:       /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.treefile
+  Likelihood distances:          /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.splits.nex
+  Consensus tree:                /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.contree
+  Screen log file:               /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.log
+
+Date and Time: Wed Nov 11 05:59:41 2026
+[2026-11-11 05:59:42] Nuclear IQ-TREE complete
+
+==================== FOR THE METHODS ====================
+Input data: 152 sequences with 316452 morphological sites
+Model of substitution: MK+FQ+ASC+R5
+--- alignment stats ---
+sites_in_subset_vcf	316476
+constant_columns_dropped	24
+sites_in_alignment	316452
+samples	152
+unexpected_genotype_fields	0
+
+per_sample_missing_fraction (highest 10)
+KL1_08_S82_L005_R1_001	0.7022
+KL1_06_S81_L005_R1_001	0.3630
+KL1_14_S86_L005_R1_001	0.2762
+FP2_30_S71_L005_R1_001	0.1075
+BR1_10_S34_L005_R1_001	0.0892
+BR1_21_S35_L005_R1_001	0.0824
+BR3_02_S49_L005_R1_001	0.0279
+BR1_08_S32_L005_R1_001	0.0272
+BR3_04_S51_L005_R1_001	0.0268
+KL1_18_S90_L005_R1_001	0.0261
+=========================================================
+
+Tree: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/09_phylogeny/sensitivity_152/nuclear/nuclear_phylogeny.treefile

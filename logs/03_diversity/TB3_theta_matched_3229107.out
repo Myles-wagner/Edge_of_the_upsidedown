@@ -1,0 +1,8 @@
+[2026-11-01 16:10:46] [TB3] 16 BAMs, minInd 8, no max-depth cap (as in 04_angsd_theta.sh)
+[2026-11-01 22:57:25] [TB3] matched run:
+group  N   n_scaffolds  sumSites   theta_W     theta_pi    tajimas_D
+TB3    16  20           300638063  0.00335187  0.00497818  1.88992
+[2026-11-01 22:57:25] [TB3] 08b run (with -setMaxDepth 762):
+group  N   n_scaffolds  sumSites   theta_W   theta_pi  tajimas_D
+TB3    16  20           300465320  0.003352  0.004978  1.8902
+[2026-11-01 22:57:26] [TB3] done; download /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/08_TB_subsites/theta_TB3_matched/TB3.thetas.idx.pestPG and TB3_theta_summary.tsv

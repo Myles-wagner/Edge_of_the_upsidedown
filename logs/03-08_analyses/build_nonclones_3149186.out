@@ -1,0 +1,18 @@
+Input VCF: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/filtered_vcfs/variants_maf05_miss20_top20.vcf.gz
+Samples in VCF: 192 (expect 192)
+Non-population samples dropped: 10 (expect 10)
+Redundant clone members listed: 16 (expect 16)
+
+==================== VERIFICATION ====================
+Final non-clone genets: 166 (expect 166)
+
+Per-population counts (expect BB 26 / BR 26 / FP 24 / KL 26 / KW 26 / PI 17 / TB 21):
+  BB  26
+  BR  26
+  FP  24
+  KL  26
+  KW  26
+  PI  17
+  TB  21
+
+OK: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/inputs/population_lists/Non-Clones_Final.txt

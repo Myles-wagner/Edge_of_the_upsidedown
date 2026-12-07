@@ -1,0 +1,2630 @@
+[2026-11-03 13:08:56] [PI12_mu4e9] Stairway Plot 2, subset run (job 3231241, task 4)
+[2026-11-03 13:08:56] [PI12_mu4e9] nseq: 24   L: 292425421
+[2026-11-03 13:08:56] [PI12_mu4e9] running /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/blueprints/PI12_mu4e9.blueprint.sh
+Tue Nov  3 13:08:56 CST 2026
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+Tue Nov  3 14:01:49 CST 2026
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-24.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-51.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-185.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-72.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-121.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-144.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-163.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-39.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-79.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-95.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-168.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-19.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-43.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-36.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-34.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-188.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-166.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-120.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-151.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-29.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-189.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-167.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-77.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-198.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-193.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-128.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-12.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-5.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-178.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-33.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-96.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-108.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-134.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-80.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-88.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-138.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-105.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-11.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-143.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-23.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-158.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-200.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-83.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-81.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-104.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-124.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-115.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-107.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-90.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-119.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-174.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-2.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-161.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-125.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-180.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-35.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-106.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-140.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-98.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-133.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-199.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-41.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-150.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-137.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-172.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-68.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-61.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-113.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-117.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-14.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-17.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-175.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-159.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-160.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-38.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-78.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-177.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-21.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-89.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-70.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-99.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-132.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-156.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-20.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-141.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-92.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-93.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-37.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-87.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-64.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-53.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-57.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-86.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-147.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-109.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-145.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-85.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-126.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-186.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-173.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-170.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-194.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-110.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-122.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-190.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-47.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-195.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-100.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-67.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-127.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-75.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-52.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-50.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-94.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-139.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-136.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-148.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-196.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-84.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-69.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-131.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-114.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-63.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-16.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-187.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-182.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-6.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-15.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-101.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-49.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-162.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-65.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-149.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-76.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-46.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-197.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-62.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-59.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-102.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-55.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-179.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-74.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-30.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-48.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-8.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-192.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-73.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-26.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-42.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-154.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-54.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-7.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-171.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-112.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-27.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-13.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-10.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-82.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-183.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-45.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-123.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-1.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-155.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-169.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-3.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-142.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-18.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-28.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-4.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-191.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-181.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-71.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-60.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-97.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-153.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-111.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-165.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-31.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-32.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-146.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-44.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-152.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-22.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-176.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-91.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-66.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-40.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-135.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-157.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-103.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-164.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-116.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-184.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-56.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-25.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-9.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-58.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-118.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-130.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand6/PI12_mu4e9-129.6_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-107.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-161.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-185.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-5.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-2.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-73.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-192.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-110.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-140.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-88.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-191.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-77.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-118.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-91.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-49.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-136.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-19.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-100.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-36.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-13.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-53.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-175.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-102.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-89.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-174.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-129.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-7.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-74.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-81.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-56.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-127.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-23.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-29.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-18.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-10.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-1.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-96.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-158.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-20.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-144.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-78.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-92.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-45.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-11.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-22.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-157.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-165.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-190.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-27.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-120.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-163.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-46.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-153.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-115.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-9.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-200.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-109.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-164.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-95.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-181.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-70.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-187.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-152.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-48.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-194.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-159.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-24.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-8.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-113.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-55.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-156.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-76.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-141.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-68.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-61.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-167.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-106.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-108.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-173.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-134.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-35.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-123.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-97.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-15.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-52.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-50.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-155.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-197.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-154.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-60.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-21.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-125.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-28.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-143.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-47.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-99.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-178.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-72.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-180.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-177.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-138.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-14.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-119.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-199.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-17.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-64.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-82.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-4.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-93.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-38.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-193.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-94.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-12.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-26.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-121.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-40.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-104.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-43.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-184.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-137.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-182.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-195.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-54.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-148.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-58.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-37.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-33.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-79.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-105.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-59.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-57.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-145.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-139.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-71.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-112.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-151.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-117.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-131.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-101.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-90.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-63.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-111.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-198.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-186.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-75.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-189.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-116.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-149.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-98.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-169.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-132.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-30.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-62.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-124.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-162.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-39.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-32.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-183.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-166.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-16.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-87.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-65.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-69.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-179.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-172.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-128.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-84.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-196.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-86.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-66.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-3.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-176.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-31.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-51.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-67.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-25.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-83.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-133.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-147.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-42.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-170.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-142.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-171.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-34.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-41.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-114.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-122.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-80.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-85.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-160.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-130.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-135.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-103.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-168.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-146.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-150.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-126.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-188.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-44.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand11/PI12_mu4e9-6.11_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-14.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-96.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-31.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-180.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-132.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-153.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-61.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-195.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-42.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-156.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-145.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-103.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-155.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-110.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-179.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-113.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-106.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-189.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-164.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-143.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-83.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-183.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-79.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-26.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-68.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-159.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-176.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-70.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-187.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-77.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-178.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-111.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-117.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-174.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-130.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-115.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-84.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-163.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-85.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-18.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-46.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-125.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-91.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-27.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-186.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-198.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-40.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-146.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-190.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-116.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-13.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-177.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-16.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-53.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-196.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-144.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-4.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-65.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-34.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-67.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-35.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-58.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-41.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-32.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-52.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-129.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-29.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-112.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-199.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-43.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-90.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-72.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-147.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-154.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-188.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-157.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-71.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-86.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-193.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-141.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-7.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-62.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-102.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-80.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-99.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-36.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-78.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-12.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-133.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-89.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-192.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-135.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-128.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-19.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-33.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-149.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-8.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-168.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-101.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-9.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-173.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-104.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-47.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-122.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-97.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-73.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-134.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-118.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-142.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-185.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-175.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-63.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-87.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-158.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-75.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-49.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-94.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-136.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-181.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-126.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-162.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-51.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-76.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-98.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-55.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-60.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-105.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-28.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-59.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-10.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-172.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-121.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-200.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-69.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-45.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-150.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-30.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-167.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-131.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-120.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-169.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-95.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-23.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-66.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-160.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-152.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-151.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-38.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-1.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-93.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-22.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-56.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-161.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-127.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-3.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-11.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-64.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-138.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-15.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-88.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-119.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-124.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-171.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-140.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-57.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-5.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-74.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-184.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-114.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-109.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-191.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-170.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-197.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-139.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-48.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-182.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-108.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-37.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-137.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-148.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-2.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-21.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-39.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-50.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-166.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-123.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-194.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-6.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-17.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-165.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-107.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-81.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-44.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-82.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-54.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-92.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-20.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-24.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-25.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand16/PI12_mu4e9-100.16_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-76.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-77.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-145.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-160.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-126.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-136.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-191.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-194.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-31.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-70.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-101.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-49.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-144.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-115.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-71.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-78.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-22.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-158.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-2.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-134.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-189.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-177.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-169.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-93.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-11.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-163.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-10.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-125.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-37.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-170.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-143.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-118.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-188.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-90.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-123.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-46.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-28.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-87.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-41.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-38.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-200.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-39.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-175.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-44.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-47.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-40.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-153.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-96.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-171.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-142.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-119.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-127.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-84.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-179.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-114.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-12.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-16.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-17.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-137.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-66.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-181.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-162.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-61.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-198.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-53.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-62.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-176.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-7.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-141.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-120.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-193.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-174.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-166.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-132.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-164.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-130.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-110.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-14.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-5.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-92.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-131.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-91.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-105.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-199.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-85.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-146.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-113.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-21.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-133.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-57.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-25.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-67.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-4.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-190.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-72.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-79.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-182.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-165.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-109.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-108.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-15.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-102.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-173.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-151.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-68.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-8.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-19.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-54.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-128.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-52.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-104.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-23.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-183.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-103.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-155.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-83.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-36.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-140.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-60.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-34.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-161.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-168.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-111.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-197.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-178.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-26.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-80.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-107.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-20.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-81.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-149.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-192.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-187.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-13.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-58.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-89.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-129.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-56.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-150.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-59.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-117.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-33.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-69.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-156.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-98.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-106.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-45.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-24.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-32.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-122.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-30.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-112.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-148.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-3.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-186.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-48.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-86.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-152.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-159.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-139.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-1.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-73.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-63.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-185.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-82.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-135.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-18.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-74.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-196.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-64.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-99.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-184.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-43.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-27.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-50.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-29.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-172.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-6.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-121.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-75.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-100.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-55.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-35.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-97.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-51.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-116.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-95.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-42.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-167.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-180.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-94.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-9.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-154.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-195.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-138.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-147.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-65.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-157.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-124.22_0.67.addTheta
+/scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/rand22/PI12_mu4e9-88.22_0.67.addTheta
+# best number of break points (average logLikelihood):22
+# best number of break points (median logLikelihood):22
+Warnning: Directory: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/07_stairway/subsets/runs/PI12/PI12_mu4e9/final/ created
+nrep=200
+0	PI12_mu4e9-76.22_0.67.addTheta
+1	PI12_mu4e9-77.22_0.67.addTheta
+2	PI12_mu4e9-145.22_0.67.addTheta
+3	PI12_mu4e9-160.22_0.67.addTheta
+4	PI12_mu4e9-126.22_0.67.addTheta
+5	PI12_mu4e9-136.22_0.67.addTheta
+6	PI12_mu4e9-191.22_0.67.addTheta
+7	PI12_mu4e9-194.22_0.67.addTheta
+8	PI12_mu4e9-31.22_0.67.addTheta
+9	PI12_mu4e9-70.22_0.67.addTheta
+10	PI12_mu4e9-101.22_0.67.addTheta
+11	PI12_mu4e9-49.22_0.67.addTheta
+12	PI12_mu4e9-144.22_0.67.addTheta
+13	PI12_mu4e9-115.22_0.67.addTheta
+14	PI12_mu4e9-71.22_0.67.addTheta
+15	PI12_mu4e9-78.22_0.67.addTheta
+16	PI12_mu4e9-22.22_0.67.addTheta
+17	PI12_mu4e9-158.22_0.67.addTheta
+18	PI12_mu4e9-2.22_0.67.addTheta
+19	PI12_mu4e9-134.22_0.67.addTheta
+20	PI12_mu4e9-189.22_0.67.addTheta
+21	PI12_mu4e9-177.22_0.67.addTheta
+22	PI12_mu4e9-169.22_0.67.addTheta
+23	PI12_mu4e9-93.22_0.67.addTheta
+24	PI12_mu4e9-11.22_0.67.addTheta
+25	PI12_mu4e9-163.22_0.67.addTheta
+26	PI12_mu4e9-10.22_0.67.addTheta
+27	PI12_mu4e9-125.22_0.67.addTheta
+28	PI12_mu4e9-37.22_0.67.addTheta
+29	PI12_mu4e9-170.22_0.67.addTheta
+30	PI12_mu4e9-143.22_0.67.addTheta
+31	PI12_mu4e9-118.22_0.67.addTheta
+32	PI12_mu4e9-188.22_0.67.addTheta
+33	PI12_mu4e9-90.22_0.67.addTheta
+34	PI12_mu4e9-123.22_0.67.addTheta
+35	PI12_mu4e9-46.22_0.67.addTheta
+36	PI12_mu4e9-28.22_0.67.addTheta
+37	PI12_mu4e9-87.22_0.67.addTheta
+38	PI12_mu4e9-41.22_0.67.addTheta
+39	PI12_mu4e9-38.22_0.67.addTheta
+40	PI12_mu4e9-200.22_0.67.addTheta
+41	PI12_mu4e9-39.22_0.67.addTheta
+42	PI12_mu4e9-175.22_0.67.addTheta
+43	PI12_mu4e9-44.22_0.67.addTheta
+44	PI12_mu4e9-47.22_0.67.addTheta
+45	PI12_mu4e9-40.22_0.67.addTheta
+46	PI12_mu4e9-153.22_0.67.addTheta
+47	PI12_mu4e9-96.22_0.67.addTheta
+48	PI12_mu4e9-171.22_0.67.addTheta
+49	PI12_mu4e9-142.22_0.67.addTheta
+50	PI12_mu4e9-119.22_0.67.addTheta
+51	PI12_mu4e9-127.22_0.67.addTheta
+52	PI12_mu4e9-84.22_0.67.addTheta
+53	PI12_mu4e9-179.22_0.67.addTheta
+54	PI12_mu4e9-114.22_0.67.addTheta
+55	PI12_mu4e9-12.22_0.67.addTheta
+56	PI12_mu4e9-16.22_0.67.addTheta
+57	PI12_mu4e9-17.22_0.67.addTheta
+58	PI12_mu4e9-137.22_0.67.addTheta
+59	PI12_mu4e9-66.22_0.67.addTheta
+60	PI12_mu4e9-181.22_0.67.addTheta
+61	PI12_mu4e9-162.22_0.67.addTheta
+62	PI12_mu4e9-61.22_0.67.addTheta
+63	PI12_mu4e9-198.22_0.67.addTheta
+64	PI12_mu4e9-53.22_0.67.addTheta
+65	PI12_mu4e9-62.22_0.67.addTheta
+66	PI12_mu4e9-176.22_0.67.addTheta
+67	PI12_mu4e9-7.22_0.67.addTheta
+68	PI12_mu4e9-141.22_0.67.addTheta
+69	PI12_mu4e9-120.22_0.67.addTheta
+70	PI12_mu4e9-193.22_0.67.addTheta
+71	PI12_mu4e9-174.22_0.67.addTheta
+72	PI12_mu4e9-166.22_0.67.addTheta
+73	PI12_mu4e9-132.22_0.67.addTheta
+74	PI12_mu4e9-164.22_0.67.addTheta
+75	PI12_mu4e9-130.22_0.67.addTheta
+76	PI12_mu4e9-110.22_0.67.addTheta
+77	PI12_mu4e9-14.22_0.67.addTheta
+78	PI12_mu4e9-5.22_0.67.addTheta
+79	PI12_mu4e9-92.22_0.67.addTheta
+80	PI12_mu4e9-131.22_0.67.addTheta
+81	PI12_mu4e9-91.22_0.67.addTheta
+82	PI12_mu4e9-105.22_0.67.addTheta
+83	PI12_mu4e9-199.22_0.67.addTheta
+84	PI12_mu4e9-85.22_0.67.addTheta
+85	PI12_mu4e9-146.22_0.67.addTheta
+86	PI12_mu4e9-113.22_0.67.addTheta
+87	PI12_mu4e9-21.22_0.67.addTheta
+88	PI12_mu4e9-133.22_0.67.addTheta
+89	PI12_mu4e9-57.22_0.67.addTheta
+90	PI12_mu4e9-25.22_0.67.addTheta
+91	PI12_mu4e9-67.22_0.67.addTheta
+92	PI12_mu4e9-4.22_0.67.addTheta
+93	PI12_mu4e9-190.22_0.67.addTheta
+94	PI12_mu4e9-72.22_0.67.addTheta
+95	PI12_mu4e9-79.22_0.67.addTheta
+96	PI12_mu4e9-182.22_0.67.addTheta
+97	PI12_mu4e9-165.22_0.67.addTheta
+98	PI12_mu4e9-109.22_0.67.addTheta
+99	PI12_mu4e9-108.22_0.67.addTheta
+100	PI12_mu4e9-15.22_0.67.addTheta
+101	PI12_mu4e9-102.22_0.67.addTheta
+102	PI12_mu4e9-173.22_0.67.addTheta
+103	PI12_mu4e9-151.22_0.67.addTheta
+104	PI12_mu4e9-68.22_0.67.addTheta
+105	PI12_mu4e9-8.22_0.67.addTheta
+106	PI12_mu4e9-19.22_0.67.addTheta
+107	PI12_mu4e9-54.22_0.67.addTheta
+108	PI12_mu4e9-128.22_0.67.addTheta
+109	PI12_mu4e9-52.22_0.67.addTheta
+110	PI12_mu4e9-104.22_0.67.addTheta
+111	PI12_mu4e9-23.22_0.67.addTheta
+112	PI12_mu4e9-183.22_0.67.addTheta
+113	PI12_mu4e9-103.22_0.67.addTheta
+114	PI12_mu4e9-155.22_0.67.addTheta
+115	PI12_mu4e9-83.22_0.67.addTheta
+116	PI12_mu4e9-36.22_0.67.addTheta
+117	PI12_mu4e9-140.22_0.67.addTheta
+118	PI12_mu4e9-60.22_0.67.addTheta
+119	PI12_mu4e9-34.22_0.67.addTheta
+120	PI12_mu4e9-161.22_0.67.addTheta
+121	PI12_mu4e9-168.22_0.67.addTheta
+122	PI12_mu4e9-111.22_0.67.addTheta
+123	PI12_mu4e9-197.22_0.67.addTheta
+124	PI12_mu4e9-178.22_0.67.addTheta
+125	PI12_mu4e9-26.22_0.67.addTheta
+126	PI12_mu4e9-80.22_0.67.addTheta
+127	PI12_mu4e9-107.22_0.67.addTheta
+128	PI12_mu4e9-20.22_0.67.addTheta
+129	PI12_mu4e9-81.22_0.67.addTheta
+130	PI12_mu4e9-149.22_0.67.addTheta
+131	PI12_mu4e9-192.22_0.67.addTheta
+132	PI12_mu4e9-187.22_0.67.addTheta
+133	PI12_mu4e9-13.22_0.67.addTheta
+134	PI12_mu4e9-58.22_0.67.addTheta
+135	PI12_mu4e9-89.22_0.67.addTheta
+136	PI12_mu4e9-129.22_0.67.addTheta
+137	PI12_mu4e9-56.22_0.67.addTheta
+138	PI12_mu4e9-150.22_0.67.addTheta
+139	PI12_mu4e9-59.22_0.67.addTheta
+140	PI12_mu4e9-117.22_0.67.addTheta
+141	PI12_mu4e9-33.22_0.67.addTheta
+142	PI12_mu4e9-69.22_0.67.addTheta
+143	PI12_mu4e9-156.22_0.67.addTheta
+144	PI12_mu4e9-98.22_0.67.addTheta
+145	PI12_mu4e9-106.22_0.67.addTheta
+146	PI12_mu4e9-45.22_0.67.addTheta
+147	PI12_mu4e9-24.22_0.67.addTheta
+148	PI12_mu4e9-32.22_0.67.addTheta
+149	PI12_mu4e9-122.22_0.67.addTheta
+150	PI12_mu4e9-30.22_0.67.addTheta
+151	PI12_mu4e9-112.22_0.67.addTheta
+152	PI12_mu4e9-148.22_0.67.addTheta
+153	PI12_mu4e9-3.22_0.67.addTheta
+154	PI12_mu4e9-186.22_0.67.addTheta
+155	PI12_mu4e9-48.22_0.67.addTheta
+156	PI12_mu4e9-86.22_0.67.addTheta
+157	PI12_mu4e9-152.22_0.67.addTheta
+158	PI12_mu4e9-159.22_0.67.addTheta
+159	PI12_mu4e9-139.22_0.67.addTheta
+160	PI12_mu4e9-1.22_0.67.addTheta
+161	PI12_mu4e9-73.22_0.67.addTheta
+162	PI12_mu4e9-63.22_0.67.addTheta
+163	PI12_mu4e9-185.22_0.67.addTheta
+164	PI12_mu4e9-82.22_0.67.addTheta
+165	PI12_mu4e9-135.22_0.67.addTheta
+166	PI12_mu4e9-18.22_0.67.addTheta
+167	PI12_mu4e9-74.22_0.67.addTheta
+168	PI12_mu4e9-196.22_0.67.addTheta
+169	PI12_mu4e9-64.22_0.67.addTheta
+170	PI12_mu4e9-99.22_0.67.addTheta
+171	PI12_mu4e9-184.22_0.67.addTheta
+172	PI12_mu4e9-43.22_0.67.addTheta
+173	PI12_mu4e9-27.22_0.67.addTheta
+174	PI12_mu4e9-50.22_0.67.addTheta
+175	PI12_mu4e9-29.22_0.67.addTheta
+176	PI12_mu4e9-172.22_0.67.addTheta
+177	PI12_mu4e9-6.22_0.67.addTheta
+178	PI12_mu4e9-121.22_0.67.addTheta
+179	PI12_mu4e9-75.22_0.67.addTheta
+180	PI12_mu4e9-100.22_0.67.addTheta
+181	PI12_mu4e9-55.22_0.67.addTheta
+182	PI12_mu4e9-35.22_0.67.addTheta
+183	PI12_mu4e9-97.22_0.67.addTheta
+184	PI12_mu4e9-51.22_0.67.addTheta
+185	PI12_mu4e9-116.22_0.67.addTheta
+186	PI12_mu4e9-95.22_0.67.addTheta
+187	PI12_mu4e9-42.22_0.67.addTheta
+188	PI12_mu4e9-167.22_0.67.addTheta
+189	PI12_mu4e9-180.22_0.67.addTheta
+190	PI12_mu4e9-94.22_0.67.addTheta
+191	PI12_mu4e9-9.22_0.67.addTheta
+192	PI12_mu4e9-154.22_0.67.addTheta
+193	PI12_mu4e9-195.22_0.67.addTheta
+194	PI12_mu4e9-138.22_0.67.addTheta
+195	PI12_mu4e9-147.22_0.67.addTheta
+196	PI12_mu4e9-65.22_0.67.addTheta
+197	PI12_mu4e9-157.22_0.67.addTheta
+198	PI12_mu4e9-124.22_0.67.addTheta
+199	PI12_mu4e9-88.22_0.67.addTheta
+data finished dim=23
+write finished
+nrep=200
+0	PI12_mu4e9-24.6_0.67.addTheta
+1	PI12_mu4e9-51.6_0.67.addTheta
+2	PI12_mu4e9-185.6_0.67.addTheta
+3	PI12_mu4e9-72.6_0.67.addTheta
+4	PI12_mu4e9-121.6_0.67.addTheta
+5	PI12_mu4e9-144.6_0.67.addTheta
+6	PI12_mu4e9-163.6_0.67.addTheta
+7	PI12_mu4e9-39.6_0.67.addTheta
+8	PI12_mu4e9-79.6_0.67.addTheta
+9	PI12_mu4e9-95.6_0.67.addTheta
+10	PI12_mu4e9-168.6_0.67.addTheta
+11	PI12_mu4e9-19.6_0.67.addTheta
+12	PI12_mu4e9-43.6_0.67.addTheta
+13	PI12_mu4e9-36.6_0.67.addTheta
+14	PI12_mu4e9-34.6_0.67.addTheta
+15	PI12_mu4e9-188.6_0.67.addTheta
+16	PI12_mu4e9-166.6_0.67.addTheta
+17	PI12_mu4e9-120.6_0.67.addTheta
+18	PI12_mu4e9-151.6_0.67.addTheta
+19	PI12_mu4e9-29.6_0.67.addTheta
+20	PI12_mu4e9-189.6_0.67.addTheta
+21	PI12_mu4e9-167.6_0.67.addTheta
+22	PI12_mu4e9-77.6_0.67.addTheta
+23	PI12_mu4e9-198.6_0.67.addTheta
+24	PI12_mu4e9-193.6_0.67.addTheta
+25	PI12_mu4e9-128.6_0.67.addTheta
+26	PI12_mu4e9-12.6_0.67.addTheta
+27	PI12_mu4e9-5.6_0.67.addTheta
+28	PI12_mu4e9-178.6_0.67.addTheta
+29	PI12_mu4e9-33.6_0.67.addTheta
+30	PI12_mu4e9-96.6_0.67.addTheta
+31	PI12_mu4e9-108.6_0.67.addTheta
+32	PI12_mu4e9-134.6_0.67.addTheta
+33	PI12_mu4e9-80.6_0.67.addTheta
+34	PI12_mu4e9-88.6_0.67.addTheta
+35	PI12_mu4e9-138.6_0.67.addTheta
+36	PI12_mu4e9-105.6_0.67.addTheta
+37	PI12_mu4e9-11.6_0.67.addTheta
+38	PI12_mu4e9-143.6_0.67.addTheta
+39	PI12_mu4e9-23.6_0.67.addTheta
+40	PI12_mu4e9-158.6_0.67.addTheta
+41	PI12_mu4e9-200.6_0.67.addTheta
+42	PI12_mu4e9-83.6_0.67.addTheta
+43	PI12_mu4e9-81.6_0.67.addTheta
+44	PI12_mu4e9-104.6_0.67.addTheta
+45	PI12_mu4e9-124.6_0.67.addTheta
+46	PI12_mu4e9-115.6_0.67.addTheta
+47	PI12_mu4e9-107.6_0.67.addTheta
+48	PI12_mu4e9-90.6_0.67.addTheta
+49	PI12_mu4e9-119.6_0.67.addTheta
+50	PI12_mu4e9-174.6_0.67.addTheta
+51	PI12_mu4e9-2.6_0.67.addTheta
+52	PI12_mu4e9-161.6_0.67.addTheta
+53	PI12_mu4e9-125.6_0.67.addTheta
+54	PI12_mu4e9-180.6_0.67.addTheta
+55	PI12_mu4e9-35.6_0.67.addTheta
+56	PI12_mu4e9-106.6_0.67.addTheta
+57	PI12_mu4e9-140.6_0.67.addTheta
+58	PI12_mu4e9-98.6_0.67.addTheta
+59	PI12_mu4e9-133.6_0.67.addTheta
+60	PI12_mu4e9-199.6_0.67.addTheta
+61	PI12_mu4e9-41.6_0.67.addTheta
+62	PI12_mu4e9-150.6_0.67.addTheta
+63	PI12_mu4e9-137.6_0.67.addTheta
+64	PI12_mu4e9-172.6_0.67.addTheta
+65	PI12_mu4e9-68.6_0.67.addTheta
+66	PI12_mu4e9-61.6_0.67.addTheta
+67	PI12_mu4e9-113.6_0.67.addTheta
+68	PI12_mu4e9-117.6_0.67.addTheta
+69	PI12_mu4e9-14.6_0.67.addTheta
+70	PI12_mu4e9-17.6_0.67.addTheta
+71	PI12_mu4e9-175.6_0.67.addTheta
+72	PI12_mu4e9-159.6_0.67.addTheta
+73	PI12_mu4e9-160.6_0.67.addTheta
+74	PI12_mu4e9-38.6_0.67.addTheta
+75	PI12_mu4e9-78.6_0.67.addTheta
+76	PI12_mu4e9-177.6_0.67.addTheta
+77	PI12_mu4e9-21.6_0.67.addTheta
+78	PI12_mu4e9-89.6_0.67.addTheta
+79	PI12_mu4e9-70.6_0.67.addTheta
+80	PI12_mu4e9-99.6_0.67.addTheta
+81	PI12_mu4e9-132.6_0.67.addTheta
+82	PI12_mu4e9-156.6_0.67.addTheta
+83	PI12_mu4e9-20.6_0.67.addTheta
+84	PI12_mu4e9-141.6_0.67.addTheta
+85	PI12_mu4e9-92.6_0.67.addTheta
+86	PI12_mu4e9-93.6_0.67.addTheta
+87	PI12_mu4e9-37.6_0.67.addTheta
+88	PI12_mu4e9-87.6_0.67.addTheta
+89	PI12_mu4e9-64.6_0.67.addTheta
+90	PI12_mu4e9-53.6_0.67.addTheta
+91	PI12_mu4e9-57.6_0.67.addTheta
+92	PI12_mu4e9-86.6_0.67.addTheta
+93	PI12_mu4e9-147.6_0.67.addTheta
+94	PI12_mu4e9-109.6_0.67.addTheta
+95	PI12_mu4e9-145.6_0.67.addTheta
+96	PI12_mu4e9-85.6_0.67.addTheta
+97	PI12_mu4e9-126.6_0.67.addTheta
+98	PI12_mu4e9-186.6_0.67.addTheta
+99	PI12_mu4e9-173.6_0.67.addTheta
+100	PI12_mu4e9-170.6_0.67.addTheta
+101	PI12_mu4e9-194.6_0.67.addTheta
+102	PI12_mu4e9-110.6_0.67.addTheta
+103	PI12_mu4e9-122.6_0.67.addTheta
+104	PI12_mu4e9-190.6_0.67.addTheta
+105	PI12_mu4e9-47.6_0.67.addTheta
+106	PI12_mu4e9-195.6_0.67.addTheta
+107	PI12_mu4e9-100.6_0.67.addTheta
+108	PI12_mu4e9-67.6_0.67.addTheta
+109	PI12_mu4e9-127.6_0.67.addTheta
+110	PI12_mu4e9-75.6_0.67.addTheta
+111	PI12_mu4e9-52.6_0.67.addTheta
+112	PI12_mu4e9-50.6_0.67.addTheta
+113	PI12_mu4e9-94.6_0.67.addTheta
+114	PI12_mu4e9-139.6_0.67.addTheta
+115	PI12_mu4e9-136.6_0.67.addTheta
+116	PI12_mu4e9-148.6_0.67.addTheta
+117	PI12_mu4e9-196.6_0.67.addTheta
+118	PI12_mu4e9-84.6_0.67.addTheta
+119	PI12_mu4e9-69.6_0.67.addTheta
+120	PI12_mu4e9-131.6_0.67.addTheta
+121	PI12_mu4e9-114.6_0.67.addTheta
+122	PI12_mu4e9-63.6_0.67.addTheta
+123	PI12_mu4e9-16.6_0.67.addTheta
+124	PI12_mu4e9-187.6_0.67.addTheta
+125	PI12_mu4e9-182.6_0.67.addTheta
+126	PI12_mu4e9-6.6_0.67.addTheta
+127	PI12_mu4e9-15.6_0.67.addTheta
+128	PI12_mu4e9-101.6_0.67.addTheta
+129	PI12_mu4e9-49.6_0.67.addTheta
+130	PI12_mu4e9-162.6_0.67.addTheta
+131	PI12_mu4e9-65.6_0.67.addTheta
+132	PI12_mu4e9-149.6_0.67.addTheta
+133	PI12_mu4e9-76.6_0.67.addTheta
+134	PI12_mu4e9-46.6_0.67.addTheta
+135	PI12_mu4e9-197.6_0.67.addTheta
+136	PI12_mu4e9-62.6_0.67.addTheta
+137	PI12_mu4e9-59.6_0.67.addTheta
+138	PI12_mu4e9-102.6_0.67.addTheta
+139	PI12_mu4e9-55.6_0.67.addTheta
+140	PI12_mu4e9-179.6_0.67.addTheta
+141	PI12_mu4e9-74.6_0.67.addTheta
+142	PI12_mu4e9-30.6_0.67.addTheta
+143	PI12_mu4e9-48.6_0.67.addTheta
+144	PI12_mu4e9-8.6_0.67.addTheta
+145	PI12_mu4e9-192.6_0.67.addTheta
+146	PI12_mu4e9-73.6_0.67.addTheta
+147	PI12_mu4e9-26.6_0.67.addTheta
+148	PI12_mu4e9-42.6_0.67.addTheta
+149	PI12_mu4e9-154.6_0.67.addTheta
+150	PI12_mu4e9-54.6_0.67.addTheta
+151	PI12_mu4e9-7.6_0.67.addTheta
+152	PI12_mu4e9-171.6_0.67.addTheta
+153	PI12_mu4e9-112.6_0.67.addTheta
+154	PI12_mu4e9-27.6_0.67.addTheta
+155	PI12_mu4e9-13.6_0.67.addTheta
+156	PI12_mu4e9-10.6_0.67.addTheta
+157	PI12_mu4e9-82.6_0.67.addTheta
+158	PI12_mu4e9-183.6_0.67.addTheta
+159	PI12_mu4e9-45.6_0.67.addTheta
+160	PI12_mu4e9-123.6_0.67.addTheta
+161	PI12_mu4e9-1.6_0.67.addTheta
+162	PI12_mu4e9-155.6_0.67.addTheta
+163	PI12_mu4e9-169.6_0.67.addTheta
+164	PI12_mu4e9-3.6_0.67.addTheta
+165	PI12_mu4e9-142.6_0.67.addTheta
+166	PI12_mu4e9-18.6_0.67.addTheta
+167	PI12_mu4e9-28.6_0.67.addTheta
+168	PI12_mu4e9-4.6_0.67.addTheta
+169	PI12_mu4e9-191.6_0.67.addTheta
+170	PI12_mu4e9-181.6_0.67.addTheta
+171	PI12_mu4e9-71.6_0.67.addTheta
+172	PI12_mu4e9-60.6_0.67.addTheta
+173	PI12_mu4e9-97.6_0.67.addTheta
+174	PI12_mu4e9-153.6_0.67.addTheta
+175	PI12_mu4e9-111.6_0.67.addTheta
+176	PI12_mu4e9-165.6_0.67.addTheta
+177	PI12_mu4e9-31.6_0.67.addTheta
+178	PI12_mu4e9-32.6_0.67.addTheta
+179	PI12_mu4e9-146.6_0.67.addTheta
+180	PI12_mu4e9-44.6_0.67.addTheta
+181	PI12_mu4e9-152.6_0.67.addTheta
+182	PI12_mu4e9-22.6_0.67.addTheta
+183	PI12_mu4e9-176.6_0.67.addTheta
+184	PI12_mu4e9-91.6_0.67.addTheta
+185	PI12_mu4e9-66.6_0.67.addTheta
+186	PI12_mu4e9-40.6_0.67.addTheta
+187	PI12_mu4e9-135.6_0.67.addTheta
+188	PI12_mu4e9-157.6_0.67.addTheta
+189	PI12_mu4e9-103.6_0.67.addTheta
+190	PI12_mu4e9-164.6_0.67.addTheta
+191	PI12_mu4e9-116.6_0.67.addTheta
+192	PI12_mu4e9-184.6_0.67.addTheta
+193	PI12_mu4e9-56.6_0.67.addTheta
+194	PI12_mu4e9-25.6_0.67.addTheta
+195	PI12_mu4e9-9.6_0.67.addTheta
+196	PI12_mu4e9-58.6_0.67.addTheta
+197	PI12_mu4e9-118.6_0.67.addTheta
+198	PI12_mu4e9-130.6_0.67.addTheta
+199	PI12_mu4e9-129.6_0.67.addTheta
+data finished dim=23
+write finished
+nrep=200
+0	PI12_mu4e9-107.11_0.67.addTheta
+1	PI12_mu4e9-161.11_0.67.addTheta
+2	PI12_mu4e9-185.11_0.67.addTheta
+3	PI12_mu4e9-5.11_0.67.addTheta
+4	PI12_mu4e9-2.11_0.67.addTheta
+5	PI12_mu4e9-73.11_0.67.addTheta
+6	PI12_mu4e9-192.11_0.67.addTheta
+7	PI12_mu4e9-110.11_0.67.addTheta
+8	PI12_mu4e9-140.11_0.67.addTheta
+9	PI12_mu4e9-88.11_0.67.addTheta
+10	PI12_mu4e9-191.11_0.67.addTheta
+11	PI12_mu4e9-77.11_0.67.addTheta
+12	PI12_mu4e9-118.11_0.67.addTheta
+13	PI12_mu4e9-91.11_0.67.addTheta
+14	PI12_mu4e9-49.11_0.67.addTheta
+15	PI12_mu4e9-136.11_0.67.addTheta
+16	PI12_mu4e9-19.11_0.67.addTheta
+17	PI12_mu4e9-100.11_0.67.addTheta
+18	PI12_mu4e9-36.11_0.67.addTheta
+19	PI12_mu4e9-13.11_0.67.addTheta
+20	PI12_mu4e9-53.11_0.67.addTheta
+21	PI12_mu4e9-175.11_0.67.addTheta
+22	PI12_mu4e9-102.11_0.67.addTheta
+23	PI12_mu4e9-89.11_0.67.addTheta
+24	PI12_mu4e9-174.11_0.67.addTheta
+25	PI12_mu4e9-129.11_0.67.addTheta
+26	PI12_mu4e9-7.11_0.67.addTheta
+27	PI12_mu4e9-74.11_0.67.addTheta
+28	PI12_mu4e9-81.11_0.67.addTheta
+29	PI12_mu4e9-56.11_0.67.addTheta
+30	PI12_mu4e9-127.11_0.67.addTheta
+31	PI12_mu4e9-23.11_0.67.addTheta
+32	PI12_mu4e9-29.11_0.67.addTheta
+33	PI12_mu4e9-18.11_0.67.addTheta
+34	PI12_mu4e9-10.11_0.67.addTheta
+35	PI12_mu4e9-1.11_0.67.addTheta
+36	PI12_mu4e9-96.11_0.67.addTheta
+37	PI12_mu4e9-158.11_0.67.addTheta
+38	PI12_mu4e9-20.11_0.67.addTheta
+39	PI12_mu4e9-144.11_0.67.addTheta
+40	PI12_mu4e9-78.11_0.67.addTheta
+41	PI12_mu4e9-92.11_0.67.addTheta
+42	PI12_mu4e9-45.11_0.67.addTheta
+43	PI12_mu4e9-11.11_0.67.addTheta
+44	PI12_mu4e9-22.11_0.67.addTheta
+45	PI12_mu4e9-157.11_0.67.addTheta
+46	PI12_mu4e9-165.11_0.67.addTheta
+47	PI12_mu4e9-190.11_0.67.addTheta
+48	PI12_mu4e9-27.11_0.67.addTheta
+49	PI12_mu4e9-120.11_0.67.addTheta
+50	PI12_mu4e9-163.11_0.67.addTheta
+51	PI12_mu4e9-46.11_0.67.addTheta
+52	PI12_mu4e9-153.11_0.67.addTheta
+53	PI12_mu4e9-115.11_0.67.addTheta
+54	PI12_mu4e9-9.11_0.67.addTheta
+55	PI12_mu4e9-200.11_0.67.addTheta
+56	PI12_mu4e9-109.11_0.67.addTheta
+57	PI12_mu4e9-164.11_0.67.addTheta
+58	PI12_mu4e9-95.11_0.67.addTheta
+59	PI12_mu4e9-181.11_0.67.addTheta
+60	PI12_mu4e9-70.11_0.67.addTheta
+61	PI12_mu4e9-187.11_0.67.addTheta
+62	PI12_mu4e9-152.11_0.67.addTheta
+63	PI12_mu4e9-48.11_0.67.addTheta
+64	PI12_mu4e9-194.11_0.67.addTheta
+65	PI12_mu4e9-159.11_0.67.addTheta
+66	PI12_mu4e9-24.11_0.67.addTheta
+67	PI12_mu4e9-8.11_0.67.addTheta
+68	PI12_mu4e9-113.11_0.67.addTheta
+69	PI12_mu4e9-55.11_0.67.addTheta
+70	PI12_mu4e9-156.11_0.67.addTheta
+71	PI12_mu4e9-76.11_0.67.addTheta
+72	PI12_mu4e9-141.11_0.67.addTheta
+73	PI12_mu4e9-68.11_0.67.addTheta
+74	PI12_mu4e9-61.11_0.67.addTheta
+75	PI12_mu4e9-167.11_0.67.addTheta
+76	PI12_mu4e9-106.11_0.67.addTheta
+77	PI12_mu4e9-108.11_0.67.addTheta
+78	PI12_mu4e9-173.11_0.67.addTheta
+79	PI12_mu4e9-134.11_0.67.addTheta
+80	PI12_mu4e9-35.11_0.67.addTheta
+81	PI12_mu4e9-123.11_0.67.addTheta
+82	PI12_mu4e9-97.11_0.67.addTheta
+83	PI12_mu4e9-15.11_0.67.addTheta
+84	PI12_mu4e9-52.11_0.67.addTheta
+85	PI12_mu4e9-50.11_0.67.addTheta
+86	PI12_mu4e9-155.11_0.67.addTheta
+87	PI12_mu4e9-197.11_0.67.addTheta
+88	PI12_mu4e9-154.11_0.67.addTheta
+89	PI12_mu4e9-60.11_0.67.addTheta
+90	PI12_mu4e9-21.11_0.67.addTheta
+91	PI12_mu4e9-125.11_0.67.addTheta
+92	PI12_mu4e9-28.11_0.67.addTheta
+93	PI12_mu4e9-143.11_0.67.addTheta
+94	PI12_mu4e9-47.11_0.67.addTheta
+95	PI12_mu4e9-99.11_0.67.addTheta
+96	PI12_mu4e9-178.11_0.67.addTheta
+97	PI12_mu4e9-72.11_0.67.addTheta
+98	PI12_mu4e9-180.11_0.67.addTheta
+99	PI12_mu4e9-177.11_0.67.addTheta
+100	PI12_mu4e9-138.11_0.67.addTheta
+101	PI12_mu4e9-14.11_0.67.addTheta
+102	PI12_mu4e9-119.11_0.67.addTheta
+103	PI12_mu4e9-199.11_0.67.addTheta
+104	PI12_mu4e9-17.11_0.67.addTheta
+105	PI12_mu4e9-64.11_0.67.addTheta
+106	PI12_mu4e9-82.11_0.67.addTheta
+107	PI12_mu4e9-4.11_0.67.addTheta
+108	PI12_mu4e9-93.11_0.67.addTheta
+109	PI12_mu4e9-38.11_0.67.addTheta
+110	PI12_mu4e9-193.11_0.67.addTheta
+111	PI12_mu4e9-94.11_0.67.addTheta
+112	PI12_mu4e9-12.11_0.67.addTheta
+113	PI12_mu4e9-26.11_0.67.addTheta
+114	PI12_mu4e9-121.11_0.67.addTheta
+115	PI12_mu4e9-40.11_0.67.addTheta
+116	PI12_mu4e9-104.11_0.67.addTheta
+117	PI12_mu4e9-43.11_0.67.addTheta
+118	PI12_mu4e9-184.11_0.67.addTheta
+119	PI12_mu4e9-137.11_0.67.addTheta
+120	PI12_mu4e9-182.11_0.67.addTheta
+121	PI12_mu4e9-195.11_0.67.addTheta
+122	PI12_mu4e9-54.11_0.67.addTheta
+123	PI12_mu4e9-148.11_0.67.addTheta
+124	PI12_mu4e9-58.11_0.67.addTheta
+125	PI12_mu4e9-37.11_0.67.addTheta
+126	PI12_mu4e9-33.11_0.67.addTheta
+127	PI12_mu4e9-79.11_0.67.addTheta
+128	PI12_mu4e9-105.11_0.67.addTheta
+129	PI12_mu4e9-59.11_0.67.addTheta
+130	PI12_mu4e9-57.11_0.67.addTheta
+131	PI12_mu4e9-145.11_0.67.addTheta
+132	PI12_mu4e9-139.11_0.67.addTheta
+133	PI12_mu4e9-71.11_0.67.addTheta
+134	PI12_mu4e9-112.11_0.67.addTheta
+135	PI12_mu4e9-151.11_0.67.addTheta
+136	PI12_mu4e9-117.11_0.67.addTheta
+137	PI12_mu4e9-131.11_0.67.addTheta
+138	PI12_mu4e9-101.11_0.67.addTheta
+139	PI12_mu4e9-90.11_0.67.addTheta
+140	PI12_mu4e9-63.11_0.67.addTheta
+141	PI12_mu4e9-111.11_0.67.addTheta
+142	PI12_mu4e9-198.11_0.67.addTheta
+143	PI12_mu4e9-186.11_0.67.addTheta
+144	PI12_mu4e9-75.11_0.67.addTheta
+145	PI12_mu4e9-189.11_0.67.addTheta
+146	PI12_mu4e9-116.11_0.67.addTheta
+147	PI12_mu4e9-149.11_0.67.addTheta
+148	PI12_mu4e9-98.11_0.67.addTheta
+149	PI12_mu4e9-169.11_0.67.addTheta
+150	PI12_mu4e9-132.11_0.67.addTheta
+151	PI12_mu4e9-30.11_0.67.addTheta
+152	PI12_mu4e9-62.11_0.67.addTheta
+153	PI12_mu4e9-124.11_0.67.addTheta
+154	PI12_mu4e9-162.11_0.67.addTheta
+155	PI12_mu4e9-39.11_0.67.addTheta
+156	PI12_mu4e9-32.11_0.67.addTheta
+157	PI12_mu4e9-183.11_0.67.addTheta
+158	PI12_mu4e9-166.11_0.67.addTheta
+159	PI12_mu4e9-16.11_0.67.addTheta
+160	PI12_mu4e9-87.11_0.67.addTheta
+161	PI12_mu4e9-65.11_0.67.addTheta
+162	PI12_mu4e9-69.11_0.67.addTheta
+163	PI12_mu4e9-179.11_0.67.addTheta
+164	PI12_mu4e9-172.11_0.67.addTheta
+165	PI12_mu4e9-128.11_0.67.addTheta
+166	PI12_mu4e9-84.11_0.67.addTheta
+167	PI12_mu4e9-196.11_0.67.addTheta
+168	PI12_mu4e9-86.11_0.67.addTheta
+169	PI12_mu4e9-66.11_0.67.addTheta
+170	PI12_mu4e9-3.11_0.67.addTheta
+171	PI12_mu4e9-176.11_0.67.addTheta
+172	PI12_mu4e9-31.11_0.67.addTheta
+173	PI12_mu4e9-51.11_0.67.addTheta
+174	PI12_mu4e9-67.11_0.67.addTheta
+175	PI12_mu4e9-25.11_0.67.addTheta
+176	PI12_mu4e9-83.11_0.67.addTheta
+177	PI12_mu4e9-133.11_0.67.addTheta
+178	PI12_mu4e9-147.11_0.67.addTheta
+179	PI12_mu4e9-42.11_0.67.addTheta
+180	PI12_mu4e9-170.11_0.67.addTheta
+181	PI12_mu4e9-142.11_0.67.addTheta
+182	PI12_mu4e9-171.11_0.67.addTheta
+183	PI12_mu4e9-34.11_0.67.addTheta
+184	PI12_mu4e9-41.11_0.67.addTheta
+185	PI12_mu4e9-114.11_0.67.addTheta
+186	PI12_mu4e9-122.11_0.67.addTheta
+187	PI12_mu4e9-80.11_0.67.addTheta
+188	PI12_mu4e9-85.11_0.67.addTheta
+189	PI12_mu4e9-160.11_0.67.addTheta
+190	PI12_mu4e9-130.11_0.67.addTheta
+191	PI12_mu4e9-135.11_0.67.addTheta
+192	PI12_mu4e9-103.11_0.67.addTheta
+193	PI12_mu4e9-168.11_0.67.addTheta
+194	PI12_mu4e9-146.11_0.67.addTheta
+195	PI12_mu4e9-150.11_0.67.addTheta
+196	PI12_mu4e9-126.11_0.67.addTheta
+197	PI12_mu4e9-188.11_0.67.addTheta
+198	PI12_mu4e9-44.11_0.67.addTheta
+199	PI12_mu4e9-6.11_0.67.addTheta
+data finished dim=23
+write finished
+nrep=200
+0	PI12_mu4e9-14.16_0.67.addTheta
+1	PI12_mu4e9-96.16_0.67.addTheta
+2	PI12_mu4e9-31.16_0.67.addTheta
+3	PI12_mu4e9-180.16_0.67.addTheta
+4	PI12_mu4e9-132.16_0.67.addTheta
+5	PI12_mu4e9-153.16_0.67.addTheta
+6	PI12_mu4e9-61.16_0.67.addTheta
+7	PI12_mu4e9-195.16_0.67.addTheta
+8	PI12_mu4e9-42.16_0.67.addTheta
+9	PI12_mu4e9-156.16_0.67.addTheta
+10	PI12_mu4e9-145.16_0.67.addTheta
+11	PI12_mu4e9-103.16_0.67.addTheta
+12	PI12_mu4e9-155.16_0.67.addTheta
+13	PI12_mu4e9-110.16_0.67.addTheta
+14	PI12_mu4e9-179.16_0.67.addTheta
+15	PI12_mu4e9-113.16_0.67.addTheta
+16	PI12_mu4e9-106.16_0.67.addTheta
+17	PI12_mu4e9-189.16_0.67.addTheta
+18	PI12_mu4e9-164.16_0.67.addTheta
+19	PI12_mu4e9-143.16_0.67.addTheta
+20	PI12_mu4e9-83.16_0.67.addTheta
+21	PI12_mu4e9-183.16_0.67.addTheta
+22	PI12_mu4e9-79.16_0.67.addTheta
+23	PI12_mu4e9-26.16_0.67.addTheta
+24	PI12_mu4e9-68.16_0.67.addTheta
+25	PI12_mu4e9-159.16_0.67.addTheta
+26	PI12_mu4e9-176.16_0.67.addTheta
+27	PI12_mu4e9-70.16_0.67.addTheta
+28	PI12_mu4e9-187.16_0.67.addTheta
+29	PI12_mu4e9-77.16_0.67.addTheta
+30	PI12_mu4e9-178.16_0.67.addTheta
+31	PI12_mu4e9-111.16_0.67.addTheta
+32	PI12_mu4e9-117.16_0.67.addTheta
+33	PI12_mu4e9-174.16_0.67.addTheta
+34	PI12_mu4e9-130.16_0.67.addTheta
+35	PI12_mu4e9-115.16_0.67.addTheta
+36	PI12_mu4e9-84.16_0.67.addTheta
+37	PI12_mu4e9-163.16_0.67.addTheta
+38	PI12_mu4e9-85.16_0.67.addTheta
+39	PI12_mu4e9-18.16_0.67.addTheta
+40	PI12_mu4e9-46.16_0.67.addTheta
+41	PI12_mu4e9-125.16_0.67.addTheta
+42	PI12_mu4e9-91.16_0.67.addTheta
+43	PI12_mu4e9-27.16_0.67.addTheta
+44	PI12_mu4e9-186.16_0.67.addTheta
+45	PI12_mu4e9-198.16_0.67.addTheta
+46	PI12_mu4e9-40.16_0.67.addTheta
+47	PI12_mu4e9-146.16_0.67.addTheta
+48	PI12_mu4e9-190.16_0.67.addTheta
+49	PI12_mu4e9-116.16_0.67.addTheta
+50	PI12_mu4e9-13.16_0.67.addTheta
+51	PI12_mu4e9-177.16_0.67.addTheta
+52	PI12_mu4e9-16.16_0.67.addTheta
+53	PI12_mu4e9-53.16_0.67.addTheta
+54	PI12_mu4e9-196.16_0.67.addTheta
+55	PI12_mu4e9-144.16_0.67.addTheta
+56	PI12_mu4e9-4.16_0.67.addTheta
+57	PI12_mu4e9-65.16_0.67.addTheta
+58	PI12_mu4e9-34.16_0.67.addTheta
+59	PI12_mu4e9-67.16_0.67.addTheta
+60	PI12_mu4e9-35.16_0.67.addTheta
+61	PI12_mu4e9-58.16_0.67.addTheta
+62	PI12_mu4e9-41.16_0.67.addTheta
+63	PI12_mu4e9-32.16_0.67.addTheta
+64	PI12_mu4e9-52.16_0.67.addTheta
+65	PI12_mu4e9-129.16_0.67.addTheta
+66	PI12_mu4e9-29.16_0.67.addTheta
+67	PI12_mu4e9-112.16_0.67.addTheta
+68	PI12_mu4e9-199.16_0.67.addTheta
+69	PI12_mu4e9-43.16_0.67.addTheta
+70	PI12_mu4e9-90.16_0.67.addTheta
+71	PI12_mu4e9-72.16_0.67.addTheta
+72	PI12_mu4e9-147.16_0.67.addTheta
+73	PI12_mu4e9-154.16_0.67.addTheta
+74	PI12_mu4e9-188.16_0.67.addTheta
+75	PI12_mu4e9-157.16_0.67.addTheta
+76	PI12_mu4e9-71.16_0.67.addTheta
+77	PI12_mu4e9-86.16_0.67.addTheta
+78	PI12_mu4e9-193.16_0.67.addTheta
+79	PI12_mu4e9-141.16_0.67.addTheta
+80	PI12_mu4e9-7.16_0.67.addTheta
+81	PI12_mu4e9-62.16_0.67.addTheta
+82	PI12_mu4e9-102.16_0.67.addTheta
+83	PI12_mu4e9-80.16_0.67.addTheta
+84	PI12_mu4e9-99.16_0.67.addTheta
+85	PI12_mu4e9-36.16_0.67.addTheta
+86	PI12_mu4e9-78.16_0.67.addTheta
+87	PI12_mu4e9-12.16_0.67.addTheta
+88	PI12_mu4e9-133.16_0.67.addTheta
+89	PI12_mu4e9-89.16_0.67.addTheta
+90	PI12_mu4e9-192.16_0.67.addTheta
+91	PI12_mu4e9-135.16_0.67.addTheta
+92	PI12_mu4e9-128.16_0.67.addTheta
+93	PI12_mu4e9-19.16_0.67.addTheta
+94	PI12_mu4e9-33.16_0.67.addTheta
+95	PI12_mu4e9-149.16_0.67.addTheta
+96	PI12_mu4e9-8.16_0.67.addTheta
+97	PI12_mu4e9-168.16_0.67.addTheta
+98	PI12_mu4e9-101.16_0.67.addTheta
+99	PI12_mu4e9-9.16_0.67.addTheta
+100	PI12_mu4e9-173.16_0.67.addTheta
+101	PI12_mu4e9-104.16_0.67.addTheta
+102	PI12_mu4e9-47.16_0.67.addTheta
+103	PI12_mu4e9-122.16_0.67.addTheta
+104	PI12_mu4e9-97.16_0.67.addTheta
+105	PI12_mu4e9-73.16_0.67.addTheta
+106	PI12_mu4e9-134.16_0.67.addTheta
+107	PI12_mu4e9-118.16_0.67.addTheta
+108	PI12_mu4e9-142.16_0.67.addTheta
+109	PI12_mu4e9-185.16_0.67.addTheta
+110	PI12_mu4e9-175.16_0.67.addTheta
+111	PI12_mu4e9-63.16_0.67.addTheta
+112	PI12_mu4e9-87.16_0.67.addTheta
+113	PI12_mu4e9-158.16_0.67.addTheta
+114	PI12_mu4e9-75.16_0.67.addTheta
+115	PI12_mu4e9-49.16_0.67.addTheta
+116	PI12_mu4e9-94.16_0.67.addTheta
+117	PI12_mu4e9-136.16_0.67.addTheta
+118	PI12_mu4e9-181.16_0.67.addTheta
+119	PI12_mu4e9-126.16_0.67.addTheta
+120	PI12_mu4e9-162.16_0.67.addTheta
+121	PI12_mu4e9-51.16_0.67.addTheta
+122	PI12_mu4e9-76.16_0.67.addTheta
+123	PI12_mu4e9-98.16_0.67.addTheta
+124	PI12_mu4e9-55.16_0.67.addTheta
+125	PI12_mu4e9-60.16_0.67.addTheta
+126	PI12_mu4e9-105.16_0.67.addTheta
+127	PI12_mu4e9-28.16_0.67.addTheta
+128	PI12_mu4e9-59.16_0.67.addTheta
+129	PI12_mu4e9-10.16_0.67.addTheta
+130	PI12_mu4e9-172.16_0.67.addTheta
+131	PI12_mu4e9-121.16_0.67.addTheta
+132	PI12_mu4e9-200.16_0.67.addTheta
+133	PI12_mu4e9-69.16_0.67.addTheta
+134	PI12_mu4e9-45.16_0.67.addTheta
+135	PI12_mu4e9-150.16_0.67.addTheta
+136	PI12_mu4e9-30.16_0.67.addTheta
+137	PI12_mu4e9-167.16_0.67.addTheta
+138	PI12_mu4e9-131.16_0.67.addTheta
+139	PI12_mu4e9-120.16_0.67.addTheta
+140	PI12_mu4e9-169.16_0.67.addTheta
+141	PI12_mu4e9-95.16_0.67.addTheta
+142	PI12_mu4e9-23.16_0.67.addTheta
+143	PI12_mu4e9-66.16_0.67.addTheta
+144	PI12_mu4e9-160.16_0.67.addTheta
+145	PI12_mu4e9-152.16_0.67.addTheta
+146	PI12_mu4e9-151.16_0.67.addTheta
+147	PI12_mu4e9-38.16_0.67.addTheta
+148	PI12_mu4e9-1.16_0.67.addTheta
+149	PI12_mu4e9-93.16_0.67.addTheta
+150	PI12_mu4e9-22.16_0.67.addTheta
+151	PI12_mu4e9-56.16_0.67.addTheta
+152	PI12_mu4e9-161.16_0.67.addTheta
+153	PI12_mu4e9-127.16_0.67.addTheta
+154	PI12_mu4e9-3.16_0.67.addTheta
+155	PI12_mu4e9-11.16_0.67.addTheta
+156	PI12_mu4e9-64.16_0.67.addTheta
+157	PI12_mu4e9-138.16_0.67.addTheta
+158	PI12_mu4e9-15.16_0.67.addTheta
+159	PI12_mu4e9-88.16_0.67.addTheta
+160	PI12_mu4e9-119.16_0.67.addTheta
+161	PI12_mu4e9-124.16_0.67.addTheta
+162	PI12_mu4e9-171.16_0.67.addTheta
+163	PI12_mu4e9-140.16_0.67.addTheta
+164	PI12_mu4e9-57.16_0.67.addTheta
+165	PI12_mu4e9-5.16_0.67.addTheta
+166	PI12_mu4e9-74.16_0.67.addTheta
+167	PI12_mu4e9-184.16_0.67.addTheta
+168	PI12_mu4e9-114.16_0.67.addTheta
+169	PI12_mu4e9-109.16_0.67.addTheta
+170	PI12_mu4e9-191.16_0.67.addTheta
+171	PI12_mu4e9-170.16_0.67.addTheta
+172	PI12_mu4e9-197.16_0.67.addTheta
+173	PI12_mu4e9-139.16_0.67.addTheta
+174	PI12_mu4e9-48.16_0.67.addTheta
+175	PI12_mu4e9-182.16_0.67.addTheta
+176	PI12_mu4e9-108.16_0.67.addTheta
+177	PI12_mu4e9-37.16_0.67.addTheta
+178	PI12_mu4e9-137.16_0.67.addTheta
+179	PI12_mu4e9-148.16_0.67.addTheta
+180	PI12_mu4e9-2.16_0.67.addTheta
+181	PI12_mu4e9-21.16_0.67.addTheta
+182	PI12_mu4e9-39.16_0.67.addTheta
+183	PI12_mu4e9-50.16_0.67.addTheta
+184	PI12_mu4e9-166.16_0.67.addTheta
+185	PI12_mu4e9-123.16_0.67.addTheta
+186	PI12_mu4e9-194.16_0.67.addTheta
+187	PI12_mu4e9-6.16_0.67.addTheta
+188	PI12_mu4e9-17.16_0.67.addTheta
+189	PI12_mu4e9-165.16_0.67.addTheta
+190	PI12_mu4e9-107.16_0.67.addTheta
+191	PI12_mu4e9-81.16_0.67.addTheta
+192	PI12_mu4e9-44.16_0.67.addTheta
+193	PI12_mu4e9-82.16_0.67.addTheta
+194	PI12_mu4e9-54.16_0.67.addTheta
+195	PI12_mu4e9-92.16_0.67.addTheta
+196	PI12_mu4e9-20.16_0.67.addTheta
+197	PI12_mu4e9-24.16_0.67.addTheta
+198	PI12_mu4e9-25.16_0.67.addTheta
+199	PI12_mu4e9-100.16_0.67.addTheta
+data finished dim=23
+write finished
+nrep=200
+0	PI12_mu4e9-76.22_0.67.addTheta
+1	PI12_mu4e9-77.22_0.67.addTheta
+2	PI12_mu4e9-145.22_0.67.addTheta
+3	PI12_mu4e9-160.22_0.67.addTheta
+4	PI12_mu4e9-126.22_0.67.addTheta
+5	PI12_mu4e9-136.22_0.67.addTheta
+6	PI12_mu4e9-191.22_0.67.addTheta
+7	PI12_mu4e9-194.22_0.67.addTheta
+8	PI12_mu4e9-31.22_0.67.addTheta
+9	PI12_mu4e9-70.22_0.67.addTheta
+10	PI12_mu4e9-101.22_0.67.addTheta
+11	PI12_mu4e9-49.22_0.67.addTheta
+12	PI12_mu4e9-144.22_0.67.addTheta
+13	PI12_mu4e9-115.22_0.67.addTheta
+14	PI12_mu4e9-71.22_0.67.addTheta
+15	PI12_mu4e9-78.22_0.67.addTheta
+16	PI12_mu4e9-22.22_0.67.addTheta
+17	PI12_mu4e9-158.22_0.67.addTheta
+18	PI12_mu4e9-2.22_0.67.addTheta
+19	PI12_mu4e9-134.22_0.67.addTheta
+20	PI12_mu4e9-189.22_0.67.addTheta
+21	PI12_mu4e9-177.22_0.67.addTheta
+22	PI12_mu4e9-169.22_0.67.addTheta
+23	PI12_mu4e9-93.22_0.67.addTheta
+24	PI12_mu4e9-11.22_0.67.addTheta
+25	PI12_mu4e9-163.22_0.67.addTheta
+26	PI12_mu4e9-10.22_0.67.addTheta
+27	PI12_mu4e9-125.22_0.67.addTheta
+28	PI12_mu4e9-37.22_0.67.addTheta
+29	PI12_mu4e9-170.22_0.67.addTheta
+30	PI12_mu4e9-143.22_0.67.addTheta
+31	PI12_mu4e9-118.22_0.67.addTheta
+32	PI12_mu4e9-188.22_0.67.addTheta
+33	PI12_mu4e9-90.22_0.67.addTheta
+34	PI12_mu4e9-123.22_0.67.addTheta
+35	PI12_mu4e9-46.22_0.67.addTheta
+36	PI12_mu4e9-28.22_0.67.addTheta
+37	PI12_mu4e9-87.22_0.67.addTheta
+38	PI12_mu4e9-41.22_0.67.addTheta
+39	PI12_mu4e9-38.22_0.67.addTheta
+40	PI12_mu4e9-200.22_0.67.addTheta
+41	PI12_mu4e9-39.22_0.67.addTheta
+42	PI12_mu4e9-175.22_0.67.addTheta
+43	PI12_mu4e9-44.22_0.67.addTheta
+44	PI12_mu4e9-47.22_0.67.addTheta
+45	PI12_mu4e9-40.22_0.67.addTheta
+46	PI12_mu4e9-153.22_0.67.addTheta
+47	PI12_mu4e9-96.22_0.67.addTheta
+48	PI12_mu4e9-171.22_0.67.addTheta
+49	PI12_mu4e9-142.22_0.67.addTheta
+50	PI12_mu4e9-119.22_0.67.addTheta
+51	PI12_mu4e9-127.22_0.67.addTheta
+52	PI12_mu4e9-84.22_0.67.addTheta
+53	PI12_mu4e9-179.22_0.67.addTheta
+54	PI12_mu4e9-114.22_0.67.addTheta
+55	PI12_mu4e9-12.22_0.67.addTheta
+56	PI12_mu4e9-16.22_0.67.addTheta
+57	PI12_mu4e9-17.22_0.67.addTheta
+58	PI12_mu4e9-137.22_0.67.addTheta
+59	PI12_mu4e9-66.22_0.67.addTheta
+60	PI12_mu4e9-181.22_0.67.addTheta
+61	PI12_mu4e9-162.22_0.67.addTheta
+62	PI12_mu4e9-61.22_0.67.addTheta
+63	PI12_mu4e9-198.22_0.67.addTheta
+64	PI12_mu4e9-53.22_0.67.addTheta
+65	PI12_mu4e9-62.22_0.67.addTheta
+66	PI12_mu4e9-176.22_0.67.addTheta
+67	PI12_mu4e9-7.22_0.67.addTheta
+68	PI12_mu4e9-141.22_0.67.addTheta
+69	PI12_mu4e9-120.22_0.67.addTheta
+70	PI12_mu4e9-193.22_0.67.addTheta
+71	PI12_mu4e9-174.22_0.67.addTheta
+72	PI12_mu4e9-166.22_0.67.addTheta
+73	PI12_mu4e9-132.22_0.67.addTheta
+74	PI12_mu4e9-164.22_0.67.addTheta
+75	PI12_mu4e9-130.22_0.67.addTheta
+76	PI12_mu4e9-110.22_0.67.addTheta
+77	PI12_mu4e9-14.22_0.67.addTheta
+78	PI12_mu4e9-5.22_0.67.addTheta
+79	PI12_mu4e9-92.22_0.67.addTheta
+80	PI12_mu4e9-131.22_0.67.addTheta
+81	PI12_mu4e9-91.22_0.67.addTheta
+82	PI12_mu4e9-105.22_0.67.addTheta
+83	PI12_mu4e9-199.22_0.67.addTheta
+84	PI12_mu4e9-85.22_0.67.addTheta
+85	PI12_mu4e9-146.22_0.67.addTheta
+86	PI12_mu4e9-113.22_0.67.addTheta
+87	PI12_mu4e9-21.22_0.67.addTheta
+88	PI12_mu4e9-133.22_0.67.addTheta
+89	PI12_mu4e9-57.22_0.67.addTheta
+90	PI12_mu4e9-25.22_0.67.addTheta
+91	PI12_mu4e9-67.22_0.67.addTheta
+92	PI12_mu4e9-4.22_0.67.addTheta
+93	PI12_mu4e9-190.22_0.67.addTheta
+94	PI12_mu4e9-72.22_0.67.addTheta
+95	PI12_mu4e9-79.22_0.67.addTheta
+96	PI12_mu4e9-182.22_0.67.addTheta
+97	PI12_mu4e9-165.22_0.67.addTheta
+98	PI12_mu4e9-109.22_0.67.addTheta
+99	PI12_mu4e9-108.22_0.67.addTheta
+100	PI12_mu4e9-15.22_0.67.addTheta
+101	PI12_mu4e9-102.22_0.67.addTheta
+102	PI12_mu4e9-173.22_0.67.addTheta
+103	PI12_mu4e9-151.22_0.67.addTheta
+104	PI12_mu4e9-68.22_0.67.addTheta
+105	PI12_mu4e9-8.22_0.67.addTheta
+106	PI12_mu4e9-19.22_0.67.addTheta
+107	PI12_mu4e9-54.22_0.67.addTheta
+108	PI12_mu4e9-128.22_0.67.addTheta
+109	PI12_mu4e9-52.22_0.67.addTheta
+110	PI12_mu4e9-104.22_0.67.addTheta
+111	PI12_mu4e9-23.22_0.67.addTheta
+112	PI12_mu4e9-183.22_0.67.addTheta
+113	PI12_mu4e9-103.22_0.67.addTheta
+114	PI12_mu4e9-155.22_0.67.addTheta
+115	PI12_mu4e9-83.22_0.67.addTheta
+116	PI12_mu4e9-36.22_0.67.addTheta
+117	PI12_mu4e9-140.22_0.67.addTheta
+118	PI12_mu4e9-60.22_0.67.addTheta
+119	PI12_mu4e9-34.22_0.67.addTheta
+120	PI12_mu4e9-161.22_0.67.addTheta
+121	PI12_mu4e9-168.22_0.67.addTheta
+122	PI12_mu4e9-111.22_0.67.addTheta
+123	PI12_mu4e9-197.22_0.67.addTheta
+124	PI12_mu4e9-178.22_0.67.addTheta
+125	PI12_mu4e9-26.22_0.67.addTheta
+126	PI12_mu4e9-80.22_0.67.addTheta
+127	PI12_mu4e9-107.22_0.67.addTheta
+128	PI12_mu4e9-20.22_0.67.addTheta
+129	PI12_mu4e9-81.22_0.67.addTheta
+130	PI12_mu4e9-149.22_0.67.addTheta
+131	PI12_mu4e9-192.22_0.67.addTheta
+132	PI12_mu4e9-187.22_0.67.addTheta
+133	PI12_mu4e9-13.22_0.67.addTheta
+134	PI12_mu4e9-58.22_0.67.addTheta
+135	PI12_mu4e9-89.22_0.67.addTheta
+136	PI12_mu4e9-129.22_0.67.addTheta
+137	PI12_mu4e9-56.22_0.67.addTheta
+138	PI12_mu4e9-150.22_0.67.addTheta
+139	PI12_mu4e9-59.22_0.67.addTheta
+140	PI12_mu4e9-117.22_0.67.addTheta
+141	PI12_mu4e9-33.22_0.67.addTheta
+142	PI12_mu4e9-69.22_0.67.addTheta
+143	PI12_mu4e9-156.22_0.67.addTheta
+144	PI12_mu4e9-98.22_0.67.addTheta
+145	PI12_mu4e9-106.22_0.67.addTheta
+146	PI12_mu4e9-45.22_0.67.addTheta
+147	PI12_mu4e9-24.22_0.67.addTheta
+148	PI12_mu4e9-32.22_0.67.addTheta
+149	PI12_mu4e9-122.22_0.67.addTheta
+150	PI12_mu4e9-30.22_0.67.addTheta
+151	PI12_mu4e9-112.22_0.67.addTheta
+152	PI12_mu4e9-148.22_0.67.addTheta
+153	PI12_mu4e9-3.22_0.67.addTheta
+154	PI12_mu4e9-186.22_0.67.addTheta
+155	PI12_mu4e9-48.22_0.67.addTheta
+156	PI12_mu4e9-86.22_0.67.addTheta
+157	PI12_mu4e9-152.22_0.67.addTheta
+158	PI12_mu4e9-159.22_0.67.addTheta
+159	PI12_mu4e9-139.22_0.67.addTheta
+160	PI12_mu4e9-1.22_0.67.addTheta
+161	PI12_mu4e9-73.22_0.67.addTheta
+162	PI12_mu4e9-63.22_0.67.addTheta
+163	PI12_mu4e9-185.22_0.67.addTheta
+164	PI12_mu4e9-82.22_0.67.addTheta
+165	PI12_mu4e9-135.22_0.67.addTheta
+166	PI12_mu4e9-18.22_0.67.addTheta
+167	PI12_mu4e9-74.22_0.67.addTheta
+168	PI12_mu4e9-196.22_0.67.addTheta
+169	PI12_mu4e9-64.22_0.67.addTheta
+170	PI12_mu4e9-99.22_0.67.addTheta
+171	PI12_mu4e9-184.22_0.67.addTheta
+172	PI12_mu4e9-43.22_0.67.addTheta
+173	PI12_mu4e9-27.22_0.67.addTheta
+174	PI12_mu4e9-50.22_0.67.addTheta
+175	PI12_mu4e9-29.22_0.67.addTheta
+176	PI12_mu4e9-172.22_0.67.addTheta
+177	PI12_mu4e9-6.22_0.67.addTheta
+178	PI12_mu4e9-121.22_0.67.addTheta
+179	PI12_mu4e9-75.22_0.67.addTheta
+180	PI12_mu4e9-100.22_0.67.addTheta
+181	PI12_mu4e9-55.22_0.67.addTheta
+182	PI12_mu4e9-35.22_0.67.addTheta
+183	PI12_mu4e9-97.22_0.67.addTheta
+184	PI12_mu4e9-51.22_0.67.addTheta
+185	PI12_mu4e9-116.22_0.67.addTheta
+186	PI12_mu4e9-95.22_0.67.addTheta
+187	PI12_mu4e9-42.22_0.67.addTheta
+188	PI12_mu4e9-167.22_0.67.addTheta
+189	PI12_mu4e9-180.22_0.67.addTheta
+190	PI12_mu4e9-94.22_0.67.addTheta
+191	PI12_mu4e9-9.22_0.67.addTheta
+192	PI12_mu4e9-154.22_0.67.addTheta
+193	PI12_mu4e9-195.22_0.67.addTheta
+194	PI12_mu4e9-138.22_0.67.addTheta
+195	PI12_mu4e9-147.22_0.67.addTheta
+196	PI12_mu4e9-65.22_0.67.addTheta
+197	PI12_mu4e9-157.22_0.67.addTheta
+198	PI12_mu4e9-124.22_0.67.addTheta
+199	PI12_mu4e9-88.22_0.67.addTheta
+data finished dim=23
+write finished
+Tue Nov  3 14:03:19 CST 2026
+
+real	54m22.963s
+user	54m17.774s
+sys	0m36.553s
+[2026-11-03 14:03:19] [PI12_mu4e9] copied PI12_mu_4e-9.final.summary to final_summaries/
+[2026-11-03 14:03:19] [PI12_mu4e9] done

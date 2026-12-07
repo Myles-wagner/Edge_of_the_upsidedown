@@ -1,0 +1,67 @@
+[2026-09-11 17:56:52] TB subsite stats starting
+Sample counts:
+  TB_pooled: 21
+  TB3_only: 16
+  TB2_only: 5
+[2026-09-11 17:56:52] 1. Heterozygosity / FIS (SNP set)
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 382.00 seconds
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 381.00 seconds
+After filtering, kept 11835520 out of a possible 11835520 Sites
+Run Time = 379.00 seconds
+
+=== FIS comparison (the key test) ===
+group      N   mean_Ho  mean_He  mean_FIS
+TB_pooled  21  0.3762   0.3314   -0.1352
+TB3_only   16  0.4846   0.3801   -0.2749
+TB2_only   5   0.4017   0.3929   -0.0225
+[2026-09-11 18:15:56] 2. Site-pi (all-sites VCF)
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3705.00 seconds
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3710.00 seconds
+After filtering, kept 180658503 out of a possible 180658503 Sites
+Run Time = 3693.00 seconds
+
+=== pi summary ===
+group      mean_site_pi
+TB_pooled  0.022632
+TB3_only   0.020536
+TB2_only   0.023730
+[2026-09-11 21:25:21] 3. Pairwise FST (weighted W&C)
+[2026-09-11 21:32:09]   TB2 vs TB3: weighted FST = 0.16983
+[2026-09-11 21:38:59]   TB3 vs BB: weighted FST = 0.14392
+[2026-09-11 21:45:48]   TB2 vs BB: weighted FST = 0.12001
+[2026-09-11 21:52:36]   TB3 vs BR: weighted FST = 0.45401
+[2026-09-11 21:59:22]   TB2 vs BR: weighted FST = 0.45859
+[2026-09-11 22:06:09]   TB3 vs FP: weighted FST = 0.16155
+[2026-09-11 22:12:55]   TB2 vs FP: weighted FST = 0.11421
+[2026-09-11 22:19:43]   TB3 vs KL: weighted FST = 0.15607
+[2026-09-11 22:26:33]   TB2 vs KL: weighted FST = 0.14404
+[2026-09-11 22:33:20]   TB3 vs KW: weighted FST = 0.18356
+[2026-09-11 22:40:06]   TB2 vs KW: weighted FST = 0.19356
+[2026-09-11 22:46:54]   TB3 vs PI: weighted FST = 0.20102
+[2026-09-11 22:53:40]   TB2 vs PI: weighted FST = 0.16489
+
+=== FST summary ===
+comparison  WeightedFST  MeanFST
+TB2_vs_TB3  0.16983      0.15096
+TB3_vs_BB   0.14392      0.11425
+TB2_vs_BB   0.12001      0.089001
+TB3_vs_BR   0.45401      0.3412
+TB2_vs_BR   0.45859      0.37096
+TB3_vs_FP   0.16155      0.12757
+TB2_vs_FP   0.11421      0.083361
+TB3_vs_KL   0.15607      0.12131
+TB2_vs_KL   0.14404      0.10329
+TB3_vs_KW   0.18356      0.1402
+TB2_vs_KW   0.19356      0.14508
+TB3_vs_PI   0.20102      0.15477
+TB2_vs_PI   0.16489      0.12123
+[2026-09-11 22:53:40] VCFtools-based TB subsite stats complete.
+[2026-09-11 22:53:40] FIS comparison:  /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/08_TB_subsites/TB_FIS_comparison.tsv
+[2026-09-11 22:53:40] pi summary:      /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/08_TB_subsites/TB_pi_summary.tsv
+[2026-09-11 22:53:40] FST summary:     /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/08_TB_subsites/TB_fst_summary.csv
+[2026-09-11 22:53:40] 
+[2026-09-11 22:53:40] ANGSD theta / Tajima's D for TB3 is a SEPARATE script (BAM-based) - run 08b next.

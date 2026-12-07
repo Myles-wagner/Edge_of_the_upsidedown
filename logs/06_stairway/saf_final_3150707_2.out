@@ -1,0 +1,9 @@
+==== KL | minInd 13 | maxDepth 701 (p99.9) ====
+BAMs: 26
+Step 1: doSaf
+SAF callable sites: 3878260
+Step 2: realSFS -fold 1
+=== KL SFS ===
+bins: 53
+first 6: 293760171.767158 317113.327744 355418.080953 362532.378600 389542.924399 356598.521836 
+==== done KL ====

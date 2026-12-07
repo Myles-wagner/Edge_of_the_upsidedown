@@ -1,0 +1,13 @@
+[2026-11-10 23:50:49] [BB] === unrelated-panel SFS (job 3257144_0) ===
+[2026-11-10 23:50:49] [BB] BAMs: 21 (expect 21)
+[2026-11-10 23:50:50] [BB] samples: BB1_02 BB1_04 BB1_06 BB1_07 BB1_08 BB1_09 BB1_10 BB1_11 BB1_14 BB1_15 BB1_16 BB1_17 BB1_18 BB1_21 BB1_22 BB1_23 BB1_26 BB1_28 BB1_31 BB1_34 BB1_35 
+[2026-11-10 23:50:50] [BB] Step 1/4: doDepth on 20 scaffolds (2 threads each)
+[2026-11-11 00:23:58] [BB] p99.9 total depth (cap): 659   [published cap: 793]
+[2026-11-11 00:23:58] [BB] Step 2/4: doSaf on 20 scaffolds (minInd 10, maxDepth 659)
+[2026-11-11 00:54:40] [BB] Step 3/4: merging per-scaffold SAFs
+[2026-11-11 01:03:31] [BB] SAF sites: 3702385 (sum of scaffolds 3702385; realSFS cat of 20 per-scaffold SAFs)
+[2026-11-11 01:03:31] [BB] Step 4/4: realSFS -fold 1
+[2026-11-11 01:08:42] [BB] SFS bins: 43 (expect 2N+1 = 43)
+[2026-11-11 01:08:42] [BB] Non-zero polymorphic bins: 21 (expect 21)
+[2026-11-11 01:08:43] [BB] first 6 bins: 286395506.786171 443904.613523 514188.691499 504052.205592 456763.842948 423259.042090 
+[2026-11-11 01:08:43] [BB] === done BB ===

@@ -1,0 +1,9 @@
+==== KW | minInd 13 | maxDepth 893 (p99.9) ====
+BAMs: 26
+Step 1: doSaf
+SAF callable sites: 3795583
+Step 2: realSFS -fold 1
+=== KW SFS ===
+bins: 53
+first 6: 293315802.107291 398573.561397 331002.938102 378439.872389 364062.761040 328705.006012 
+==== done KW ====

@@ -1,0 +1,84 @@
+[2026-11-04 23:26:58] TB3 samples: 21 (all), 16 (non-clonal)
+[2026-11-04 23:27:01] minInd (non-clonal frequency runs): 11
+[2026-11-05 00:23:39] initial SNPs: 8843577
+	-> Indexing sites.txt and will add '0' to pos column
+	-> Filterfile: sites.txt supplied will generate binary representations... 
+	-> Input file has 4 columns, chr pos major minor
+	-> Writing chr:'Scaffold_168_HRSCAF_201' 
+	-> Writing chr:'Scaffold_11_HRSCAF_12' 
+	-> Writing chr:'Scaffold_743_HRSCAF_861' 
+	-> Writing chr:'Scaffold_40138_HRSCAF_40465' 
+	-> Writing chr:'Scaffold_40114_HRSCAF_40359' 
+	-> Writing chr:'Scaffold_117_HRSCAF_135' 
+	-> Writing chr:'Scaffold_40122_HRSCAF_40411' 
+	-> Writing chr:'Scaffold_40152_HRSCAF_40518' 
+	-> Writing chr:'Scaffold_2593_HRSCAF_2754' 
+	-> Writing chr:'Scaffold_40168_HRSCAF_40561' 
+	-> Writing chr:'Scaffold_40140_HRSCAF_40479' 
+	-> Writing chr:'Scaffold_40170_HRSCAF_40571' 
+	-> Writing chr:'Scaffold_40196_HRSCAF_40652' 
+	-> Writing chr:'Scaffold_40164_HRSCAF_40545' 
+	-> Writing chr:'Scaffold_40161_HRSCAF_40537' 
+	-> Writing chr:'Scaffold_40109_HRSCAF_40345' 
+	-> Writing chr:'Scaffold_40197_HRSCAF_40653' 
+	-> Writing chr:'Scaffold_40141_HRSCAF_40491' 
+	-> Writing chr:'Scaffold_73_HRSCAF_87' 
+	-> Writing chr:'Scaffold_40135_HRSCAF_40458' 
+	-> Filtering complete: Observed: 20 different chromosomes from file:sites.txt
+	-> Generated files:	
+		'sites.txt.bin'
+		'sites.txt.idx'
+[2026-11-05 00:23:47] sampled sites: 10215
+	-> Indexing sites_final.txt and will add '0' to pos column
+	-> Filterfile: sites_final.txt supplied will generate binary representations... 
+	-> Input file has 4 columns, chr pos major minor
+	-> Writing chr:'Scaffold_168_HRSCAF_201' 
+	-> Writing chr:'Scaffold_11_HRSCAF_12' 
+	-> Writing chr:'Scaffold_743_HRSCAF_861' 
+	-> Writing chr:'Scaffold_40138_HRSCAF_40465' 
+	-> Writing chr:'Scaffold_40114_HRSCAF_40359' 
+	-> Writing chr:'Scaffold_117_HRSCAF_135' 
+	-> Writing chr:'Scaffold_40122_HRSCAF_40411' 
+	-> Writing chr:'Scaffold_40152_HRSCAF_40518' 
+	-> Writing chr:'Scaffold_2593_HRSCAF_2754' 
+	-> Writing chr:'Scaffold_40168_HRSCAF_40561' 
+	-> Writing chr:'Scaffold_40140_HRSCAF_40479' 
+	-> Writing chr:'Scaffold_40170_HRSCAF_40571' 
+	-> Writing chr:'Scaffold_40196_HRSCAF_40652' 
+	-> Writing chr:'Scaffold_40164_HRSCAF_40545' 
+	-> Writing chr:'Scaffold_40161_HRSCAF_40537' 
+	-> Writing chr:'Scaffold_40109_HRSCAF_40345' 
+	-> Writing chr:'Scaffold_40197_HRSCAF_40653' 
+	-> Writing chr:'Scaffold_40141_HRSCAF_40491' 
+	-> Writing chr:'Scaffold_73_HRSCAF_87' 
+	-> Writing chr:'Scaffold_40135_HRSCAF_40458' 
+	-> Filtering complete: Observed: 20 different chromosomes from file:sites_final.txt
+	-> Generated files:	
+		'sites_final.txt.bin'
+		'sites_final.txt.idx'
+[2026-11-05 02:42:03] sites in both runs: 10215
+[2026-11-05 02:42:04] pairs: 210 (expect 210)
+[2026-11-05 02:42:04] TB3 pairs matched with the original run: 210
+TB3 pairs: 210
+mean rab:                         old 0.129  new 0.106
+pairs rab >= 0.177 (2nd degree):  old 56  new 28
+pairs rab >= 0.088 (3rd degree):  old 110  new 87
+pairs rab >= 0.1 with k1 < 0.02:  old 106  new 69   (IBD2 with no IBD1)
+--- top 15 pairs (new run) ---
+pair          rab_old   k0_old    k1_old    k2_old    rab_new   k0_new    k1_new    k2_new
+TB_M2-TB_M8   0.934919  0.065064  0.000033  0.934902  0.951701  0.043285  0.010028  0.946687
+TB3_24-TB_M2  0.929483  0.070517  0.000000  0.929482  0.951429  0.036588  0.023966  0.939446
+TB3_24-TB_M8  0.930643  0.069357  0.000000  0.930643  0.949351  0.045177  0.010944  0.943879
+TB3_24-TB_M5  0.928153  0.071830  0.000035  0.928136  0.948586  0.038765  0.025298  0.935937
+TB3_18-TB_F1  0.937026  0.062973  0.000000  0.937026  0.945799  0.053858  0.000637  0.945408
+TB_M5-TB_M8   0.929164  0.070835  0.000002  0.929162  0.943262  0.056669  0.000137  0.943194
+TB3_18-TB_F4  0.944375  0.055625  0.000000  0.944375  0.942477  0.057521  0.000003  0.942475
+TB_F1-TB_F4   0.931356  0.068644  0.000000  0.931356  0.938985  0.056808  0.008413  0.934778
+TB_M2-TB_M5   0.925880  0.074109  0.000021  0.925869  0.938067  0.061723  0.000420  0.937857
+TB3_27-TB_M1  0.372259  0.627735  0.000013  0.372253  0.319321  0.680676  0.000006  0.319318
+TB_F2-TB_F3   0.334413  0.665584  0.000005  0.334411  0.270175  0.729825  0.000001  0.270174
+TB3_27-TB_F2  0.299098  0.700814  0.000177  0.299009  0.230164  0.769835  0.000002  0.230163
+TB_F6-TB_M6   0.281088  0.718892  0.000039  0.281068  0.222254  0.777740  0.000010  0.222249
+TB_M1-TB_M6   0.265337  0.734657  0.000011  0.265331  0.216068  0.783922  0.000020  0.216058
+TB3_28-TB_M1  0.272899  0.727094  0.000014  0.272892  0.209091  0.790907  0.000000  0.209091
+[2026-11-05 02:42:04] done: /scratch/user/myles_wagner/myles_wagner/CassWGS/Filtered_Pop_Gen/2026_restart/2026_Final/results/19_ngsrelate_TB3

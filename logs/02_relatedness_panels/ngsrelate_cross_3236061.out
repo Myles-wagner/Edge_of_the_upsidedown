@@ -1,0 +1,105 @@
+[2026-11-05 11:23:16]   PI: 26
+[2026-11-05 11:23:16]   FP: 26
+[2026-11-05 11:23:16]   BB: 26
+[2026-11-05 11:23:16]   TB2: 5
+[2026-11-05 11:23:16] samples: 83 (expect 83)
+[2026-11-05 11:23:24] minInd: 58; threads: 48
+[2026-11-05 15:43:42] initial SNPs: 12982686
+	-> Indexing sites.txt and will add '0' to pos column
+	-> Filterfile: sites.txt supplied will generate binary representations... 
+	-> Input file has 4 columns, chr pos major minor
+	-> Writing chr:'Scaffold_168_HRSCAF_201' 
+	-> Writing chr:'Scaffold_11_HRSCAF_12' 
+	-> Writing chr:'Scaffold_743_HRSCAF_861' 
+	-> Writing chr:'Scaffold_40138_HRSCAF_40465' 
+	-> Writing chr:'Scaffold_40114_HRSCAF_40359' 
+	-> Writing chr:'Scaffold_117_HRSCAF_135' 
+	-> Writing chr:'Scaffold_40122_HRSCAF_40411' 
+	-> Writing chr:'Scaffold_40152_HRSCAF_40518' 
+	-> Writing chr:'Scaffold_2593_HRSCAF_2754' 
+	-> Writing chr:'Scaffold_40168_HRSCAF_40561' 
+	-> Writing chr:'Scaffold_40140_HRSCAF_40479' 
+	-> Writing chr:'Scaffold_40170_HRSCAF_40571' 
+	-> Writing chr:'Scaffold_40196_HRSCAF_40652' 
+	-> Writing chr:'Scaffold_40164_HRSCAF_40545' 
+	-> Writing chr:'Scaffold_40161_HRSCAF_40537' 
+	-> Writing chr:'Scaffold_40109_HRSCAF_40345' 
+	-> Writing chr:'Scaffold_40197_HRSCAF_40653' 
+	-> Writing chr:'Scaffold_40141_HRSCAF_40491' 
+	-> Writing chr:'Scaffold_73_HRSCAF_87' 
+	-> Writing chr:'Scaffold_40135_HRSCAF_40458' 
+	-> Filtering complete: Observed: 20 different chromosomes from file:sites.txt
+	-> Generated files:	
+		'sites.txt.bin'
+		'sites.txt.idx'
+[2026-11-05 15:43:52] sampled sites: 10064
+[2026-11-05 19:10:29] sites for NgsRelate: 10064
+[2026-11-05 19:10:33] pairs: 3403 (expect 3403)
+
+=== relationship classes by population pair (KING-robust) ===
+BB-BB    first      degree  8
+BB-BB    second     degree  22
+BB-BB    third      degree  39
+BB-BB    unrelated  256     
+BB-FP    unrelated  676     
+BB-PI    third      degree  6
+BB-PI    unrelated  670     
+BB-TB2   unrelated  130     
+FP-FP    clone      2       
+FP-FP    first      degree  9
+FP-FP    second     degree  36
+FP-FP    third      degree  99
+FP-FP    unrelated  179     
+FP-PI    third      degree  19
+FP-PI    unrelated  657     
+FP-TB2   unrelated  130     
+PI-PI    clone      22      
+PI-PI    first      degree  37
+PI-PI    second     degree  61
+PI-PI    third      degree  65
+PI-PI    unrelated  140     
+PI-TB2   unrelated  130     
+TB2-TB2  second     degree  1
+TB2-TB2  third      degree  4
+TB2-TB2  unrelated  5       
+
+=== between-population pairs with KING >= 0.0442 (third degree or closer) ===
+pop_a  pop_b  sample_a  sample_b  KING      R0        R1        rab       k0        k1        k2        nSites  KING_class  
+BB     PI     BB1_35    PI1_09    0.064745  0.350704  0.337552  0.016129  0.983853  0.000036  0.016111  9657    third       degree
+BB     PI     BB1_35    PI1_06    0.063683  0.348179  0.320907  0.000046  1.000000  0.000000  0.000000  9655    third       degree
+FP     PI     FP1_34    PI1_25    0.062698  0.347019  0.309887  0.015828  0.984171  0.000002  0.015827  9617    third       degree
+FP     PI     FP1_20    PI1_25    0.061813  0.350014  0.312212  0.021468  0.978308  0.000446  0.021245  9613    third       degree
+FP     PI     FP1_34    PI1_28    0.060852  0.350881  0.307510  0.012901  0.987088  0.000022  0.012890  9605    third       degree
+BB     PI     BB1_35    PI1_29    0.059738  0.357218  0.318727  0.000012  1.000000  0.000000  0.000000  9663    third       degree
+FP     PI     FP1_20    PI1_22    0.059443  0.354783  0.308574  0.020670  0.979261  0.000138  0.020601  9605    third       degree
+FP     PI     FP1_20    PI1_28    0.058907  0.356505  0.309748  0.018563  0.980889  0.001097  0.018014  9603    third       degree
+FP     PI     FP1_34    PI1_22    0.058249  0.356869  0.305689  0.007023  0.992975  0.000004  0.007021  9607    third       degree
+FP     PI     FP1_34    PI1_26    0.058089  0.357732  0.307121  0.013514  0.986473  0.000027  0.013501  9611    third       degree
+FP     PI     FP1_20    PI1_26    0.057498  0.359687  0.308607  0.018692  0.981146  0.000324  0.018529  9601    third       degree
+FP     PI     FP1_36    PI1_25    0.052339  0.373836  0.313001  0.014192  0.985770  0.000077  0.014153  9650    third       degree
+FP     PI     FP1_36    PI1_22    0.051204  0.377499  0.316220  0.015626  0.984358  0.000033  0.015610  9636    third       degree
+BB     PI     BB1_35    PI1_30    0.051017  0.377374  0.314013  0.000005  1.000000  0.000000  0.000000  9673    third       degree
+FP     PI     FP1_36    PI1_28    0.050322  0.378425  0.311494  0.012278  0.987718  0.000009  0.012273  9634    third       degree
+FP     PI     FP1_15    PI1_18    0.049606  0.380747  0.313605  0.029386  0.970567  0.000093  0.029338  9550    third       degree
+FP     PI     FP1_36    PI1_26    0.048824  0.382233  0.311877  0.014104  0.985840  0.000111  0.014049  9630    third       degree
+BB     PI     BB1_05    PI1_06    0.048788  0.376934  0.292240  0.000009  1.000000  0.000000  0.000000  9688    third       degree
+FP     PI     FP1_24    PI1_25    0.048506  0.383600  0.314170  0.014981  0.984954  0.000131  0.014915  9626    third       degree
+FP     PI     FP1_15    PI1_25    0.047038  0.385105  0.305780  0.000015  1.000000  0.000000  0.000000  9554    third       degree
+FP     PI     FP1_24    PI1_22    0.046441  0.389413  0.317273  0.015262  0.984727  0.000022  0.015252  9620    third       degree
+FP     PI     FP1_15    PI1_22    0.046136  0.387284  0.305477  0.000025  1.000000  0.000000  0.000000  9540    third       degree
+BB     PI     BB1_05    PI1_29    0.046130  0.383480  0.291095  0.000004  1.000000  0.000000  0.000000  9690    third       degree
+FP     PI     FP1_24    PI1_28    0.045849  0.389593  0.311948  0.013242  0.986692  0.000132  0.013176  9614    third       degree
+FP     PI     FP1_36    PI1_06    0.044578  0.382753  0.274493  0.000005  1.000000  0.000000  0.000000  9646    third       degree
+
+=== check: within-PI pairs, this run vs the per-population run (top 10 by KING) ===
+pop_a  pop_b  sample_a  sample_b  KING      R0        R1         rab       k0        k1        k2        nSites  KING_class
+PI     PI     PI1_06    PI1_29    0.488551  0.000001  21.337546  0.971773  0.009433  0.037588  0.952979  9789    clone
+PI     PI     PI1_22    PI1_28    0.487916  0.000000  20.188301  0.963084  0.036796  0.000240  0.962964  9775    clone
+PI     PI     PI1_02    PI1_03    0.487804  0.000000  19.997878  0.975318  0.000815  0.047734  0.951452  9762    clone
+PI     PI     PI1_02    PI1_21    0.487465  0.000000  19.445067  0.973754  0.005014  0.042457  0.952512  9768    clone
+PI     PI     PI1_02    PI1_07    0.487341  0.000000  19.248246  0.974082  0.001811  0.048211  0.949976  9764    clone
+PI     PI     PI1_03    PI1_15    0.487188  0.000000  19.013594  0.972235  0.006005  0.043518  0.950472  9749    clone
+PI     PI     PI1_22    PI1_25    0.487141  0.000000  18.941114  0.965740  0.020771  0.026977  0.952249  9780    clone
+PI     PI     PI1_15    PI1_21    0.486799  0.000000  18.437549  0.973098  0.001207  0.051390  0.947402  9761    clone
+PI     PI     PI1_22    PI1_26    0.486700  0.000000  18.297329  0.964863  0.021094  0.028086  0.950820  9778    clone
+PI     PI     PI1_07    PI1_15    0.486671  0.000000  18.256725  0.969156  0.016132  0.029424  0.954400  9761    clone
